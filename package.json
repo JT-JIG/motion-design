@@ -1,1 +1,33 @@
-{"name":"motion-design","private":true,"scripts":{"dev":"remotion studio src/index.ts","render":"remotion render src/index.ts MoonPay out/moonpay.mp4","still":"remotion still src/index.ts MoonPay out/still.png"},"dependencies":{"@remotion/cli":"latest","remotion":"latest","react":"latest","react-dom":"latest","gsap":"latest","motion":"latest","three":"latest","@types/three":"latest","animejs":"latest","lottie-web":"latest","konva":"latest"},"devDependencies":{"typescript":"latest","@types/react":"latest"}}
+{
+  "name": "motion-design",
+  "private": true,
+  "scripts": {
+    "copy-assets": "node scripts/copy-assets.mjs",
+    "predev": "npm run copy-assets",
+    "dev": "remotion studio src/index.ts",
+    "prerender": "npm run copy-assets",
+    "render": "remotion render src/index.ts MoonPay out/moonpay.mp4",
+    "prestill": "npm run copy-assets",
+    "still": "remotion still src/index.ts MoonPay out/still.png",
+    "typecheck": "tsc --noEmit",
+    "browser": "remotion browser ensure"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@types/three": "0.187.0",
+    "animejs": "5.1.0",
+    "gsap": "3.15.1",
+    "konva": "10.14.0",
+    "lottie-web": "5.13.0",
+    "motion": "15.0.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "typescript": "7.0.2"
+  }
+}
