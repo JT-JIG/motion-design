@@ -1,0 +1,43 @@
+Make the MoonPay launch video exactly in the Whop Invest reference style, with our own touch. Swap Whop for MoonPay, adapt the texts, keep the motion language. Reference: references/whop-reference.mp4 (37.4s). Match its camera, easing, kinetic type and cursor language — do not copy its content, orange, stocks, or people.
+
+WHY THIS WORKS / QUALITY BAR
+The reference is smooth because it is simple: black background, one idea per scene, huge type, few elements, code-rendered motion. Do the same. No generated-video transitions (they ghost/double text — our last cuts failed on this). Code-render only: Remotion + GSAP/Motion. Proof per chunk: name the tool, show the project/render settings. If you cannot run a tool, say so before rendering, do not list it as used.
+
+WORKFLOW — GATES, DO NOT SKIP
+1. Storyboard stills first: 10 frames, one per shot below. Wait for approval.
+2. First 5 seconds proof only. Wait for approval.
+3. Then build in 5s chunks, approve each, stitch. No full-film generation in one pass.
+4. Final: 32s, 1920x1080, 30fps minimum, sound on, tool-per-shot log, sound cue sheet, muted + with-sound phone QA.
+
+MATERIALS IN THIS PACK — USE VISIBLY, LARGE AND READABLE
+- references/whop-reference.mp4 — motion/style reference only.
+- materials/app-clips/01..06 and materials/app-stills/01..06 — real MoonPay app recordings/stills: asset chart, Buy HYPE keypad, Confirm order, Swap, Sites scroll, Market prices. These are layout/motion proof. WARNING: they contain privacy masks (solid purple/grey blocks) and non-locked amounts (a chart price, a zero balance, a different HYPE price). Never show a mask block, a zero balance, or any amount except the locked figures below. Rebuild those screens cleanly in code using the stills as exact layout reference, with locked figures. App UI must be large — full-height phone or full-screen close-up, never a small panel on a backdrop.
+- materials/logos/moonpay-logo-opening.png — exact MoonPay logo. Large, sharp, never cropped, never redrawn.
+- materials/token-logos/ — original BTC, HYPE, SOL, ETH, USDT, AAVE, AVAX logos only. Never generate token icons.
+- materials/site/SITE-COPY.md — verified MoonPay desktop copy + URLs. Pull desktop visuals yourself from those URLs (personal/business/buy/trade heroes and product sections) if you need site imagery; the site exposes almost no direct image files, so screenshot the rendered pages. Never show the "Scan to download" QR code on the personal hero.
+- materials/moonpay-song-32s-edit.mp3 — actual song, timing spine. Cut on beats, payoff on final hit.
+
+STYLE — OUR TOUCH
+Black background. Huge kinetic typography, word-by-word morphs, blur-to-sharp, zoom through words, white cursor hand clicks, notification cards stacking, balance counting up, chart line drawing, tab switches, clean UI close-ups. MoonPay purple (#7D2AE8) replaces Whop orange everywhere. Subtle shader ripple + grain only in opening and ending, never over type, figures or app UI. One accent colour per scene. No static purple backdrop, no ghost/double text, no hard cuts — overlap transitions 12-18 frames, ease-in-out with anticipation and follow-through.
+
+SHOT BY SHOT, 32s
+0.0-3.0 Black. Words build one at a time, centre: "in" -> "investment" -> "don't lose it". Quick black-and-white flash, then small centred line: "Don't forget the first rule." MoonPay logo pulses in, purple dot first.
+3.0-7.0 Huge type zooms: "You built it." White cursor clicks a "+" button; MoonPay app phone rises from bottom, large. Type morphs to "You earned it." with "earned" in purple.
+7.0-12.0 "You" left, "it" right in purple; notification cards stack between them: "Buy confirmed — ₦150,000 HYPE", "Swap complete — 0.2 BTC -> 9,126.32 USDT", "Payment received". Cut to balance counting up fast to "₦1,284,500.00", label "Total Balance / Today". Chart line draws itself under it, green, sharp.
+12.0-16.0 Tilted huge type: "Now you can." then "Invest it." with a candle/chart icon inside the "I". Cursor clicks the Buy tab in the app close-up.
+16.0-22.0 App UI close-ups from the recordings, rebuilt clean, large and readable, cursor-led: asset list/chart (BTC, ETH, SOL, HYPE rows, original logos) -> Buy/Sell/Swap/Send tabs -> Buy HYPE screen, amount builds ₦1 -> ₦15 -> ₦150 -> ₦1,500 -> ₦15,000 -> ₦150,000, resolves to "1.609212 HYPE", keypad and Next button large -> Confirm order, "Total to pay ₦150,000.00", "Pay with card" button large, cursor clicks it -> Swap "0.2 BTC -> 9,126.32 USDT" -> quick Sites/market flashes (Aave, Compound, token rows readable). Soft taps only, no cheap beeps.
+22.0-27.0 Kinetic type on white then black: "From your first buy" -> "to your first swap" -> "Grow your money." Token logos pop inside the words. Then site lines as type flashes, exact copy only: "One account for everything crypto." / "One platform to move fiat, crypto, and stablecoins." Product words flash: Buy. Sell. Trade. Send. PayBox. Stats flash, do not mix pages: "35M+ verified accounts" / "180+ countries".
+27.0-32.0 Full purple screen, white type: "Do more with your money." Cut to white ending: exact MoonPay logo sharp and centred, small line under it: "Buy. Sell. Swap. Send." Hold last frame 0.4s maximum. No static hold, no black ending.
+
+LOCKED FIGURES — EXACT, NOTHING ELSE
+Buy ₦150,000 HYPE = 1.609212 HYPE. Confirm total ₦150,000.00, Pay with card. Swap 0.2 BTC -> 9,126.32 USDT. Balance ₦1,284,500.00. Lines: "Don't forget the first rule." / "You built it." / "You earned it." / "Now you can. Invest it." / "Grow your money." / "Do more with your money." / "Buy. Sell. Swap. Send."
+
+NEVER SHOW
+Receive screen, wallet addresses, QR codes, real phone notifications, real balances/amounts, card details, raw recordings, privacy mask blocks, zero balances, X Games, Whop branding/orange/stocks/people, invented stats or screens, cropped logo, tiny unreadable UI.
+
+SOUND
+Supplied song as spine. Cue sheet required: logo pulse, word morphs, cursor clicks, notification pops, balance count ticks, chart draw, tab click, soft keypad taps, confirm click, swap whoosh, final lockup hit. No beep tones.
+
+DELIVERY PROOF
+Storyboard stills, first-5s proof, final 1080p cut, tool-per-shot log with timestamps, render settings, sound cue sheet, checklist proving: every app recording visibly used and rebuilt clean, locked figures exact, logo uncropped, no masks/zero/QR, no ghost text, ending hold 0.4s. Name anything unverified plainly.
+GitHub repos: see GITHUB-REPOS.md in pack. Use Remotion/GSAP/Motion/three.js shader etc with tool-per-shot proof; name anything not actually used.
