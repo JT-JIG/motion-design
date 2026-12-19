@@ -1,0 +1,1746 @@
+Send El this as FIX 13 — GATE 04B: Final Character Animation Polish.
+
+I’ve checked the previous production notes too. They already established a working frame-by-frame animation pipeline, so this prompt preserves that work and targets the remaining stiffness without introducing another redesign.
+
+⸻
+
+BIFU — FIX 13 / GATE 04B
+
+Final surfing animation polish, organic character mechanics and reference fidelity
+
+The Gate 04 surfing preview has been reviewed at normal speed, half speed and against the original yellow motion reference.
+
+The current version is approximately 85–90% of the way toward the intended result. The visual direction is approved for continuation. The character design, ticket design, composition, colour palette, official animated sticker aesthetic and overall action choreography must be preserved.
+
+The remaining work concerns character mechanics, weight distribution, articulation, secondary motion and the natural relationship between BB’s individual body parts.
+
+This is a precision animation polish pass.
+
+Do not restart the animation.
+Do not redesign BB.
+Do not introduce a new art direction.
+Do not reinterpret the entire action.
+Do not regenerate previously approved material unnecessarily.
+
+Continue from the existing editable Gate 04 source files.
+
+⸻
+
+01 — Project context and scope
+
+Remember that this four-second surfing animation is a production test belonging to a much larger BiFu promotional film.
+
+The complete film structure remains intact.
+
+Timeline	Scene
+00–04s	Envelope opening
+04–07s	Ticket reveal
+07–10s	Transformation and mounting
+10–18s	BB surfing on the Luxe Pass
+18–26s	Breakout and chains transforming into confetti
+26–36s	Humorous wealth sequence
+36–43s	Wake-up sequence
+43–45s	Final brand payoff
+
+This task concerns only the existing four-second surfing test.
+
+Do not generate the remaining film yet.
+
+Do not forget, remove, replace or restructure the opening envelope sequence or any previously established scene.
+
+Once this animation language is approved, it will become the movement standard for the other character-driven sections of the film.
+
+The immediate objective is to establish a reliable, reusable, expressive BB animation system.
+
+⸻
+
+02 — Mandatory source inspection
+
+Before making any changes, reopen and inspect the existing production materials.
+
+Required files
+
+* BiFu-Fix13-Gate04-Editable-Source.zip
+* BiFu-Fix13-Gate04-Extension-Source-Checkpoint.zip
+* BiFu-Fix13-Gate04-Surf-4s.mp4
+* BiFu-Fix13-Gate04-Surf-Half-Speed-8s.mp4
+* BiFu-Fix13-Gate04-Surf-4s-Two-Way.mp4
+* BiFu-Fix13-Gate04-All-120-Frame-Index.pdf
+* BiFu-Fix13-Gate04-Late-Transitions-f088-098.pdf
+* BiFu-Fix13-Gate04-QC-Measurements.json
+* BiFu-Fix13-Gate04-Tools-and-QC.md
+
+Also inspect the approved Gate 03B editable source, original yellow action reference and official BB Boy animated sticker assets from the BiFu repository.
+
+Inspect the actual animated assets, including their original frame durations, transparent edges, changing silhouettes and held drawings.
+
+Do not rely exclusively on the previously extracted contact sheets.
+
+Study the original animated WebP files at their native playback timing.
+
+Official BB animation references
+
+Asset	Study
+#104 — Gold rocket ride	Confident riding posture, pointing gesture, facial attitude, balance
+#93 — Running reach	Shoulder articulation, arm extension, glove construction and dynamic movement
+#98 — Compressed landing	Weight absorption, knee compression, compact silhouette and recovery
+#99 — Reaction	Eyelid timing, subtle facial acting, gold smile and expression transitions
+
+Search the repository for additional official animated BB assets demonstrating balancing, leaning, crouching, riding, pointing or recovering from movement.
+
+Use additional assets only when they provide relevant anatomical or animation information.
+
+Do not introduce unrelated sticker props, text, rockets, arrows or accessories.
+
+⸻
+
+03 — Establish the correct animation hierarchy
+
+There are three separate sources of creative authority.
+
+A. Original yellow surfing reference
+
+This determines:
+
+* Action choreography.
+* Timing.
+* Gesture direction.
+* Relative duration of poses.
+* Movement rhythm.
+* Timing of compression and recovery.
+* Relationship between arm and body movement.
+* Overall surfing attitude.
+
+B. Official BB Boy animated stickers
+
+These determine:
+
+* Character identity.
+* Head construction.
+* Horn shapes.
+* Eye construction.
+* Eyelid behaviour.
+* Mouth design.
+* Glove anatomy.
+* Arm thickness.
+* Sneaker construction.
+* Body proportions.
+* Outline treatment.
+* Character deformation language.
+
+C. Approved Gate 04 artwork
+
+This determines:
+
+* Scene composition.
+* Ticket design.
+* Character placement.
+* Screen direction.
+* Background colour.
+* BiFu logo position.
+* Speed graphics.
+* Existing camera framing.
+* Overall visual presentation.
+
+Respect all three sources simultaneously.
+
+The yellow reference supplies the performance. The official stickers supply the character language. Gate 04 supplies the established production design.
+
+⸻
+
+04 — Preserve the approved first two seconds
+
+Gate 03B was previously approved.
+
+Frames f000–f059 must remain locked in the main Gate 04B deliverable.
+
+The previous Gate 04 production report confirmed that all 60 approved frames were preserved successfully.
+
+Maintain this requirement.
+
+Do not:
+
+* Redraw these frames.
+* Change their timing.
+* Reposition BB.
+* Alter the ticket.
+* Change the facial expression.
+* Apply new smoothing.
+* Apply global deformation.
+* Change the speed lines.
+* Introduce new colour grading.
+* Add new camera animation.
+* Introduce new frame interpolation.
+
+Where the existing pipeline supports it, retain the previously approved encoded section through stream copying.
+
+Verify the original authored PNG hashes and decoded frame equality again.
+
+If an improvement to the earlier sweep is desirable, document it separately as an optional future revision. Keep it outside the main Gate 04B render.
+
+All primary polish work begins at f060.
+
+⸻
+
+05 — Main problem to solve
+
+The current version has a convincing character design and reasonably accurate gesture timing.
+
+However, some movement still feels like independently rotating illustration components.
+
+The most visible symptoms are:
+
+* Angular elbow construction.
+* An arm that appears to move independently from the shoulder.
+* A relatively stationary torso during the long cruising section.
+* Limited visible redistribution of body weight.
+* Wrist rotation that occasionally resembles a rigid pivot.
+* A glove silhouette that can become difficult to interpret.
+* A raised pointing pose with a slightly mechanical elbow shape.
+* Insufficient connection between the arm returning and BB recovering from his crouch.
+
+The objective is to make BB feel like a living cartoon character actively balancing on a fast-moving golden ticket.
+
+The audience should feel that:
+
+* BB is carrying his own weight.
+* His knees are supporting him.
+* His gripping hand is stabilising him.
+* His free arm is controlling his balance.
+* His upper body responds to the direction of movement.
+* His wrist and fingers follow the energy coming from his shoulder.
+* His expression communicates effortless confidence.
+
+All these qualities must remain visible even when the background speed graphics are temporarily removed.
+
+⸻
+
+06 — Performance direction
+
+BB’s personality throughout this shot should be:
+
+* Effortlessly cool.
+* Slightly mischievous.
+* Relaxed.
+* Confident.
+* In control.
+* Enjoying the ride.
+* Familiar with the speed.
+* Unbothered by the surrounding chaos.
+
+Imagine someone who has performed this manoeuvre hundreds of times.
+
+He requires very little effort to maintain his balance.
+
+Avoid exaggerated nervousness, frantic balancing, random waving, excessive excitement or hyperactive movement.
+
+The performance must contain restraint.
+
+The original yellow character has a particularly effective combination of expressive movement and deliberate stillness. Preserve that quality.
+
+⸻
+
+07 — Frame-accurate animation plan
+
+Maintain the existing production specification.
+
+* Duration — 4.000 seconds.
+* Frame rate — 30 fps.
+* Total frames — 120.
+* Frame numbering — f000–f119.
+* Resolution — 1920 × 1080.
+* Aspect ratio — 16:9.
+* Original action reference — f138–f257.
+* Original timing relationship — one corresponding source frame per output frame.
+
+Do not arbitrarily redistribute the animation timing.
+
+Output frames	Normal speed	Half speed	Action
+f000–024	0.00–0.83s	0.00–1.67s	Confident pointing pose
+f025–030	0.83–1.03s	1.67–2.07s	Arm sweeps backward
+f031–059	1.03–2.00s	2.07–4.00s	Established low cruise
+f060–074	2.00–2.50s	4.00–5.00s	Sustained balance
+f075–085	2.50–2.87s	5.00–5.73s	Controlled weight adjustment
+f086–089	2.87–3.00s	5.73–6.00s	Preparation for return
+f090–095	3.00–3.20s	6.00–6.40s	Return to pointing
+f096–103	3.20–3.47s	6.40–6.93s	Gesture settlement
+f104–119	3.47–4.00s	6.93–8.00s	Confident final hold
+
+The subdivisions inside the existing cruising and settlement sections are working guides. Preserve the source’s actual visible beats and held drawings.
+
+⸻
+
+08 — Detailed frame-by-frame polish
+
+Phase A — f060–f074
+
+Sustained low surfing position
+
+This section continues directly from the approved Gate 03B animation.
+
+Frame f060 must preserve the existing character pose established at f059.
+
+There must be absolutely no visible transition at the two-second boundary.
+
+Maintain:
+
+* The exact starting head angle.
+* The established eye position.
+* The established free-arm position.
+* Both sneaker contact points.
+* The gripping glove contact.
+* Ticket perspective.
+* Existing lighting.
+* Existing character scale.
+* Existing outline.
+
+Continue the background speed lines naturally across the boundary.
+
+Body behaviour
+
+BB should appear to be travelling at a sustained speed while maintaining his low centre of gravity.
+
+Introduce only the smallest necessary adjustment to suggest active balance.
+
+Allow his upper body to settle into the crouch through a slight change in the relationship between his chest, raised knee and supporting shoulder.
+
+The motion should originate in the supporting leg and torso.
+
+The head should inherit a smaller amount of the resulting movement.
+
+The free arm should react last.
+
+Avoid moving every component by the same amount.
+
+Suggested displacement limits
+
+These are starting limits for the polish at 1920 × 1080, subject to visual comparison with the original reference.
+
+* Upper torso displacement — approximately 2–4 pixels.
+* Head displacement — approximately 2–5 pixels.
+* Additional head rotation — approximately 0.5–1.5 degrees.
+* Shoulder displacement — approximately 2–4 pixels.
+* Wrist compensation — approximately 3–6 pixels.
+* Supporting knee adjustment — approximately 2–4 pixels.
+
+Do not apply these as independent periodic animations.
+
+They should combine into a single coherent adjustment in weight.
+
+Do not force movement where the original reference contains a deliberate hold.
+
+⸻
+
+Phase B — f075–f085
+
+Controlled weight adjustment
+
+This is where the current preview risks feeling too stationary.
+
+The solution must come from character acting and changes in body relationships.
+
+Introduce a subtle shift in BB’s weight while he maintains the same overall cruising silhouette.
+
+The movement should communicate that the ticket is carrying him forward and that he is constantly responding to its movement.
+
+Leg mechanics
+
+The raised knee should retain its present position in the composition while showing a subtle change in compression.
+
+The supporting knee should absorb the adjustment.
+
+Both sneakers must remain attached to their existing positions on the ticket.
+
+The visible ankle and leg angles may change slightly to accommodate the compression.
+
+Do not flatten or stretch the sneaker artwork to simulate leg movement.
+
+Torso mechanics
+
+Allow the upper body to move fractionally closer to the raised knee.
+
+Maintain the compact silhouette observed in official sticker #98.
+
+BB should retain his characteristic rounded, slightly block-shaped body.
+
+Avoid creating a human chest, human waist or additional anatomical divisions that do not exist in the official design.
+
+Head mechanics
+
+The head should participate in the weight adjustment.
+
+Allow a subtle change in its angle and relationship to the shoulders.
+
+Because BB’s head and body are visually interconnected, solve this through controlled silhouette changes and properly authored poses.
+
+Avoid rotating the entire black shape around a single central pivot.
+
+The horn positions should remain consistent with the updated head perspective.
+
+Free-arm mechanics
+
+The extended arm should continue trailing behind BB.
+
+It should feel supported by the shoulder and influenced by the airflow.
+
+Keep the free glove behind the body on the same side as the approved animation.
+
+Ensure a slight, graceful curve through the arm.
+
+The glove should remain relaxed.
+
+The fingers should remain together in an aerodynamic silhouette appropriate to the reference.
+
+Do not turn this movement into a wave.
+
+⸻
+
+Phase C — f086–f089
+
+Preparation for the return gesture
+
+This is a particularly important section.
+
+The returning arm should feel motivated by BB changing his balance.
+
+Before the free hand begins travelling upward, establish a very small preparatory change through the supporting body.
+
+This preparation must remain within the original low-cruise timing.
+
+f086
+
+* Maintain the existing low-cruise silhouette.
+* Keep the free arm extended.
+* Preserve the half-lidded expression.
+* Maintain a stable gripping glove.
+* Establish the supporting knee as the source of the upcoming recovery.
+
+f087
+
+* Allow a slight redistribution of shoulder weight.
+* Maintain the existing overall position of the trailing glove.
+* Introduce a small change in the elbow curvature.
+* Keep the ticket stable.
+
+f088
+
+* Begin subtly releasing compression through the torso.
+* Allow the free shoulder to become slightly lighter.
+* Keep the wrist trailing behind.
+* Maintain the original head attitude.
+* Preserve the directional energy.
+
+f089
+
+* Complete the preparation.
+* Keep the hand visibly within the trailing-arm pose.
+* Maintain a clean uninterrupted silhouette.
+* Ensure that the next frame can begin the upward action naturally.
+
+Do not introduce an obvious downward dip, bounce or wind-up unless the reference supports it.
+
+The preparation should be felt more than consciously noticed.
+
+⸻
+
+Phase D — f090–f095
+
+Principal correction — returning arm gesture
+
+This is the highest-priority section of Gate 04B.
+
+The six-frame return gesture needs the most attention.
+
+The current timing is already close to the reference. Retain that timing while improving the actual drawings and articulation.
+
+The previous version’s elbow becomes too angular as it approaches the raised pose.
+
+The arm should travel through a continuous organic curve.
+
+The movement should propagate through the character in the following order.
+
+1. Supporting leg releases a small amount of compression.
+2. Torso recovers.
+3. Free shoulder begins to lift.
+4. Upper arm travels into the new position.
+5. Elbow folds naturally.
+6. Forearm follows the movement.
+7. Wrist rotates.
+8. Fingers complete the pointing gesture.
+9. Head and shoulder settle into the recovered pose.
+
+These actions overlap within the existing six-frame movement.
+
+Do not turn them into nine separate sequential beats.
+
+f090 — Release
+
+Begin from the previous trailing-arm silhouette.
+
+The shoulder initiates the return.
+
+* Slight recovery in the torso.
+* Small lift through the free shoulder.
+* Elbow begins to travel upward.
+* Glove retains most of its previous trailing position.
+* Wrist remains relaxed.
+* Fingers remain grouped.
+* Gripping glove stays fixed.
+* Both feet remain anchored.
+
+Avoid moving the glove upward before the shoulder has begun responding.
+
+f091 — Initial upward sweep
+
+The upper arm carries the movement.
+
+* Establish a curved line of action from the shoulder toward the wrist.
+* Allow the forearm to lag slightly.
+* Begin a natural wrist rotation.
+* Preserve the outgoing glove silhouette long enough to make the transition readable.
+* Allow the head to begin recovering from its lower angle.
+* Maintain a slight sense of resistance through the shoulder.
+
+The arm must have a pleasing organic contour.
+
+Avoid a perfectly straight diagonal stick.
+
+f092 — Travelling breakdown
+
+This is the main transitional drawing.
+
+* The free elbow travels outward and upward.
+* The forearm begins catching up.
+* The wrist continues turning toward the raised pointing orientation.
+* The hand begins changing from its extended cruising silhouette.
+* The index finger starts separating naturally from the other fingers.
+* The remaining fingers begin curling.
+* The thumb begins repositioning.
+* The torso continues its small recovery.
+
+The transition must be anatomically understandable even when paused.
+
+There must be no disappearing fingers, merged glove shapes or sudden changes in the number of visible digits.
+
+f093 — Acceleration and gesture formation
+
+The arm approaches the upper half of its travel.
+
+* Maintain the natural curved elbow.
+* Increase the vertical orientation of the forearm.
+* Allow the wrist to follow the arc.
+* Make the emerging pointing gesture increasingly readable.
+* Curl the remaining fingers into the official BB glove construction.
+* Maintain a clear visual gap between the glove and nearest horn.
+* Allow a subtle change in BB’s head angle.
+
+The free arm should continue to feel connected to the torso throughout this frame.
+
+f094 — Near-arrival
+
+The pointing gesture becomes clearly established.
+
+* Index finger is nearly extended.
+* Thumb is correctly positioned.
+* Remaining fingers form a compact rounded shape.
+* Forearm approaches the raised orientation.
+* Elbow retains a soft bend.
+* Shoulder begins decelerating.
+* Torso approaches its recovered position.
+
+Avoid creating an exact right-angle elbow.
+
+The pose must remain expressive and comfortable.
+
+f095 — Arrival
+
+Match the original reference’s near-complete raised point.
+
+* The finger should already read as a pointing finger.
+* The glove should be clearly separated from the horn silhouette.
+* The forearm should appear relaxed.
+* The upper arm should contain a gentle curve.
+* The shoulder should support the gesture.
+* The head should carry the confident attitude.
+* The gripping glove and sneakers remain anchored.
+* The torso should have recovered enough to communicate the completion of the movement.
+
+Do not delay the recognisable gesture beyond the action reference.
+
+⸻
+
+09 — Arm construction and deformation
+
+The free arm is currently the most important visual weakness.
+
+Rebuild its transitional geometry where necessary using editable vector paths.
+
+Required construction
+
+Establish a consistent arm model containing:
+
+* Shoulder attachment.
+* Upper-arm direction.
+* Elbow location.
+* Forearm direction.
+* Wrist attachment.
+* Glove cuff.
+* Glove body.
+* Finger construction.
+
+Use smooth Bézier contours or equivalent properly controlled vector geometry.
+
+The elbow may be represented internally as an articulated joint, but the rendered silhouette must resemble a naturally bending cartoon arm.
+
+Elbow design
+
+The outside contour of the elbow should form a smooth convex transition.
+
+The inside contour should form a controlled, tighter curve.
+
+Maintain a natural difference between the inside and outside curves.
+
+Avoid:
+
+* A hard triangular elbow.
+* A sharp V-shaped joint.
+* A visible hinge.
+* A rectangular elbow.
+* Two straight sticks joined at a corner.
+* A circular mechanical joint.
+* A sudden change in line thickness.
+* A collapsing inner contour.
+
+The elbow should resemble the flexible arm construction seen in the official BB animated assets.
+
+Arm thickness
+
+Maintain a consistent relationship between the upper arm and forearm.
+
+Allow subtle perspective-related tapering where appropriate.
+
+Preserve the official arm thickness and white sticker border.
+
+Do not stretch the arm endlessly to satisfy a misplaced wrist target.
+
+Adjust the shoulder, elbow and wrist together.
+
+Arm-length consistency
+
+Track the centreline distance from the shoulder to the elbow and from the elbow to the wrist.
+
+Monitor frame-to-frame changes.
+
+Any variation should be attributable to:
+
+* Foreshortening.
+* Perspective.
+* Intentional cartoon deformation.
+* A deliberately authored change in silhouette.
+
+Flag unexpected length changes for manual inspection.
+
+Do not make the arm rubbery.
+
+⸻
+
+10 — Wrist, glove and finger animation
+
+The glove is a major part of BB’s personality.
+
+Give it the same level of attention as the face.
+
+Cruising glove
+
+During the extended low cruise, the free hand must communicate a relaxed, aerodynamic, palm-down or edge-on balancing gesture consistent with the yellow reference.
+
+The hand should appear to trail through the air.
+
+Requirements:
+
+* Clear wrist attachment.
+* Recognisable glove cuff.
+* Relaxed grouped fingers.
+* Correct thumb placement.
+* Consistent perspective.
+* Clean finger separation.
+* Slightly tapered outward silhouette.
+* No accidental fist.
+* No accidental upward-facing open palm.
+* No floating glove.
+
+Study the official #93 hand construction, adapting it to the required direction and perspective.
+
+Rotating glove
+
+As the hand returns upward, construct proper intermediate glove drawings.
+
+At minimum, evaluate whether separate drawings are needed for:
+
+1. Fully extended cruising hand.
+2. Slightly rotated trailing hand.
+3. Three-quarter travelling hand.
+4. Partially curled transitional hand.
+5. Emerging pointing finger.
+6. Established pointing glove.
+7. Relaxed final pointing glove.
+
+Retain held glove drawings where they improve clarity.
+
+Do not rotate a single flat glove sprite through every orientation.
+
+The visible palm, thumb and knuckles should change logically as the wrist rotates.
+
+Pointing glove
+
+Use official sticker #104 as the principal reference.
+
+The final pointing hand must contain:
+
+* A clearly extended index finger.
+* A rounded fingertip.
+* A visible and correctly attached thumb.
+* Curled supporting fingers.
+* A compact palm.
+* A readable glove cuff.
+* Consistent internal black linework.
+* The established white sticker outline.
+
+Maintain the intended digit count of the official BB design.
+
+Do not introduce realistic human hand anatomy.
+
+The glove must remain stylised, compact and recognisable at mobile viewing size.
+
+⸻
+
+11 — Phase E — f096–f103
+
+Follow-through and settlement
+
+Once the finger reaches its raised position, the character should settle naturally.
+
+The current version risks appearing to lock into the final pose too abruptly.
+
+Create a small, controlled completion of the movement.
+
+f096–f097
+
+* Complete the pointing silhouette.
+* Finish the wrist rotation.
+* Allow the forearm to reach its resting direction.
+* Allow the shoulder to decelerate.
+* Maintain the established body recovery.
+* Keep the facial expression confident.
+
+f098–f099
+
+Introduce a very small amount of follow-through if supported by the surrounding movement.
+
+Suggested maximum starting values:
+
+* Wrist displacement — 2–4 pixels.
+* Additional wrist rotation — 1–2 degrees.
+* Shoulder settlement — 1–3 pixels.
+* Head compensation — approximately 1 degree or less.
+
+These should remain subtle.
+
+Avoid a visible spring effect.
+
+f100–f101
+
+* Allow the wrist to settle.
+* Allow the shoulder to return to its comfortable position.
+* Maintain the curved elbow.
+* Allow the torso to finish absorbing the movement.
+* Maintain stable facial construction.
+
+f102–f103
+
+Resolve the final pose.
+
+The movement should feel complete.
+
+The audience should recognise that BB has effortlessly returned to his confident pointing gesture.
+
+No secondary wave.
+
+No extra pointing action.
+
+No unnecessary bounce.
+
+No exaggerated elastic overshoot.
+
+⸻
+
+12 — Phase F — f104–f119
+
+Final confident hold
+
+The final hold should communicate satisfaction and complete control.
+
+Maintain:
+
+* Raised index finger.
+* Soft elbow curvature.
+* Comfortable shoulder.
+* Stable supporting glove.
+* Compressed riding legs.
+* Confident half-lidded expression.
+* Small gold smile.
+* Existing ticket orientation.
+* Existing direction of travel.
+
+The original reference intentionally holds its final gesture.
+
+Respect that timing.
+
+Allow intentional repeated character drawings where appropriate.
+
+The surrounding motion graphics may continue travelling naturally.
+
+Do not introduce constant idle motion simply to ensure every frame is different.
+
+BB should look composed.
+
+Do not add a new wink, large grin, surprise expression, celebratory hand wave, jump or new action during the final hold.
+
+If the existing official #99 smile treatment is already present, preserve its identity and ensure that it integrates cleanly with the facial construction.
+
+⸻
+
+13 — Head and torso mechanics
+
+BB’s head is a significant portion of his overall silhouette.
+
+Even small errors in its movement can make the animation feel rigid.
+
+Required behaviour
+
+During the low cruise:
+
+* BB leans into the direction of travel.
+* His head remains slightly compressed toward the raised knee.
+* His eyes retain the cool riding attitude.
+* The head responds subtly to changes in weight.
+
+During the return gesture:
+
+* His torso begins recovering.
+* The shoulder lifts.
+* The head follows through a small controlled change in orientation.
+* His gaze remains coherent.
+* The horn silhouette shifts consistently with the head.
+
+During settlement:
+
+* The head reaches its comfortable angle.
+* The eyes continue facing the intended direction.
+* His gold smile remains stable.
+* The final pose reads clearly.
+
+Construction restrictions
+
+Do not introduce a conventional human neck.
+
+Do not separate the head artificially from the main black silhouette.
+
+Do not create an excessive vertical stretch.
+
+Do not rotate only the facial features while leaving the surrounding head construction unchanged.
+
+Do not allow the horns to remain stationary while the head moves beneath them.
+
+Maintain the distinctive official BB shape throughout.
+
+⸻
+
+14 — Facial animation and acting
+
+The face should remain restrained.
+
+BB’s personality is communicated primarily through confident eyelids, a small gold smile and the attitude of his whole body.
+
+Eyes
+
+Preserve:
+
+* Official eye proportions.
+* White eye construction.
+* Black pupil shapes.
+* Existing half-lidded expression.
+* Correct eye spacing.
+* Consistent relationship between eyelids and eyes.
+
+If necessary, introduce an extremely small gaze adjustment during the cruising section.
+
+The adjustment must relate to the surfing direction.
+
+Avoid random pupil movement.
+
+Eyelids
+
+Reference #99 for the way the official character changes expression.
+
+Do not automatically insert a blink.
+
+A blink should only be added if it is supported by the action, reference timing and existing approved expression direction.
+
+For this polish pass, preserving the established confident gaze is preferable.
+
+Mouth
+
+Maintain the existing official gold smile.
+
+Ensure:
+
+* Stable attachment to the face.
+* Consistent thickness.
+* Clean curvature.
+* Consistent gold colour.
+* Appropriate perspective.
+* No drifting.
+* No accidental stretching.
+* No black contamination around the edges.
+
+Any expression change must be supported by an intentional drawing.
+
+Horns
+
+Maintain consistent horn construction.
+
+The horns must follow the head naturally.
+
+Avoid:
+
+* Horn flickering.
+* Changing horn lengths.
+* Changing horn thickness.
+* Floating horn tips.
+* Unintended shape morphing.
+* Tangencies with the pointing glove.
+
+⸻
+
+15 — Weight, balance and physical contact
+
+The performance must communicate that BB is physically travelling on the ticket.
+
+Establish three primary contact anchors.
+
+Anchor A — Front sneaker
+
+Maintain the existing contact position on the Luxe Pass.
+
+The sneaker must remain attached to the ticket surface throughout the movement.
+
+The knee may move above the ankle.
+
+The foot must remain mechanically believable.
+
+Anchor B — Rear sneaker
+
+Maintain the existing supporting position.
+
+Allow the leg to compress or recover around the established contact point.
+
+Do not let the sneaker slide along the printed ticket.
+
+Anchor C — Gripping glove
+
+The gripping glove must remain attached to the same ticket edge.
+
+Maintain:
+
+* Finger overlap.
+* Glove-to-ticket contact.
+* Correct occlusion.
+* Existing grip direction.
+* Existing perspective.
+* Existing wrist attachment.
+
+The supporting arm must adapt to any torso adjustment while retaining the glove’s position.
+
+Do not allow the gripping hand to move simply because the torso changes.
+
+Contact verification
+
+Track all three anchors in ticket-local coordinates.
+
+Target zero unintended movement in the authored geometry.
+
+Inspect any deviation exceeding approximately one pixel at native resolution.
+
+Check the rendered results visually because antialiasing and compression can create small apparent differences.
+
+No foot sliding.
+
+No floating soles.
+
+No glove detachment.
+
+No ticket penetration.
+
+No disconnected limbs.
+
+⸻
+
+16 — Ticket design and behaviour
+
+Preserve the existing approved golden Luxe Pass artwork.
+
+Maintain:
+
+* Golden base colour.
+* Printed LUXE PASS lettering.
+* Ticket notches.
+* Border construction.
+* Internal linework.
+* Existing highlights.
+* Existing perspective.
+* Existing thickness.
+* Existing scale.
+* Existing placement.
+* Existing shadow treatment.
+
+The ticket is a solid object supporting BB’s weight.
+
+Do not introduce excessive bending.
+
+Do not make the ticket behave like cloth, paper fluttering in the wind or a liquid surface.
+
+Do not introduce an additional ticket rotation to compensate for weak character movement.
+
+Preserve the established ticket trajectory throughout this pass.
+
+All typography must remain stable and correctly spelled.
+
+Do not allow ticket corners or decorative elements to change shape between frames.
+
+⸻
+
+17 — Lighting and visual integration
+
+Maintain the official animated sticker visual language established in Gate 04.
+
+BB should retain a rich charcoal-black body with sufficient tonal variation to distinguish his limbs and facial construction.
+
+Character lighting
+
+Preserve:
+
+* Existing directional lighting.
+* Subtle official sticker shading.
+* Soft internal tonal variation.
+* Consistent black levels.
+* Clear separation between body and limbs.
+* Existing dimensionality.
+
+Avoid:
+
+* Metallic black surfaces.
+* Excessive glossy reflections.
+* Heavy rim lighting.
+* Artificial neon edges.
+* Photorealistic reflections.
+* Plastic toy shading.
+* Strong atmospheric bloom.
+* Unmotivated moving highlights.
+
+The character should remain consistent with the official animated sticker collection.
+
+Glove lighting
+
+Keep the gloves clean and white.
+
+Use restrained light-grey internal modelling where appropriate.
+
+Preserve the distinction between the glove’s white fill and the surrounding white sticker outline through the approved internal linework.
+
+Avoid overexposed gloves that lose finger definition.
+
+Ticket lighting
+
+Maintain the existing gold gradients and printed detail.
+
+Where BB contacts the ticket, preserve subtle contact information that helps establish weight.
+
+Any contact shading should remain:
+
+* Small.
+* Soft.
+* Directionally consistent.
+* Attached to the relevant contact.
+* Stable throughout the animation.
+
+Do not add large cinematic shadows.
+
+Do not introduce an animated lighting sweep during this pass.
+
+⸻
+
+18 — White sticker outline integrity
+
+The white outline is a major component of the official BB visual identity.
+
+Maintain its consistency throughout all new poses.
+
+Requirements:
+
+* Consistent apparent border thickness.
+* Smooth external contours.
+* Clean curves.
+* Stable antialiasing.
+* Accurate silhouette coverage.
+* Correct treatment of overlapping limbs.
+* Appropriate separation between fingers.
+* Stable horn borders.
+
+Where possible, construct the external sticker outline from the combined visible character silhouette.
+
+Avoid accumulating multiple separate white borders where connected components meet.
+
+Pay particular attention to:
+
+* Shoulder attachment.
+* Elbow bend.
+* Wrist and cuff.
+* Glove fingers.
+* Horn tips.
+* Sneaker soles.
+* Gripping glove and ticket intersection.
+* Raised knee against the torso.
+
+There must be no one-frame flashes of white, detached outlines, outline inflation, crawling edges or pinholes.
+
+Inspect the animation at 200% and 400% magnification.
+
+⸻
+
+19 — Background and speed graphics
+
+Preserve the existing approved background composition.
+
+Maintain:
+
+* Yellow background.
+* BiFu logo in the upper-left corner.
+* Diagonal dark speed strokes.
+* Gold accent strokes.
+* Small white accents.
+* Existing sparkles.
+* Existing direction of travel.
+* Existing graphic density.
+
+Ensure the background continues moving smoothly across the f059–f060 boundary.
+
+The speed graphics must support the sense of forward travel.
+
+They must never obscure:
+
+* The eyes.
+* The raised finger.
+* The free glove.
+* The gripping glove.
+* The sneakers.
+* The LUXE PASS lettering.
+* The BiFu logo.
+
+Do not add new decorative elements to disguise weak movement.
+
+Do not add:
+
+* Additional logos.
+* Floating coins.
+* Cryptocurrency symbols.
+* Unrequested text.
+* Lens flares.
+* Large particles.
+* Smoke.
+* Fire.
+* Water splashes.
+* New transitions.
+* Camera shake.
+
+Keep the current composition clean and intentional.
+
+⸻
+
+20 — Animation principles to apply
+
+Apply traditional character animation principles selectively.
+
+Anticipation
+
+Use the small redistribution of weight before the returning gesture.
+
+Keep it within the existing timing.
+
+Arcs
+
+Track the movement of:
+
+* Shoulder.
+* Elbow.
+* Wrist.
+* Index fingertip.
+* Head centre.
+* Horn tips.
+
+The free wrist should describe a clean upward arc.
+
+Avoid unintended corners or abrupt reversals in the trajectory.
+
+Overlapping action
+
+The shoulder initiates.
+
+The forearm follows.
+
+The wrist completes the rotation.
+
+The fingers finish the gesture.
+
+These actions should feel connected.
+
+Follow-through
+
+Allow a small amount of residual movement at the wrist and shoulder after the return gesture.
+
+Keep it restrained.
+
+Squash and stretch
+
+Use controlled changes in compression through BB’s posture.
+
+Preserve his apparent volume and official silhouette.
+
+Avoid stretching the entire character vertically.
+
+Slow-in and slow-out
+
+Match the original reference’s spacing.
+
+Retain its quick action and intentional arrival.
+
+Avoid applying the same easing curve to every component.
+
+Solid drawing
+
+Every important transitional frame must remain anatomically understandable when paused.
+
+Appeal
+
+Preserve the clear gesture, readable silhouette and personality of official BB artwork.
+
+⸻
+
+21 — Timing and interpolation restrictions
+
+The main animation must retain the timing of the original yellow reference.
+
+The official BB assets contain deliberately held drawings and varying exposure durations.
+
+Respect that design language.
+
+Do not attempt to make every component continuously move at 30 unique poses per second.
+
+The final delivery remains 30 fps.
+
+The authored animation may contain:
+
+* Single-frame breakdowns.
+* Two-frame exposures.
+* Held drawings.
+* Distinct gesture poses.
+* Controlled transitions.
+
+Use these according to the source and performance.
+
+Do not use:
+
+* Optical-flow interpolation.
+* AI-generated in-between frames.
+* Automatic frame blending.
+* Global motion smoothing.
+* Uncontrolled mesh warping.
+* Crossfading between character poses.
+* Whole-character sinusoidal bobbing.
+* Generic spring animations.
+* Random procedural breathing.
+* Repeated elastic easing.
+* Artificial motion blur to hide drawing errors.
+
+The movement must be readable through the quality of the authored poses and their spacing.
+
+⸻
+
+22 — Technical implementation
+
+Continue using the existing working animation pipeline unless a specific technical limitation requires a change.
+
+Gate 04 previously used:
+
+* Python-generated layered SVG artwork.
+* Inkscape 1.4 native rasterisation.
+* FFmpeg 7.1.6.
+* FFprobe.
+* Pillow for visual evidence and comparison sheets.
+
+Preserve the editable vector-based workflow.
+
+Use the existing environment tools and verified installed versions.
+
+Do not introduce an entirely new rendering system for this polish pass.
+
+Suggested editable parameters
+
+Maintain independent control over the following properties wherever supported by the existing source.
+
+body_position
+body_lean
+body_compression
+head_orientation
+head_silhouette
+horn_orientation
+free_shoulder_position
+free_elbow_position
+free_elbow_curvature
+free_wrist_position
+free_wrist_rotation
+free_arm_thickness
+free_glove_drawing
+free_index_extension
+free_thumb_position
+supporting_shoulder_position
+supporting_elbow_curvature
+supporting_wrist_position
+grip_contact_anchor
+front_knee_position
+rear_knee_position
+front_ankle_position
+rear_ankle_position
+front_shoe_anchor
+rear_shoe_anchor
+eye_direction
+eyelid_shape
+mouth_drawing
+ticket_transform
+ticket_contact_points
+character_outline
+background_graphics
+
+These names are illustrative. Integrate the controls into the existing architecture without unnecessary restructuring.
+
+Keep important transitional poses manually editable.
+
+Use authored vector drawings wherever a change in perspective or silhouette cannot be represented convincingly through transformations.
+
+⸻
+
+23 — Required diagnostic reviews
+
+Before rendering the final deliverables, perform the following checks.
+
+Test A — Character-only playback
+
+Temporarily remove:
+
+* Background speed lines.
+* Sparkles.
+* Logo.
+* Decorative graphics.
+
+Retain BB and the ticket.
+
+Play the four-second sequence.
+
+Evaluate whether BB still communicates:
+
+* Balance.
+* Weight.
+* A clear low surfing pose.
+* A motivated return gesture.
+* A confident final pose.
+
+If all the perceived movement disappears when the background is removed, inspect the character mechanics again.
+
+Test B — Free arm hidden
+
+Temporarily hide the free arm.
+
+Review f060–f103.
+
+The torso and head should still communicate a subtle adjustment and recovery.
+
+The character should remain recognisable and balanced.
+
+This test must not be used as justification to add excessive body movement.
+
+Test C — Silhouette review
+
+Render BB as a single solid silhouette against a neutral contrasting background.
+
+Inspect:
+
+* Shoulder relationship.
+* Arm curvature.
+* Free-hand position.
+* Pointing gesture.
+* Horn separation.
+* Raised knee.
+* Supporting leg.
+* Ticket interaction.
+
+The action should remain understandable without facial details.
+
+Test D — Ticket stabilisation
+
+Stabilise the review around the ticket coordinates.
+
+Check:
+
+* Front sneaker drift.
+* Rear sneaker drift.
+* Gripping glove drift.
+* Contact consistency.
+* Joint attachment.
+* Body compression.
+
+Test E — Mobile-size readability
+
+Review at approximately:
+
+* 1920 × 1080.
+* 960 × 540.
+* 480 × 270.
+* 390 × 219.
+
+At the smallest review size, the viewer must still be able to distinguish the pointing hand, horns, eyes, smile, ticket and surfing posture.
+
+Test F — Consecutive-frame review
+
+Inspect every frame from f084 through f106.
+
+Pay particular attention to f089–f098.
+
+Review these frames forward, backward and at reduced playback speed.
+
+Check for changes that may be difficult to see at normal speed.
+
+⸻
+
+24 — Reference comparison and measurable verification
+
+Produce a native-timing comparison against the original yellow reference.
+
+Maintain the exact source relationship.
+
+BB f000 = Reference f138
+BB f025 = Reference f163
+BB f030 = Reference f168
+BB f060 = Reference f198
+BB f089 = Reference f227
+BB f090 = Reference f228
+BB f095 = Reference f233
+BB f096 = Reference f234
+BB f103 = Reference f241
+BB f119 = Reference f257
+
+Do not retime the reference to improve the apparent match.
+
+Measure and inspect where practical:
+
+* Start of upward hand movement.
+* Completion of pointing gesture.
+* Duration of extended cruising pose.
+* Duration of final hold.
+* Wrist trajectory.
+* Elbow trajectory.
+* Shoulder movement.
+* Head-angle change.
+* Body compression and recovery.
+* Ticket-local contact positions.
+* Glove-to-horn separation.
+* Outline consistency.
+* First-half frame preservation.
+
+Use normalised coordinates when comparing differently proportioned characters.
+
+Do not expect an identical pixel silhouette from two different character designs.
+
+Report timing fidelity separately from anatomical and visual fidelity.
+
+Never claim an exact reference match based on only four selected still frames.
+
+⸻
+
+25 — Mandatory quality-control rejection criteria
+
+Reject the render internally and correct it before delivery if any of the following occurs.
+
+Character
+
+* BB’s identity changes.
+* Horn shapes drift.
+* Eye proportions change unexpectedly.
+* The mouth floats.
+* BB develops an unintended neck.
+* The body changes volume excessively.
+* A limb appears disconnected.
+* The arm resembles a mechanical hinge.
+* The elbow forms a sharp rectangular corner.
+* The wrist flips suddenly.
+* The glove changes size unexpectedly.
+* Fingers appear or disappear incorrectly.
+
+Motion
+
+* The returning gesture starts too early.
+* The raised point arrives late.
+* A new action is introduced.
+* The cruise becomes unnecessarily bouncy.
+* The body moves in a repetitive loop.
+* The arm moves independently from the shoulder.
+* The final pose snaps abruptly.
+* The character exhibits visible frame jitter.
+* The interpolation produces ghost limbs.
+* The motion appears artificially slowed.
+
+Contact
+
+* A sneaker slides.
+* A sneaker floats.
+* The supporting hand loses contact.
+* Fingers penetrate the ticket.
+* The ticket changes shape.
+* The ticket lettering drifts.
+* The character loses its centre of gravity.
+
+Rendering
+
+* White outline flicker.
+* Jagged edges.
+* Texture popping.
+* Unintended transparency.
+* Colour changes.
+* Duplicate body parts.
+* Background discontinuity.
+* Logo movement.
+* Incorrect frame count.
+* Incorrect duration.
+* Compression artefacts affecting the character.
+* Changes to the approved first 60 frames.
+
+⸻
+
+26 — Required deliverables
+
+Deliver the completed Gate 04B package directly in the chat.
+
+1. Clean normal-speed preview
+
+BiFu-Fix13-Gate04B-Surf-4s.mp4
+
+* 1920 × 1080.
+* 30 fps.
+* Exactly 4.000 seconds.
+* 120 frames.
+* Silent.
+* No review overlays.
+* No frame numbers.
+* No additional branding.
+
+2. Half-speed review
+
+BiFu-Fix13-Gate04B-Surf-Half-Speed-8s.mp4
+
+* Exactly 8.000 seconds.
+* 30 fps.
+* 240 displayed frames.
+* Each original frame displayed twice.
+* No optical flow.
+* No generated intermediate frames.
+* No frame blending.
+
+3. Original reference comparison
+
+BiFu-Fix13-Gate04B-Reference-Comparison.mp4
+
+Left panel — original yellow action reference.
+
+Right panel — polished Gate 04B.
+
+Include:
+
+* Accurate frame numbers.
+* Accurate timestamps.
+* Identical playback duration.
+* Unmodified source timing.
+* Full visible compositions.
+
+4. Before-and-after comparison
+
+BiFu-Fix13-Gate04-vs-Gate04B.mp4
+
+Left panel — existing Gate 04.
+
+Right panel — revised Gate 04B.
+
+Both versions must play in exact synchronisation.
+
+This comparison is particularly important because it will demonstrate whether the additional polish genuinely improves the animation.
+
+5. Three-way comparison
+
+BiFu-Fix13-Gate04B-Three-Way.mp4
+
+Include:
+
+1. Original yellow motion reference.
+2. Previous Gate 04.
+3. Polished Gate 04B.
+
+Use clear labels and allow the viewer to compare movement directly.
+
+6. Character-only diagnostic preview
+
+BiFu-Fix13-Gate04B-Character-Only.mp4
+
+Show BB riding the ticket without the background motion graphics.
+
+Use a neutral background that preserves the visibility of the white sticker outline.
+
+7. Transition breakdown
+
+BiFu-Fix13-Gate04B-Return-f084-106.pdf
+
+Include every consecutive frame from f084 through f106.
+
+Show enlarged views of:
+
+* Free shoulder.
+* Elbow.
+* Wrist.
+* Glove.
+* Head orientation.
+* Supporting knee.
+* Gripping glove.
+
+Include the previous version and revised version where useful.
+
+8. Complete frame index
+
+BiFu-Fix13-Gate04B-All-120-Frames.pdf
+
+Include all 120 final frames with legible frame numbers and timestamps.
+
+9. Editable production source
+
+BiFu-Fix13-Gate04B-Editable-Source.zip
+
+Include:
+
+* Updated animation scripts.
+* Editable vector artwork.
+* Pose definitions.
+* Keyframe data.
+* Required local assets where permitted.
+* Rendering instructions.
+* Dependency information.
+* Export commands.
+* Comparison-generation scripts.
+* Reproduction instructions.
+
+Preserve the previous Gate 04 source separately.
+
+10. QC documentation
+
+BiFu-Fix13-Gate04B-QC.md
+
+BiFu-Fix13-Gate04B-Measurements.json
+
+Report:
+
+* Tools actually used.
+* Source assets actually accessed.
+* Exact frames modified.
+* Exact frames preserved.
+* First-half hash verification.
+* Contact-anchor measurements.
+* Timing comparison.
+* Changes to the arm construction.
+* Changes to the torso and head.
+* Known remaining limitations.
+* Any deviations from the specified production requirements.
+
+Do not claim that a tool was used if it was unavailable.
+
+Do not invent measurements.
+
+Do not claim that the animation passed a visual inspection unless that inspection was genuinely performed.
+
+⸻
+
+27 — Final creative acceptance standard
+
+The final animation should feel as though the original artists responsible for the official BB Boy animated stickers were commissioned to animate BB performing the exact surfing action from the yellow reference.
+
+The movement should have:
+
+* The confidence of official sticker #104.
+* The articulation of official sticker #93.
+* The weight compression of official sticker #98.
+* The restrained facial personality of official sticker #99.
+* The action timing of the original yellow reference.
+* The established visual direction of Gate 04.
+
+The viewer should immediately understand that BB is surfing, balancing, trailing his arm and effortlessly returning to his confident pointing pose.
+
+The character should feel alive without becoming excessively animated.
+
+The animation must remain clean, expressive, graphic and suitable for a premium branded motion-design film.
+
+⸻
+
+28 — Execution instructions
+
+Proceed directly with the Gate 04B polish.
+
+Work from the existing editable Gate 04 production source.
+
+Preserve the approved first two seconds.
+
+Prioritise the following improvements in this exact order.
+
+1. Organic elbow construction.
+2. Shoulder-driven returning gesture.
+3. Correct wrist and glove rotation.
+4. Subtle body-weight redistribution.
+5. Head and torso coordination.
+6. Knee compression and recovery.
+7. Natural gesture settlement.
+8. Outline consistency.
+9. Contact integrity.
+10. Final playback quality.
+
+Render, inspect, correct and verify the results before delivery.
+
+Do not stop after providing a plan.
+
+Do not return only still images.
+
+Do not replace the requested animation with a storyboard.
+
+Do not generate the entire film.
+
+Do not proceed into Gate 05 automatically.
+
+Complete Gate 04B, deliver the review package and stop for my approval.
+
+The objective is to improve the existing performance while protecting everything that already works.
+
+⸻
+
+One thing I’d particularly insist on, JT: the before-and-after comparison. At this stage, it’s easy for the bot to spend another generation making microscopic changes and declare the animation improved. We need to see the original reference, Gate 04 and Gate 04B playing together before committing to the actual eight-second surfing scene.
