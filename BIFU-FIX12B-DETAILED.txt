@@ -1,0 +1,48 @@
+.fix12b-DETAILED — STANDALONE polish of Scene 1+2 combined. Dot: you do NOT need .fix12 open; every measurement you need is below. ONE continuous shot, 12s, 16:9, 1920x1080, 30fps. Keep structure, timing, penthouse golden-hour background, gold particles, LUXE PASS ticket design, BiFu logo top-left throughout. Polish ONLY the five faults JT flagged on the last render. Prove TOOL PLAN with run output (Remotion springs, Rapier physics, FFmpeg/ZzFX audio) — listing tools is not using them.
+
+BB BOY IP LOCK (must match official pack in EVERY frame — IP/brand fit is 30/100):
+- Glossy black blocky body; right side = two lobes of capital "B" with a clear notch between them (notch depth >=8% of body width, never smoothed away).
+- Two black bull horns, white dot centre forehead, tiny gold curved smile.
+- Eyes: cheerful CLOSED half-moons curving UP like upside-down U (∩ ∩), white arcs 6-8% of body width thick. No grey discs, no droopy/sleepy eyes, no pupils.
+- Thin black stick arms/legs, white cartoon gloves (4 fingers + thumb), chunky black-and-white sneakers with white laces.
+- Proportions never drift: body height:width, horn size, glove size locked from frame 0 to frame 360. Squash/stretch is temporary deformation only, always returns to model proportions.
+- Blink: ∩ arc height 100%->15%->100% over 6 frames at 1.2s and 7.0s. Smile widens 1.0x->1.6x at ticket glint (4.0s). Head tilt -4deg curious at open, +6deg delight at glint, spring damping 14, stiffness 120.
+
+FAULT 1 — ENVELOPE TOO BIG / COVERS FACE:
+- Envelope width = 55-60% of BB body width (30% smaller than last render), height = 38-42% of body height.
+- Envelope top edge stays BELOW the gold smile at all times; eyes, smile, forehead dot visible in 100% of frames. If any facial feature is occluded for even 1 frame = FAIL.
+- Held in front of lower body, both gloves gripping top corners, fingers wrapped over front face, thumbs behind. Contact shadows on envelope and body.
+- Ticket slides out ABOVE the envelope flap (ticket z-order in front of flap, behind nothing else): zero clipping, zero intersection frames, perforated edge and LUXE PASS text readable from 3.0s on.
+- Peel 0.5-2.0s: right glove pinches flap corner, flap bends with paper flex (bend radius eases, no rigid rotation). Ticket pull 2.0-4.0s: right glove grips ticket left edge, fingers front, thumb behind; gold glint + particle burst at 3.8s.
+
+FAULT 2 — STIFF ARMS / MITTEN HANDS:
+- Elbows bend 20-45deg through the peel and pull; no straight stick arm held static >0.5s (15 frames).
+- Gloves rotate with wrist follow-through lagging the arm by 3 frames; fingers curl tighter on grip (curl increases over 6 frames), release finger-by-finger over 8 frames when envelope drops.
+- Arms counter-sway opposite hips (hips sway +-2% body width, arms opposite phase) during step-on and surf.
+- Gloves never intersect body, envelope, or ticket. Floating glove with no contact = FAIL.
+
+FAULT 3 — BODY WEIGHT / SQUASH:
+- Breathing from frame 0: body scale 100%<->101.5% every 2.4s, never fully static.
+- Anticipation dip 4% height 0.3s before step-on (6.2s), squash to 92% height on plant (6.5-7.0s, left foot first, knee bends 25deg, then right foot), stretch to 108% on rise (7.5-8.0s), settle overshoot +-3% decaying over 1.2s.
+- Head bob counter-phase to hips. Horns and gloves lag body motion by 3 frames (secondary motion). Ticket edge flutter 2deg.
+- Reaction 4.0-5.5s: ∩ eyes widen, smile 1.6x, small hop 3% of body height with squash on landing.
+- Envelope drop 5.5-6.5s: Rapier gravity, rotates, lands front-left, one slight bounce, thud at 6.3s.
+
+FAULT 4 — SLOW / LINEAR RISE:
+- Step-on 6.5-8.0s, rise 8.0-12.0s with ease-out lift (fast start, gentle settle — no linear velocity anywhere; every move eases in/out, anticipation before, overshoot after).
+- Ticket roll +-5deg sine, 1.6s period; BB arms balance opposite the roll, knees absorb. Ticket tilts -6deg then +4deg spring on step-on.
+- Camera push-in continuous 100%->112% scale over 12s, no sudden zooms, no cut/teleport. Parallax: background 0.3x camera, particles 0.7x, BB 1x; particles drift upward 20-40px/s, trail downward relative to BB during rise; clouds parallax faster than penthouse.
+- End frame (12.0s): mid-rise hero frame, BB balanced on ticket, for Scene 3 continuity.
+
+FAULT 5 — SOUND SYNC:
+- Hero cues only, each within +-2 frames of its visual: paper crinkle 0.5s + 1.4s, soft slide 2.0-3.8s, ONE golden chime 3.8s, envelope thud 6.3s, ticket whoosh 8.0s rising, gentle wind 8.0-12.0s.
+- Music bed low, duck -6dB under chime. No swoosh spam, no final chime.
+- Deliver waveform screenshot with cue markers proving times.
+
+REFERENCE TIMESTAMPS (match action beats, not 1:1 copy):
+- refs/01-wonka-ticket-reveal.jpg: peel angle + ticket glint composition for 2.0-4.0s.
+- refs/02-float-surf-action.mp4 (10.8s): 0-3s crouch/anticipation -> 3-6s rise/surf sway -> 6-10.8s joyful balance arms; map to our 6.5-12.0s (anticipation 6.5s, rise 8.0s, sway period 1.6s).
+- Golden ticket ref in repo root: ticket proportions, perforated edge, notch, gold gradient, LUXE PASS centred — match at all times.
+
+FAIL if any of: envelope covers eyes/smile 1+ frames, ticket clipping/intersection, static arms >0.5s, mitten/floating gloves, BB proportions or ∩ eyes drift off pack, linear motion, sound off sync >2 frames, logo missing, cut/teleport.
+Deliver: mp4 + stills at 1s/4s/7s/10s + TOOL PLAN run output + waveform. Stop after this scene; do not start Scene 3 until JT passes .fix12b.
