@@ -1,0 +1,1936 @@
+JT, send El this as Gate 05A-R2 EXACT. This is a targeted correction pass. We’re keeping the improvements from R1 and concentrating on the remaining defects before moving into animation.
+
+I’ve included a mandatory arm-construction inspection because I don’t want El simply covering the disconnected components with additional black shapes.
+
+⸻
+
+BIFU — FIX 13 / GATE 05A-R2 EXACT
+
+Final anatomical correction, physical interaction, magical lighting and cinematic discovery
+
+Project: BB BOY — THE LUXE LIFE
+Production phase: Gate 05A-R2
+Sequence: Opening discovery, 00:00–00:07
+Previous approved animation: Gate 04B
+Current visual foundation: Gate 05A-R1
+Current status: Targeted corrections required
+Immediate deliverable: Seven corrected principal keyframes and supporting diagnostic evidence
+Animation: Pending JT’s approval
+
+⸻
+
+01 — Official review decision
+
+Gate 05A-R1 has been reviewed across all 29 supplied drawings.
+
+The revised opening demonstrates substantial improvement in environment construction, character expressions, golden ticket presentation, glove design and overall visual storytelling.
+
+Several important anatomical and physical interaction defects remain unresolved.
+
+The opening sequence cannot proceed into animation until these defects have been corrected.
+
+The primary issue is the relationship between BB’s arms, wrists, gloves, envelope and golden ticket.
+
+In several drawings, especially during the ticket extraction and presentation, the visible black arm appears to extend into the envelope while the ticket-holding glove appears independently beside BB’s face.
+
+This creates the impression of a disconnected glove, an incorrectly attached arm or an additional unexplained limb.
+
+This issue must be resolved through correct character construction and layer relationships.
+
+Additional corrections are required for lower-body articulation, golden illumination, discovery framing and the final magical release preparation.
+
+This is a targeted revision.
+
+Preserve the successful R1 artwork.
+
+Avoid restarting the entire production pipeline.
+
+⸻
+
+02 — Elements officially retained from R1
+
+The following elements are approved as the continuing visual foundation.
+
+Environment
+
+* Warm cream illustrated bedroom.
+* Existing window concept.
+* Existing bed and pillow.
+* Wall decoration.
+* Existing room arrangement.
+* Directional sunlight.
+* Warm floor palette.
+* Ordinary-world visual identity.
+* Future wake-up environment continuity.
+
+Character
+
+* Official illustrated BB Boy direction.
+* Existing R1 facial expression progression.
+* Improved wide-eyed surprise.
+* Gold smile construction.
+* Horn identity.
+* Charcoal-black body.
+* White sticker outline.
+* Black-and-white sneakers.
+* Improved glove proportions.
+
+Props
+
+* Existing envelope colour and general design.
+* Golden ticket graphic identity.
+* LUXE PASS typography.
+* Ticket border construction.
+* Side notches.
+* Existing golden palette.
+* Approved Gate 04B surfing ticket continuity.
+
+Storytelling
+
+* Seven-second opening duration.
+* Existing sequence of narrative events.
+* Existing frame numbering.
+* Original emotional progression.
+* Ordinary-world-to-dream-world transition.
+* Complete 45-second film structure.
+
+Do not redesign these retained elements.
+
+Local adjustments are permitted where necessary to achieve correct anatomical connections, interaction, composition and lighting.
+
+The approved Gate 04B surfing master must remain completely unchanged.
+
+⸻
+
+03 — Scope control
+
+This revision is limited to seven principal drawings.
+
+Frame	Timestamp	Primary correction
+f066	2.20s	Precision pinch and supporting anatomy
+f102	3.40s	Golden discovery and intimate camera framing
+f126	4.20s	Ticket acquisition and glove attachment
+f138	4.60s	Extraction mechanics and weight transfer
+f150	5.00s	Hero ticket presentation and illumination
+f186	6.20s	Confident reaction and arm continuity
+f209	6.97s	Magical release preparation
+
+Use the remaining 22 R1 drawings as continuity references.
+
+Do not regenerate all 29 drawings during this initial correction pass.
+
+Correct the seven specified drawings and demonstrate the revised construction.
+
+Once JT approves these seven drawings, propagate the approved anatomical and interaction corrections through the remaining relevant frames.
+
+Do not automatically perform that propagation before approval.
+
+⸻
+
+04 — Mandatory source recovery
+
+Reopen the existing repository.
+
+JT-JIG/motion-design
+Branch: main
+
+Locate and inspect the latest available versions of:
+
+BIFU-GATE04-NEXT.txt
+BIFU-FULL-FILM-45S-MAP.txt
+BIFU-FIX13-STICKER.txt
+
+Locate the current exact production instructions covering:
+
+* Gate 04B.
+* Gate 05A.
+* Gate 05A-R1.
+* Official BB character construction.
+* Official animated sticker catalogue.
+* Original BiFu competition requirements.
+* Official brand guidelines.
+* Golden ticket design.
+* Previous lighting studies.
+* Original opening concept.
+
+Recover the R1 production materials.
+
+BiFu-Fix13-Gate05A-R1-Editable-Source.zip
+BiFu-Fix13-Gate05A-R1-29-Drawings.zip
+BiFu-Fix13-Gate05A-R1-Contact-Sheet.jpg
+BiFu-Fix13-Gate05A-R1-Contact-Mechanics.pdf
+BiFu-Fix13-Gate05A-R1-Character-Fidelity.pdf
+BiFu-Fix13-Gate05A-R1-Expression-Study.png
+BiFu-Fix13-Gate05A-R1-Camera-Progression.pdf
+BiFu-Fix13-Gate05A-R1-Transition-Continuity.jpg
+BiFu-Fix13-Gate05A-R1-Production-QC.md
+
+Also recover the approved Gate 04B editable character source.
+
+Inspect the actual generation scripts, vector paths, masks, parent relationships and layer ordering.
+
+Identify the underlying cause of the disconnected-arm appearance.
+
+Do not assume the defect is exclusively an illustration problem.
+
+It may originate from:
+
+* Incorrect layer ordering.
+* A duplicated arm path.
+* An obsolete arm retained beneath a new glove.
+* A shoulder connection hidden by a mask.
+* Incorrect attachment coordinates.
+* An incorrectly transformed wrist.
+* A glove positioned independently of its arm.
+* An occlusion path that removes the middle of an arm.
+* A supporting arm that incorrectly connects to the ticket glove.
+* A residual component from the original pose.
+* A mismatch between local and world coordinates.
+
+Diagnose the actual issue and correct it at source.
+
+Preserve the original R1 source as an intact checkpoint.
+
+⸻
+
+05 — Highest-priority requirement: correct the entire arm system
+
+BB must have exactly two anatomically understandable arms throughout every drawing.
+
+Each arm must have a continuous relationship between:
+
+* Shoulder.
+* Upper arm.
+* Elbow.
+* Forearm.
+* Wrist.
+* Glove cuff.
+* Glove.
+* Fingers.
+* Object contact.
+
+The visible silhouette may contain natural occlusion, but the underlying construction must remain complete.
+
+5.1 Assign permanent arm identities
+
+For this opening sequence, define the two arms by their functional roles.
+
+Arm A — Supporting arm
+
+Responsible for:
+
+* Carrying the envelope.
+* Stabilising the envelope.
+* Supporting the envelope during opening.
+* Resisting the pulling force.
+* Holding the envelope during ticket extraction.
+* Lowering the empty envelope.
+* Resolving the envelope’s position before transformation.
+
+Arm B — Active arm
+
+Responsible for:
+
+* Investigating the envelope.
+* Pinching the flap.
+* Pulling the flap open.
+* Releasing the flap.
+* Acquiring the golden ticket.
+* Extracting the ticket.
+* Presenting the ticket.
+* Preparing to release the ticket into its magical hover.
+
+Maintain these identities throughout the sequence.
+
+Do not swap their responsibilities because a different layer arrangement is easier to render.
+
+If perspective causes an arm to pass in front of the body, maintain its original anatomical identity.
+
+5.2 Required component structure
+
+Adapt the existing editable source to maintain two independent connected arm constructions.
+
+ARM_A_SUPPORT
+    shoulder_anchor
+    upper_arm_geometry
+    elbow_control
+    forearm_geometry
+    wrist_anchor
+    cuff_geometry
+    rear_fingers
+    palm
+    front_thumb
+    envelope_grip_anchor
+ARM_B_ACTIVE
+    shoulder_anchor
+    upper_arm_geometry
+    elbow_control
+    forearm_geometry
+    wrist_anchor
+    cuff_geometry
+    rear_fingers
+    palm
+    front_thumb
+    active_grip_anchor
+
+The actual implementation may differ from these illustrative names.
+
+The functional relationships must remain independently inspectable.
+
+5.3 Connected wrist requirement
+
+The glove cuff must terminate at the wrist.
+
+The wrist must terminate at the forearm.
+
+The forearm must terminate at the elbow.
+
+The elbow must connect to the upper arm.
+
+The upper arm must connect to the correct side of BB’s body.
+
+When the active glove moves upward during ticket extraction, its attached forearm must follow.
+
+Do not leave the forearm in its previous envelope-opening position.
+
+Do not move the glove independently and conceal the resulting gap behind the main black silhouette.
+
+5.4 Remove obsolete geometry
+
+Inspect every principal drawing for:
+
+* Hidden duplicate arms.
+* Old wrist paths.
+* Obsolete glove components.
+* Unnecessary residual finger outlines.
+* Duplicate black strokes.
+* Previous pose elements extending into the envelope.
+* Disconnected curved black segments.
+* White outlines from hidden layers.
+* Incorrectly retained contact shadows.
+* Exposed mask edges.
+
+Remove obsolete components from the active render.
+
+Do not simply paint over them.
+
+⸻
+
+06 — Mandatory anatomical diagnostic procedure
+
+Before finalising the clean revised illustrations, perform an isolated anatomy inspection.
+
+Test A — Arms without props
+
+Hide:
+
+* Envelope.
+* Golden ticket.
+* Ticket highlights.
+* Sparkles.
+* Prop contact shadows.
+
+Retain:
+
+* BB’s body.
+* Both arms.
+* Both gloves.
+* Legs.
+* Sneakers.
+* Face.
+
+Inspect each of the seven target drawings.
+
+Verify:
+
+* Exactly two arms.
+* Exactly two gloves.
+* Both wrists attached.
+* Both arms emerge from plausible shoulder locations.
+* No unexplained black lines.
+* No disconnected hands.
+* No forearm ending in empty space.
+* No duplicated arm inside the torso.
+
+The character must remain anatomically understandable when all props are removed.
+
+Test B — Colour-coded construction
+
+Create a diagnostic version of every corrected pose.
+
+Use temporary colours:
+
+* Supporting arm — cyan.
+* Active arm — magenta.
+* Shoulder anchors — green.
+* Elbows — orange.
+* Wrists — red.
+* Object contact points — yellow.
+* Leg anchors — blue.
+
+Keep the main body as a neutral translucent silhouette.
+
+Display the entire underlying arm geometry, including portions intentionally occluded by the body or props.
+
+This diagnostic must demonstrate exactly where each arm originates and ends.
+
+Remove all diagnostic colours from the clean artwork.
+
+Test C — Transparent-prop inspection
+
+Render the envelope and ticket at reduced diagnostic opacity.
+
+Expose the underlying glove fingers, wrist attachments and arm paths.
+
+Check that:
+
+* Fingers are correctly positioned behind the relevant object.
+* Thumbs overlap the correct visible surface.
+* The arm does not travel through the envelope.
+* The ticket-holding arm remains attached to its own glove.
+* The supporting glove remains attached to the envelope.
+
+Test D — Silhouette inspection
+
+Inspect the clean character silhouette.
+
+A viewer must be able to distinguish:
+
+* The supporting arm.
+* The active arm.
+* The envelope.
+* The golden ticket.
+* Each glove’s role.
+
+If the geometry is technically correct but remains visually confusing, adjust the pose and overlap.
+
+The final composition must read correctly without diagnostic overlays.
+
+⸻
+
+07 — Shoulder construction and arm-length control
+
+The corrected arms must retain BB’s compact, flexible official cartoon anatomy.
+
+Reinspect the approved Gate 04B elbow correction and comparable official sticker assets.
+
+Shoulder requirements
+
+* Arms emerge from the side region of BB’s body.
+* Shoulder placement responds to body lean.
+* Upper arm origin remains visually plausible.
+* No human shoulder joint is introduced.
+* No visible circular mechanical connection.
+* No unexplained arm emerging from the lower torso.
+* No arm attached to the sneaker or leg area.
+
+Arm-length requirements
+
+Use the official sticker catalogue to establish the typical range of arm lengths relative to BB’s body width.
+
+Record:
+
+* Shoulder-to-elbow centreline distance.
+* Elbow-to-wrist centreline distance.
+* Overall curved arm length.
+* Upper-arm thickness.
+* Forearm thickness.
+* Glove size.
+* Degree of foreshortening.
+
+Compare the revised arm construction against comparable official poses.
+
+When the existing prop position requires an excessively long arm, correct the composition.
+
+Possible solutions:
+
+* Raise the envelope.
+* Bring the envelope closer.
+* Move the ticket closer.
+* Turn BB’s body.
+* Change elbow position.
+* Adjust the presentation angle.
+* Reposition the shoulder.
+* Allow the torso to participate in the action.
+
+Do not solve every interaction by stretching the arm.
+
+Elbow construction
+
+Maintain the organic Gate 04B curvature.
+
+The elbow should contain:
+
+* A broad continuous outer curve.
+* A tighter inner curve.
+* Consistent line weight.
+* A smooth relationship between upper arm and forearm.
+* A readable direction of bending.
+
+Avoid:
+
+* Rectangular elbow turns.
+* Sharp triangular corners.
+* Mechanical hinges.
+* Extreme rubber-hose stretching.
+* Unmotivated bends.
+* Forearms thinner than the established character construction.
+
+⸻
+
+08 — Glove and object interaction refinements
+
+The R1 glove library is an improvement.
+
+Retain its successful proportions and appropriate finger construction.
+
+Refine the physical contact.
+
+8.1 Precision pinch
+
+The pinch at f066 still needs more visual pressure.
+
+Requirements:
+
+* Thumb positioned beneath or behind the flap edge.
+* Index finger positioned on the opposing surface.
+* Paper captured between the digits.
+* Remaining fingers curled naturally.
+* Small compression in the glove silhouette.
+* Slight local response in the paper.
+* Wrist aligned with the pulling direction.
+* Supporting glove bracing the envelope.
+
+The space between the active thumb and index finger should correspond to the actual captured paper edge.
+
+Avoid an oversized empty gap.
+
+The fingers must appear to touch the envelope.
+
+8.2 Ticket acquisition
+
+At f126, the active glove should clearly establish a new grip.
+
+The envelope flap has already been released.
+
+The ticket must become the active hand’s new contact target.
+
+Requirements:
+
+* The active forearm connects directly to the wrist.
+* The cuff remains visible where practical.
+* The thumb overlaps a small section of the front golden surface.
+* Fingers support the rear surface.
+* The ticket edge passes naturally between the digits.
+* The glove’s orientation reflects the intended extraction direction.
+* The supporting glove remains separate and identifiable.
+
+8.3 Ticket extraction
+
+At f138, the glove pulls the ticket upward and outward.
+
+The forearm follows.
+
+The elbow adjusts.
+
+The shoulder participates.
+
+The envelope remains supported by Arm A.
+
+The ticket should remain partly occluded by the envelope until it physically clears the opening.
+
+Avoid a visible grip detached from the pulling arm.
+
+8.4 Ticket presentation
+
+At f150 and f186, the glove must genuinely support the presented ticket.
+
+The active hand should hold the outer edge.
+
+Maintain:
+
+* Correct thumb overlap.
+* Fingers behind the ticket.
+* Comfortable wrist angle.
+* Connected forearm.
+* Soft elbow bend.
+* Clear separation from BB’s face.
+* Fully readable typography.
+
+Keep the improved ticket artwork unchanged.
+
+⸻
+
+09 — Lower-body articulation and weight distribution
+
+The upper-body performance has improved considerably.
+
+The legs remain too straight, thin and inactive across the opening.
+
+The revised drawings need clearer physical support.
+
+Reinspect official sticker #98 for compressed posture, knee flexion and grounded stance.
+
+Study additional official standing and leaning assets if available.
+
+9.1 Establish consistent leg construction
+
+Each leg must include an understandable relationship between:
+
+* Body attachment.
+* Upper-leg direction.
+* Knee.
+* Lower leg.
+* Ankle.
+* Sneaker.
+* Floor contact.
+
+Preserve BB’s stylised anatomy.
+
+Do not introduce realistic human muscle structure.
+
+9.2 Avoid identical parallel legs
+
+Introduce controlled asymmetry where the action requires it.
+
+Consider:
+
+* One supporting leg taking more weight.
+* The opposite knee bending slightly.
+* A small difference in foot angle.
+* A more stable foot separation during pulling.
+* Subtle ankle adjustments.
+* A slight shift of the main body over the supporting foot.
+
+Do not add arbitrary bending.
+
+Each adjustment must correspond to the action performed.
+
+9.3 Pose-specific weight distribution
+
+Frame	Lower-body direction
+f066	Slight forward compression while establishing the pinch
+f102	Small controlled change in balance during discovery
+f126	Supporting leg stabilises the extraction
+f138	Weight begins shifting away from the pulling direction
+f150	Subtle backward recovery from surprise
+f186	Comfortable confident stance
+f209	Knees soften in preparation for the ticket’s movement
+
+Maintain ground contact across related poses unless a deliberate step is being introduced.
+
+Avoid sliding the sneakers to create artificial movement.
+
+9.4 Sneaker and shadow relationship
+
+The shadow beneath each sneaker must correspond with its actual position.
+
+A loaded foot requires clear contact.
+
+A slightly raised heel requires the appropriate reduction in contact.
+
+The character should feel grounded in the room throughout the opening.
+
+⸻
+
+10 — Golden illumination enhancement
+
+The R1 lighting is improved.
+
+However, the first golden discovery still feels visually restrained.
+
+The golden ticket is the object that changes the entire direction of the film.
+
+Its discovery needs a stronger visual identity.
+
+Preserve the existing ordinary-world sunlight.
+
+Introduce a more expressive, controlled secondary golden light source.
+
+10.1 Separate lighting components
+
+Maintain independently adjustable components for:
+
+Room_Ambient
+Window_Directional_Light
+Character_Base_Shading
+Character_Contact_Shadow
+Envelope_Interior_Shadow
+Envelope_Gold_Reflection
+Glove_Gold_Reflection
+Face_Gold_Reflection
+Body_Gold_Reflection
+Ticket_Core_Highlight
+Ticket_Edge_Highlight
+Hero_Sparkle
+
+The components should remain editable so that the intensity can develop naturally during later animation.
+
+Do not bake every lighting component into the ticket illustration.
+
+10.2 Golden colour hierarchy
+
+Use the official ticket artwork to establish the primary gold colour family.
+
+Create a restrained range of related values.
+
+Suggested exploratory colours:
+
+Purpose	Starting colour
+Deep amber reflection	#C87820
+Warm gold	#ECA93C
+Illuminated gold	#FFD568
+Pale reflected warmth	#FFE8A6
+Highlight centre	#FFF6D8
+
+Treat these values as starting suggestions.
+
+Retain the repository’s established brand palette where applicable.
+
+Do not recolour the existing ticket unnecessarily.
+
+10.3 Envelope interior
+
+At the moment of discovery, the envelope opening should visibly contain something luminous.
+
+Introduce:
+
+* A brighter golden edge.
+* A small warm illuminated interior surface.
+* A thin concentrated highlight.
+* A controlled amber falloff.
+* Warm reflected colour on the inner paper flap.
+* A subtle shadow interruption around the visible ticket.
+
+The gold should be detectable immediately at mobile size.
+
+Avoid turning the entire envelope into a glowing object.
+
+10.4 BB’s face
+
+Add controlled reflected illumination to the ticket-facing surfaces.
+
+The reflected light may affect:
+
+* The underside of the nearest eye area.
+* The lower cheek region.
+* The lower face.
+* The nearest body edge.
+* The small gold mouth surround where appropriate.
+
+Preserve the white eye artwork.
+
+Avoid adding unrelated glowing pupils.
+
+Avoid turning the black body into a large brown surface.
+
+The reflected light should remain localised, graphic and directional.
+
+Use subtle illustrated colour shapes with controlled boundaries.
+
+10.5 Glove lighting
+
+The glove closest to the ticket should receive a visible warm response.
+
+Introduce:
+
+* Pale gold along the ticket-facing finger edges.
+* Restrained warmth beneath the thumb.
+* A small highlight at direct contact.
+* Soft warm underside shading.
+
+Preserve white glove identity.
+
+Keep internal construction lines readable.
+
+Avoid illuminating the glove facing away from the ticket with equal intensity.
+
+10.6 Lighting intensity progression
+
+Use the following as a relative intensity study for the magical lighting layers.
+
+The values describe the progression of the effect, with the hero reveal established as the maximum reference.
+
+Frame	Relative magical illumination
+f066	0%
+f090	5–10%
+f102	45–60%
+f114	55–70%
+f126	65–75%
+f138	75–90%
+f150	100%
+f162	80–90%
+f186	55–70%
+f198	65–80%
+f209	75–90%
+
+These percentages represent relative artistic intensity.
+
+They are not instructions to apply those opacity values directly to the entire character or scene.
+
+Use visual judgement to preserve the official illustrated appearance.
+
+⸻
+
+11 — Golden sparkle refinement
+
+Retain the existing restrained sparkle idea.
+
+Improve its visual clarity during the hero ticket reveal.
+
+The sparkle must feel deliberately designed.
+
+Primary sparkle construction
+
+* One dominant four-point illustrated star.
+* Slightly longer vertical rays.
+* Controlled horizontal rays.
+* A bright central highlight.
+* A thin warm-gold outer accent.
+* Position near an appropriate upper ticket edge.
+* Clear separation from the lettering.
+
+The primary sparkle should remain small enough to preserve the ticket artwork.
+
+As a starting study, test a diameter approximately 7–11% of the ticket’s visible width.
+
+Adjust according to the established art direction.
+
+Secondary accents
+
+Allow a maximum of one or two much smaller supporting highlights if they improve the composition.
+
+Avoid:
+
+* Uniform glitter distribution.
+* Multiple large stars.
+* Particles covering BB.
+* White bloom obscuring the ticket.
+* Sparkle effects across the LUXE PASS typography.
+* Premature celebratory confetti.
+
+The eventual sparkle animation should correspond with the single planned golden chime.
+
+Do not introduce extra sound cues during this still-art revision.
+
+⸻
+
+12 — Dedicated cinematic discovery close-up
+
+The original R1 camera progression remains too conservative during the most important story moment.
+
+Create a substantially more intimate composition for f102.
+
+The discovery needs a distinct visual beat.
+
+12.1 Composition objective
+
+The frame must clearly contain:
+
+* BB’s eyes.
+* His changing expression.
+* The open envelope.
+* The nearby glove.
+* The emerging golden reflection.
+* Enough of the surrounding character to maintain identity.
+
+The audience should feel positioned close to the discovery.
+
+The visual hierarchy should lead directly from the eyes to the golden seam.
+
+12.2 Camera direction
+
+Develop two versions of f102.
+
+Version A — Close-medium discovery
+
+* BB’s face and upper body occupy more of the frame.
+* The envelope sits prominently in the lower portion.
+* The nearest glove remains fully visible.
+* The window and bedroom remain recognisable but subdued.
+* The character’s head and horns remain comfortably framed.
+
+Version B — Intimate discovery close-up
+
+* Tighter framing around BB’s eyes and envelope.
+* Golden seam becomes significantly more prominent.
+* The glove and envelope opening remain readable.
+* The background occupies considerably less visual attention.
+* The audience can immediately register the change in BB’s expression.
+
+A deliberate lower-body crop is acceptable for this close-up.
+
+Preserve the eyes, mouth, relevant glove and discovery action.
+
+Do not accidentally cut through fingers or important facial construction.
+
+12.3 Camera scale
+
+Explore a stronger push-in than R1.
+
+A starting exploration may use approximately 1.5–1.8 times the original entrance framing.
+
+Choose the actual camera scale based on the resulting composition.
+
+Use native vector rendering and an appropriate camera transform.
+
+Do not simply enlarge a low-resolution PNG.
+
+Do not introduce depth-of-field blur to soften poor background geometry.
+
+The selected camera composition must remain achievable through the subsequent continuous animation.
+
+12.4 Camera continuity
+
+Include small planning thumbnails demonstrating how the chosen close-up connects with:
+
+* f078 pulling.
+* f090 envelope release.
+* f102 first discovery.
+* f114 reaction.
+* f126 ticket acquisition.
+
+Reuse the existing R1 drawings for neighbouring-frame planning where appropriate.
+
+No additional full animation is required.
+
+⸻
+
+13 — Detailed revised principal keyframes
+
+R2 KEYFRAME 01 — f066 / 2.20s
+
+Precision pinch and physical tension
+
+Retain the improved bedroom and R1 character identity.
+
+Reconstruct the active hand and supporting anatomy.
+
+Supporting arm
+
+* Correct shoulder connection.
+* Comfortable upper-arm length.
+* Readable elbow curvature.
+* Wrist attached to the supporting glove.
+* Glove securely stabilising the envelope.
+* Thumb visible against the front paper surface.
+* Rear fingers wrapping naturally behind the object.
+
+Active arm
+
+* Shoulder positioned naturally.
+* Slight forward engagement.
+* Soft elbow bend.
+* Forearm aligned toward the envelope flap.
+* Cuff connected to the wrist.
+* Thumb and index finger capturing the flap.
+
+Body
+
+* Slight forward lean.
+* Controlled knee compression.
+* Stable sneaker contact.
+* Eyes focused directly on the pinch.
+* Concentration expression retained.
+
+Envelope
+
+* Small local crease or raised paper edge.
+* Flap still predominantly closed.
+* Clear contact between paper and glove.
+* No magical illumination at this stage.
+
+Acceptance condition
+
+A viewer should immediately understand that BB has captured the envelope flap and is about to pull it open.
+
+The hand must not resemble a pointing gesture or a hovering open palm.
+
+⸻
+
+R2 KEYFRAME 02 — f102 / 3.40s
+
+The discovery moment
+
+This is a principal emotional frame.
+
+Create both camera alternatives described earlier.
+
+Character
+
+* Official BB identity.
+* Clear interruption in concentration.
+* Eyes beginning to open.
+* Pupils focused on the exposed gold.
+* Small initial change in mouth shape.
+* Recognisable head inclination.
+* Controlled shoulder and torso response.
+
+Active hand
+
+* Flap released.
+* Fingers opening naturally.
+* Wrist connected correctly.
+* Elbow curvature maintained.
+* Hand positioned to avoid covering the golden seam.
+
+Supporting hand
+
+* Envelope held securely.
+* Clear glove attachment.
+* Appropriate finger pressure.
+* Natural supporting posture.
+
+Lighting
+
+* Visible warm envelope interior.
+* Concentrated golden edge.
+* Reflected gold on the nearest glove.
+* Subtle reflected warmth beneath BB’s eyes.
+* Slight influence on the nearest dark facial surface.
+* Controlled normal room lighting.
+
+Camera
+
+* More intimate than R1.
+* Eyes and golden seam become the main focal points.
+* Environmental detail becomes secondary.
+* Logo remains consistently positioned.
+
+Acceptance condition
+
+The golden discovery should be obvious at first glance.
+
+A viewer should recognise the moment that BB becomes aware of something extraordinary.
+
+The frame should communicate surprise even without sound, movement or explanatory text.
+
+⸻
+
+R2 KEYFRAME 03 — f126 / 4.20s
+
+Correct ticket acquisition
+
+This is a critical anatomical reconstruction.
+
+Inspect the original R1 f126 carefully.
+
+The current active glove and visible arm do not communicate an understandable connection.
+
+Rebuild Arm B as a continuous structure.
+
+Required presentation
+
+* Shoulder origin identified.
+* Upper arm connected.
+* Elbow appropriately bent.
+* Forearm travelling directly toward the ticket grip.
+* Cuff terminating at the wrist.
+* Thumb overlapping the ticket.
+* Opposing fingers positioned behind it.
+* A clear contact point between glove and gold.
+
+The active forearm must terminate at its glove.
+
+There must be no separate black arm continuing down into the envelope opening.
+
+Supporting arm
+
+* Remains independently attached.
+* Keeps the envelope stable.
+* Does not visually merge with the active wrist.
+* Does not pass through the ticket.
+
+Character acting
+
+* Preserve R1’s improved wide-eyed surprise.
+* Maintain readable attention toward the ticket.
+* Introduce a small forward inspection posture.
+* Allow the supporting knee to absorb the movement.
+
+Ticket
+
+* Remains largely inside the envelope.
+* Exposed portion is physically reachable.
+* Correct occlusion.
+* Consistent dimensions.
+* Visible golden illumination.
+
+Acceptance condition
+
+When the props are hidden, the character must clearly have two complete connected arms.
+
+When the props are visible, the audience should immediately recognise which hand holds the envelope and which hand has acquired the ticket.
+
+⸻
+
+R2 KEYFRAME 04 — f138 / 4.60s
+
+Natural ticket extraction
+
+Continue the corrected physical construction established at f126.
+
+Arm B
+
+* Active shoulder begins lifting.
+* Elbow travels outward and upward.
+* Forearm carries the glove toward the emerging ticket.
+* Wrist aligns with the extraction angle.
+* Fingers maintain pressure.
+* No residual arm remains in the envelope.
+
+Arm A
+
+* Supports the envelope.
+* Allows it to lower slightly.
+* Retains the established grip.
+* Remains comfortably attached to BB’s body.
+
+Body
+
+* Controlled backward redistribution of weight.
+* Slight change in knee flexion.
+* Head follows the emerging ticket.
+* Eyes remain wide.
+* Expression communicates growing disbelief.
+
+Ticket
+
+* Partially exposed.
+* Lettering appears through correct occlusion.
+* Consistent aspect ratio.
+* Proper relationship to the paper opening.
+* Improved local reflected illumination.
+
+Acceptance condition
+
+The pulling gesture must feel physically motivated.
+
+The viewer must understand that BB is extracting the ticket through the coordinated movement of his shoulder, arm, wrist and glove.
+
+⸻
+
+R2 KEYFRAME 05 — f150 / 5.00s
+
+Principal hero ticket reveal
+
+This is the most important promotional composition in the opening.
+
+The current R1 ticket artwork is strong.
+
+Preserve it.
+
+Correct the anatomy beneath and around it.
+
+Character direction
+
+* Official wide-eyed surprise.
+* Visible gold mouth expression.
+* Recognisable BB silhouette.
+* Slight backward response.
+* Stable weight distribution.
+* Comfortable shoulder position.
+* Clear arm separation.
+
+Active arm
+
+The ticket-holding glove must visibly connect to a forearm and shoulder.
+
+Where necessary:
+
+* Reposition the elbow.
+* Shift the glove away from BB’s cheek.
+* Adjust the ticket presentation angle.
+* Create controlled negative space between the arm and face.
+* Use correct silhouette separation.
+
+Avoid a white glove simply attached to the side of BB’s head.
+
+Avoid a black forearm travelling from the raised glove downward into the envelope.
+
+The supporting arm and the active arm must remain independently understandable.
+
+Supporting arm
+
+* Holds the empty envelope lower.
+* Maintains comfortable reach.
+* Keeps the empty envelope secondary.
+* Retains clear hand contact.
+* Avoids excessive length.
+
+Ticket
+
+* Existing LUXE PASS drawing.
+* Fully readable lettering.
+* Correct gold colour.
+* Consistent notches and border.
+* Controlled slight presentation angle.
+* No additional redesign.
+* Small premium edge sparkle.
+
+Lighting
+
+* Strongest local golden response of the opening.
+* Controlled warm facial reflection.
+* Visible reflected glove illumination.
+* Highlighted golden surface.
+* Subtle interior envelope response.
+* Clear separation between the ticket and surrounding room.
+
+Camera
+
+* BB’s face and the ticket share visual prominence.
+* Maintain mobile readability.
+* Preserve negative space around the ticket.
+* Maintain the official logo position.
+* Avoid excessive empty room area.
+
+Acceptance condition
+
+The frame must be strong enough to serve as a promotional poster or campaign thumbnail.
+
+All limbs must be understandable.
+
+The ticket must immediately attract attention.
+
+BB’s expression must complete the emotional moment.
+
+⸻
+
+R2 KEYFRAME 06 — f186 / 6.20s
+
+Confident golden smile
+
+Retain the improved R1 smile.
+
+This is one of the successful emotional drawings from the previous iteration.
+
+Preserve its personality.
+
+Correct the supporting anatomy and posture.
+
+Character
+
+* Official satisfied gold grin.
+* Relaxed confident eyelids.
+* Comfortable head orientation.
+* Controlled shoulder release.
+* Natural asymmetrical stance.
+* Slightly relaxed knees.
+
+Active arm
+
+* Holds the ticket with a comfortable elbow bend.
+* Clearly connects the raised glove to the body.
+* Maintains an understandable wrist orientation.
+* Allows a small visual gap between ticket and face where appropriate.
+
+Supporting arm
+
+* Holds the envelope lower.
+* Does not appear to emerge from the bottom of BB.
+* Remains appropriately flexed.
+* Maintains secure finger interaction.
+
+Lighting
+
+Reduce the peak reveal intensity slightly.
+
+Retain a warm golden presence on the nearest surfaces.
+
+The ticket should still appear special.
+
+The smile should remain an important focal point.
+
+Acceptance condition
+
+BB should look comfortably delighted.
+
+The ticket must feel securely held.
+
+The pose should communicate ownership and confidence without anatomical ambiguity.
+
+⸻
+
+R2 KEYFRAME 07 — f209 / 6.967s
+
+Magical release preparation
+
+The current R1 final frame still communicates a relatively firm ticket grip.
+
+Strengthen the change in physical behaviour.
+
+The audience should begin understanding that the ticket is acquiring a life of its own.
+
+Ticket behaviour
+
+Introduce the earliest believable indication of self-supported movement.
+
+The ticket may:
+
+* Begin lifting slightly away from the grip.
+* Establish a small change in orientation.
+* Move fractionally outward from the glove.
+* Receive a renewed controlled golden highlight.
+
+Keep the movement within the opening-to-transformation handoff.
+
+The full ride transformation belongs to Gate 06.
+
+Active glove
+
+Create a dedicated release drawing.
+
+Requirements:
+
+* Thumb beginning to lift.
+* Index finger relaxing.
+* Remaining fingers beginning to uncurl.
+* Palm rotating toward the ticket.
+* Cuff connected to the forearm.
+* Wrist responding to the ticket’s movement.
+
+The ticket must clearly appear lighter or less dependent on the grip.
+
+Prepare two alternatives.
+
+Alternative A — Final contact
+
+The ticket retains only a small amount of finger contact.
+
+The thumb has released.
+
+The remaining fingertips appear to support the lower or outer edge lightly.
+
+Alternative B — First separation
+
+A small visible gap appears between the nearest fingertips and ticket.
+
+Test approximately 8–18 native pixels at 1920 × 1080, adjusting for composition and mobile visibility.
+
+The ticket has only just begun hovering.
+
+The glove remains close enough to establish clear continuity.
+
+The index finger must not become an unrelated pointing gesture.
+
+Character reaction
+
+* Eyes shift toward the ticket’s movement.
+* Smile remains present.
+* Head adjusts slightly.
+* Supporting shoulder responds.
+* Knees soften.
+* Body prepares to follow the unexpected movement.
+
+Supporting envelope
+
+The empty envelope remains physically accounted for.
+
+Keep it held in Arm A or establish the beginning of a controlled release that can be continued in Gate 06.
+
+Do not remove the envelope without explanation.
+
+Camera
+
+* Slightly wider than the hero reveal.
+* Enough negative space around the ticket.
+* Sufficient space below for the eventual hovering orientation.
+* BB remains clearly visible.
+* The bedroom remains recognisable.
+* Golden lighting begins preparing the next sequence.
+
+Acceptance condition
+
+The final frame should make the viewer immediately wonder what the ticket is going to do next.
+
+Do not show BB riding the ticket.
+
+Do not transform the ticket into its full surfing size.
+
+Do not introduce the yellow surfing environment prematurely.
+
+⸻
+
+14 — Correct layer ordering
+
+The revised illustrations must use deliberate layering to resolve object interaction.
+
+A representative starting structure is:
+
+01_ROOM_BACKGROUND
+02_ROOM_LIGHTING
+03_FLOOR_SHADOWS
+04_REAR_LEG
+05_REAR_SNEAKER
+06_REAR_ARM_COMPONENTS
+07_MAIN_BODY
+08_BODY_SHADING
+09_HORNS
+10_FRONT_LEG
+11_FRONT_SNEAKER
+12_EYES
+13_EYELIDS
+14_MOUTH
+15_SUPPORTING_ARM_VISIBLE
+16_SUPPORTING_GLOVE_REAR_FINGERS
+17_ENVELOPE_BACK
+18_ENVELOPE_INTERIOR
+19_ENVELOPE_FLAP
+20_ACTIVE_ARM_VISIBLE
+21_ACTIVE_GLOVE_REAR_FINGERS
+22_GOLDEN_TICKET
+23_ENVELOPE_FRONT_OCCLUSION
+24_SUPPORTING_GLOVE_FRONT
+25_ACTIVE_GLOVE_FRONT
+26_CONTACT_SHADING
+27_LOCAL_GOLD_REFLECTIONS
+28_TICKET_HIGHLIGHTS
+29_SPARKLE
+30_CHARACTER_OUTLINE_AS_REQUIRED
+31_BIFU_LOGO
+
+Adapt the actual layer order to each pose’s physical relationships.
+
+There is no universal fixed layer stack suitable for every interaction.
+
+Split glove and arm components where perspective requires an object to pass between them.
+
+The final result must demonstrate correct occlusion.
+
+Do not place a universal white outline over all foreground details if it creates seams inside the character.
+
+⸻
+
+15 — White sticker outline and illustration polish
+
+Inspect the revised illustrations at 200% and 400% magnification.
+
+Pay particular attention to:
+
+* Shoulder-to-body joins.
+* Elbow transitions.
+* Wrist and cuff attachment.
+* Fingers touching paper.
+* Thumb overlapping the ticket.
+* Ticket edge contact.
+* Horn contours.
+* Sneaker edges.
+* Internal body shading.
+* Eye boundaries.
+* Envelope crease intersections.
+
+Correct any:
+
+* White gaps.
+* Floating outline pieces.
+* Doubled borders.
+* Black slivers.
+* Inconsistent stroke widths.
+* Jagged masks.
+* Disconnected highlights.
+* Unnecessary interior white seams.
+* Tiny residual paths.
+* Paper edge intersections.
+
+The clean artwork should remain polished at native resolution and seamless at mobile size.
+
+⸻
+
+16 — Mobile readability verification
+
+Review each corrected frame at the following sizes.
+
+1920 × 1080
+960 × 540
+480 × 270
+390 × 219
+
+At mobile size, confirm that a viewer can still recognise:
+
+* BB’s expression.
+* Two distinct arm functions.
+* The envelope.
+* The pinch gesture.
+* The golden discovery.
+* The ticket extraction.
+* The LUXE PASS lettering.
+* The satisfied gold smile.
+* The first magical release.
+* The BiFu logo.
+
+The most important test is whether the arm connection remains visually understandable when small details disappear.
+
+If the anatomy can only be understood after examining an enlarged diagnostic overlay, improve the primary silhouette.
+
+⸻
+
+17 — Continuity with the upcoming animation
+
+Prepare the revised drawings for the future 30 fps animation sequence.
+
+Retain the existing frame numbers.
+
+Do not alter the intended opening duration.
+
+Opening duration: 7.000 seconds
+Future animation frame rate: 30 fps
+Total future frames: 210
+Frame range: f000–f209
+
+The corrected artwork must support the following physical continuity.
+
+f066
+Secure envelope pinch
+f078
+Pulling tension
+f090
+Flap release
+f102
+Golden discovery
+f114
+Reaction
+f126
+New ticket grip
+f138
+Ticket extraction
+f150
+Full presentation
+f162
+Disbelief
+f174
+Realisation
+f186
+Confident delight
+f198
+Magical disturbance
+f209
+Release preparation
+
+The eventual animation should never require an arm to teleport between these poses.
+
+Maintain meaningful control points and compatible shapes where practical.
+
+Use properly authored intermediate drawings whenever the glove changes orientation or contact.
+
+Avoid designing poses that can only be connected through a crossfade.
+
+⸻
+
+18 — Sound-design continuity
+
+No audio production is required during Gate 05A-R2.
+
+Preserve the existing future sound direction.
+
+* Light illustrated footsteps.
+* Gentle paper handling.
+* Controlled flap peel.
+* Short anticipation pause.
+* Restrained ticket extraction.
+* One distinctive golden chime at the reveal.
+* Subtle magical transition preparation.
+
+The f102 discovery should create the visual anticipation for the eventual f150 chime.
+
+The complete sequence should remain understandable without audio.
+
+Do not add new repeated chimes, cash-register effects or unnecessary voice-over.
+
+⸻
+
+19 — Technical production requirements
+
+Use the existing verified editable production pipeline.
+
+Master resolution: 1920 × 1080
+Aspect ratio: 16:9
+Clean artwork: PNG
+Editable geometry: SVG or equivalent
+Character layers: Independently editable
+Prop layers: Independently editable
+Lighting: Independently adjustable
+Colour workflow: Consistent sRGB
+Previous Gate 04B source: Protected
+Previous Gate 05A-R1 source: Preserved
+
+Continue using suitable existing tools, including:
+
+* Python.
+* SVG.
+* Inkscape.
+* Pillow.
+* Existing vector construction utilities.
+* Existing asset decoding utilities.
+
+Inspect the actual installed tools and working source.
+
+Introduce additional tools only when they solve a specific production requirement.
+
+Do not rebuild the entire approved environment.
+
+Do not use a generated replacement character.
+
+Do not use whole-image stretching.
+
+Do not use optical-flow interpolation.
+
+Do not hide incorrect anatomy with blur.
+
+Do not depend on decorative effects to disguise unresolved construction.
+
+Maintain reproducible editable source files.
+
+⸻
+
+20 — Mandatory quality-control rejection criteria
+
+Reject any corrected frame internally if one or more of the following remains.
+
+Anatomy
+
+* BB appears to have three arms.
+* A glove appears to float.
+* A wrist is visibly disconnected.
+* An active forearm continues into the envelope after the ticket is raised.
+* A glove appears attached directly to BB’s face.
+* A supporting arm emerges from underneath the body.
+* Elbows form sharp broken corners.
+* Arm lengths vary without physical justification.
+* Legs remain mechanically straight during major weight changes.
+* Sneaker contact is inconsistent.
+
+Interaction
+
+* The pinch does not capture paper.
+* The glove resembles an unrelated pointing hand.
+* The envelope opens without physical contact.
+* The ticket emerges without a connected pulling arm.
+* Paper intersects the fingers.
+* The ticket passes through the envelope surface.
+* The supporting hand disappears.
+* The empty envelope vanishes.
+* The release pose still resembles a firm presentation grip.
+
+Lighting
+
+* The first golden discovery remains difficult to see.
+* The ticket has no visible influence on nearby surfaces.
+* Magical illumination covers the entire scene uniformly.
+* The glow obscures the lettering.
+* BB’s black body becomes brown or grey.
+* The white gloves lose their identity.
+* The sparkle competes with BB’s face.
+* The room’s existing lighting becomes inconsistent.
+
+Composition
+
+* The discovery remains visually similar to an ordinary wide shot.
+* The golden seam is unreadable on mobile.
+* The ticket obscures BB’s expression.
+* The glove obscures the lettering.
+* The camera crops important anatomy.
+* Excessive negative space weakens the discovery.
+* The final frame provides no clear direction for the upcoming transformation.
+
+⸻
+
+21 — Mandatory deliverables
+
+Deliverable 01 — Seven revised principal drawings
+
+Provide each clean PNG individually in chat.
+
+R2-01-f066-Precision-Pinch.png
+R2-02-f102-Golden-Discovery.png
+R2-03-f126-Ticket-Acquisition.png
+R2-04-f138-Ticket-Extraction.png
+R2-05-f150-Hero-Reveal.png
+R2-06-f186-Confident-Smile.png
+R2-07-f209-Magical-Release.png
+
+Each must be 1920 × 1080.
+
+No diagnostic marks on the clean artwork.
+
+⸻
+
+Deliverable 02 — Before-and-after comparison
+
+BiFu-Fix13-Gate05A-R1-vs-R2-Comparison.pdf
+
+For every corrected frame, provide:
+
+* Previous R1 artwork.
+* Revised R2 artwork.
+* Identical display dimensions.
+* Enlarged crop of the corrected area.
+* Short explanation of the actual correction.
+
+Place R1 on the left and R2 on the right.
+
+Do not compare unrelated camera positions without identifying the framing change.
+
+⸻
+
+Deliverable 03 — Arm construction evidence
+
+BiFu-Fix13-Gate05A-R2-Arm-Connectivity.pdf
+
+For all seven poses, include:
+
+1. Clean artwork.
+2. Props hidden.
+3. Colour-coded arm construction.
+4. Transparent envelope and ticket.
+5. Shoulder, elbow and wrist anchors.
+6. Corrected glove attachment.
+
+This is mandatory.
+
+The evidence must demonstrate that BB has exactly two correctly constructed arms.
+
+A written claim that the arms have been corrected is insufficient.
+
+⸻
+
+Deliverable 04 — Critical interaction crops
+
+BiFu-Fix13-Gate05A-R2-Interaction-Proof.jpg
+
+Provide enlarged views of:
+
+* f066 precision pinch.
+* f126 ticket acquisition.
+* f138 extraction.
+* f150 presentation.
+* f186 ticket hold.
+* f209 finger release.
+
+Make the actual finger-to-object contact clearly visible.
+
+⸻
+
+Deliverable 05 — Discovery camera alternatives
+
+BiFu-Fix13-Gate05A-R2-Discovery-Camera-A-B.jpg
+
+Show:
+
+* Original R1 f102.
+* Revised close-medium discovery.
+* Revised intimate discovery close-up.
+
+Use the same corrected character interaction and lighting for the two new versions.
+
+Allow JT to choose the preferred framing.
+
+⸻
+
+Deliverable 06 — Magical lighting comparison
+
+BiFu-Fix13-Gate05A-R2-Golden-Lighting.jpg
+
+At f102 and f150, show:
+
+* Original R1 lighting.
+* Revised R2 ordinary illumination.
+* Revised R2 magical illumination.
+* Enlarged face and glove reflections.
+
+Provide a mobile-size comparison.
+
+⸻
+
+Deliverable 07 — Magical release alternatives
+
+BiFu-Fix13-Gate05A-R2-Release-A-B.jpg
+
+Show:
+
+* Original R1 f209.
+* R2-A final fingertip contact.
+* R2-B first visible separation.
+
+Maintain identical camera framing and character scale between the two new versions.
+
+⸻
+
+Deliverable 08 — Corrected chronological contact sheet
+
+BiFu-Fix13-Gate05A-R2-Seven-Poses.jpg
+
+Display all seven corrected drawings in chronological order.
+
+Use large previews with minimal labels.
+
+Include frame numbers and intended timestamps.
+
+The sequence must communicate clear physical and emotional progression.
+
+⸻
+
+Deliverable 09 — Editable source
+
+BiFu-Fix13-Gate05A-R2-Editable-Source.zip
+
+Include:
+
+* Updated arm construction.
+* Corrected glove drawings.
+* Updated contact anchors.
+* Corrected posture geometry.
+* Lighting masks.
+* Camera controls.
+* Updated prop relationships.
+* Seven principal pose definitions.
+* Alternative camera compositions.
+* Alternative release poses.
+* Rendering scripts.
+* Dependency information.
+* Reproduction instructions.
+
+Preserve the R1 production checkpoint.
+
+⸻
+
+Deliverable 10 — Technical QC report
+
+BiFu-Fix13-Gate05A-R2-Production-QC.md
+
+Report:
+
+* Actual cause of the disconnected-arm appearance.
+* Specific source-level correction.
+* Supporting arm construction.
+* Active arm construction.
+* Measured shoulder, elbow and wrist relationships.
+* Glove contact corrections.
+* Lower-body changes.
+* Lighting improvements.
+* Camera changes.
+* Mobile readability results.
+* Official assets actually used.
+* Tools actually executed.
+* Remaining limitations.
+* Any unresolved issues.
+
+Do not invent measurements.
+
+Do not make claims about animation smoothness before an animation exists.
+
+Do not describe intended corrections as completed corrections.
+
+⸻
+
+22 — Production priorities
+
+Allocate production effort according to the following priority.
+
+Area	Priority	Suggested effort
+Arm and glove connectivity	Critical	30%
+Physical grip and extraction	Critical	20%
+Magical lighting	High	15%
+Discovery camera framing	High	10%
+Leg articulation	High	10%
+Magical release	High	10%
+Presentation and documentation	Supporting	5%
+
+These percentages provide guidance for prioritising the actual artwork.
+
+Avoid concentrating effort on highly decorated comparison sheets while the character geometry remains unresolved.
+
+⸻
+
+23 — Subsequent production workflow
+
+The following workflow remains active after Gate 05A-R2.
+
+Gate	Objective
+05A-R2	Correct the seven critical poses
+05A final	Propagate approved corrections through the remaining relevant drawings
+05B	Animate entrance and envelope inspection, 0–2s
+05C	Animate envelope opening and first discovery, 2–4s
+05D	Animate ticket extraction and reaction, 4–7s
+05E	Review complete continuous opening, 0–7s
+06	Ticket transformation and mounting, 7–10s
+07	Full eight-second surfing performance
+08	Breakout and chains-to-confetti sequence
+09	Humorous luxury escalation
+10	Wake-up and return to reality
+11	Closing brand payoff
+12	Complete film assembly, audio, continuity and export
+
+This table is a production roadmap.
+
+Do not execute subsequent gates automatically.
+
+The current task ends after the Gate 05A-R2 visual review package.
+
+⸻
+
+24 — Final execution instruction
+
+Proceed immediately with the targeted Gate 05A-R2 corrections.
+
+Recover the actual editable source.
+
+Diagnose the arm construction issue.
+
+Rebuild the problematic anatomical relationships.
+
+Validate both arm chains independently.
+
+Correct the supporting glove and active glove contacts.
+
+Improve lower-body weight distribution.
+
+Enhance the local golden illumination.
+
+Develop the intimate discovery close-up.
+
+Correct the ticket presentation.
+
+Establish the beginning of the magical release.
+
+Render the seven corrected principal drawings.
+
+Prepare the required alternatives.
+
+Run the mandatory diagnostic inspections.
+
+Perform the before-and-after comparison.
+
+Deliver the actual corrected artwork and supporting evidence directly in chat.
+
+Do not return a written production plan in place of completed artwork.
+
+Do not regenerate all 29 drawings during this initial pass.
+
+Do not change the approved Gate 04B surfing animation.
+
+Do not proceed into animation.
+
+Do not continue automatically into the following scene.
+
+Complete Gate 05A-R2 and stop for JT’s visual approval.
+
+⸻
+
+My own approval checklist
+
+When El returns the revision, these are the six things I’m going to be particularly strict about.
+
+Check	Acceptance requirement
+Arms	Exactly two coherent, connected arms.
+Gloves	Convincing physical contact with the paper and ticket.
+Legs	Visible weight distribution and natural posture.
+Lighting	The gold visibly influences BB and the envelope.
+Discovery	A genuinely intimate, memorable close-up.
+Release	The ticket visibly begins behaving magically.
+
+My preferred creative combination is the intimate discovery close-up at f102 and the first visible ticket separation at f209.
+
+That gives us two strong cinematic moments within the opening seven seconds. The first creates curiosity about what’s inside the envelope. The second creates anticipation about what the ticket is about to do.
+
+Once those are resolved, I’d like us to get into actual character animation. We’ve spent enough time establishing the visual foundation, and I want the movement to receive just as much attention.
