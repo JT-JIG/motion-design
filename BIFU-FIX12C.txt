@@ -1,0 +1,10 @@
+.fix12c — PHYSICS REBUILD Scene1+2, keep character/environment/style lock. Address every timestamp:
+0-1.5s NO sliding: walk cycle, feet plant/lift alternately, contact shadows, body bob synced to steps, friction.
+1.5-2.5s Ticket pull: glove grips edge, envelope bends/resists, ticket emerges gradually with friction, fingers adjust grip.
+3-5s Reaction: anticipation dip, eyes widen ∩ taller, smile 1.6x, hop, head tilt, arms raise — storytelling beat, hold 0.8s.
+5.5-6.5s Gravity: Rapier rigid body, envelope/ticket accelerate 9.8m/s2 scaled, rotate, bounce once damped, settle.
+6.5-7.5s ZERO clipping: shoe sole contacts ticket top surface only, ticket depresses/tilts under weight, foot placement IK.
+8-10s Background transition: window bars parallax fade with depth blur as camera pushes through, never pop/remove layer.
+10-12s Float: arms natural length (no rubber stretch >105%), sway physics pendulum, payoff end pose hold 1s, smile to camera.
+LIGHTING: ticket emissive gold point light casts on BB front/gloves, intensity rises at glint. MATERIALS: BB glossy ceramic not plastic (roughness 0.25, clearcoat), gold metallic reflections env map. SOUND: remove buzz/beep/rattle; paper, slide, one chime, thud, whoosh, wind only, sync ±2 frames waveform. CAMERA: push-in + slight orbit 8°, depth of field, parallax layers. EXPRESSION: smile/eyes change per beat above.
+TOOL PLAN run output + stills 1/2/4/6/7/9/11s. FAIL any timestamp issue remaining.
