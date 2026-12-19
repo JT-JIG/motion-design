@@ -8,3 +8,4 @@
 10-12s Float: arms natural length (no rubber stretch >105%), sway physics pendulum, payoff end pose hold 1s, smile to camera.
 LIGHTING: ticket emissive gold point light casts on BB front/gloves, intensity rises at glint. MATERIALS: BB glossy ceramic not plastic (roughness 0.25, clearcoat), gold metallic reflections env map. SOUND: remove buzz/beep/rattle; paper, slide, one chime, thud, whoosh, wind only, sync ±2 frames waveform. CAMERA: push-in + slight orbit 8°, depth of field, parallax layers. EXPRESSION: smile/eyes change per beat above.
 TOOL PLAN run output + stills 1/2/4/6/7/9/11s. FAIL any timestamp issue remaining.
+SCENE 2 FULL REFERENCE REPLICATION (JT): replicate refs/02-float-surf-action.mp4 action beat-for-beat with BB Boy only: same crouch depth, rise timing, surf stance, arm positions, sway, joyful balance, camera angle/framing. Character/environment ours, action identical. Provide side-by-side frame comparison at 0/25/50/75/100% proving match.
