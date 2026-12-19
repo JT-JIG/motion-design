@@ -1,0 +1,11 @@
+.fix12c DETAILED — PHYSICS REBUILD Scene1+2, 12s continuous, 1920x1080 30fps. Keep BB IP lock, penthouse/style lock, logo top-left, ticket design. Scene2 action fully replicates refs/02-float-surf-action.mp4 beat-for-beat (BB only), side-by-side frames 0/25/50/75/100% proof.
+IP LOCK every frame: glossy black B body notch >=8% width, horns, ∩ eyes, forehead dot, gold smile, white gloves 4 fingers+thumb, chunky sneakers. Proportions locked to pack.
+0-1.5s WALK: no sliding. Steps 2/s, foot lift 6% body height, plant heel-toe, contact shadow, hips bob 2% synced, arms counter-swing 15°, breathing.
+1.5-2.5s PULL: glove grips ticket edge fingers front thumb back, envelope bends 10°, friction resistance, ticket emerges 25%->100% gradual, grip adjust at 2.0s, paper flex.
+3-5s REACTION: dip 4% anticipation, ∩ eyes taller 130%, smile 1.6x, hop 3%, head tilt +6°, arms raise, hold delight 0.8s, blink.
+5.5-6.5s GRAVITY: Rapier, accel 9.8 scaled, rotation 90-180°, bounce damped 30% height, settle, contact shadow grows.
+6.5-7.5s STEP-ON zero clipping: sole contacts ticket top only, ticket tilts -6°/+4° spring, depresses 2%, knee bend 25°, squash 92%.
+8-10s TRANSITION: bars parallax 0.3x + depth blur fade, camera push through, never pop. Particles trail.
+10-12s FLOAT replicate ref: crouch, rise ease-out, surf stance, arms balance counter-phase, roll ±5° period 1.6s, arm stretch max 105%, payoff pose hold 1s smile camera.
+LIGHTING ticket emissive point light on BB/gloves, rises at glint. MATERIALS ceramic clearcoat roughness 0.25, gold metallic env reflections. SOUND paper/slide/one chime/thud/whoosh/wind sync ±2f waveform, no buzz/beep/rattle. CAMERA push 100->112% + orbit 8° DOF parallax.
+FAIL any sliding/clipping/rubber arms/static expression/sound buzz/background pop. Deliver mp4+stills+side-by-side+TOOL PLAN run output+waveform.
