@@ -1,0 +1,28 @@
+BiFu FIX13 Gate 01 — Muse catalogue check (Dec 19, before Dot report)
+Purpose: verify what is ACTUALLY in the repo contest pack so Dot does not waste time on duplicates, and JT can check Dot's Gate 01 against ground truth.
+
+PACK TRUTH
+- bifu-contest-pack.zip (rejoin part-aa..af): 144 files, only 83 unique by content hash. Rest are duplicate downloads.
+- Unique: 39 PNG, 25 PDF, 14 animated WebP, 1 JPEG (characteristics), 1 WAV + 1 MP3 (voice), 2 DS_Store junk.
+- Folder structure and Chinese filenames were lost in browser download (names are browser-download-... with underscores). Identify assets by the download index number below, not by filename meaning.
+- bifu-key-assets.zip: logos, guidelines EN, characteristics, voice only. No stickers. Dot needs the full pack for FIX13.
+
+ANIMATED STICKERS — complete list, 14 unique, ALL 512x512
+#58 HODL coin, 44f | #59 sunglasses OK gesture, 47f | #61 YES button question, 44f
+#63 back view / empty pockets, 44f | #65 THANKS bow, 44f
+#93 running reach, open glove, lean, 44f — USE: extended balancing arm, glove construction, directional lean. Exclude lettering.
+#94 shocked, rocket takes off beside him, 44f
+#97 angry at poker chips, 44f
+#98 compressed crouch (early frames) -> peace sign + wink, 42f — USE: crouch/weight start pose, asymmetrise it. Do not use peace pose for surfing.
+#99 double thumbs-up, half-closed eyes, blink/reaction timing, gold smile, 48f — USE: eyelid/blink/smile timing only.
+#103 holding B money bag, coins, 45f
+#104 gold BiFu rocket ride, pointing glove, half-closed confident eyes, 48f — USE: flight posture/confidence/directional silhouette. Remove rocket, flames, green arrow; ticket replaces rocket; reconstruct obscured body.
+#106 flag run with headband, 29f — extra: running cycle, grip on pole, lean.
+#108 crying waterfalls, 44f
+
+RESOLUTION WARNING
+512x512 stickers are performance/style reference, NOT final-res hero art for 1920x1080. Gate 02 poses must be redrawn/vectorised at production scale in official style. Pasting or upscaling 512px frames as final will fail QC.
+
+GATE 01 CHECK FOR DOT'S REPORT
+Dot must show: contact sheet of these 14, selected frames for 104/93/98/99 (+106 if used), reference landmark analysis 4.60-8.60s, asset-to-movement map, exact file list. If Dot reports more than 14 animated stickers, it catalogued duplicates. If it reports fewer, it missed files.
+No animation until JT approves Gate 01, then Gate 02 four pose stills.
