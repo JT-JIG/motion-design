@@ -1,0 +1,7 @@
+.fix12b — polish ONLY, keep structure/timing/background/logo/ticket.
+1. Envelope 30% smaller, never covers smile/eyes; ticket slides ABOVE envelope flap, zero clipping/intersection frames.
+2. Arms: elbows bend, gloves rotate with wrist follow-through lag 3 frames; no straight stick arms held static >0.5s. Fingers curl tighter on grip, release finger-by-finger on drop.
+3. Body: add anticipation dip 4% before step-on, squash 92% on plant, stretch 108% on rise, breathing always. Head bob counter to hips.
+4. Rise 8-12s: faster lift ease-out, ticket roll ±5°, clouds parallax faster, particles trail downward.
+5. Sound: crinkle/peel/chime/thud/whoosh sync ±2 frames, waveform proof.
+FAIL: clipping, static arms, envelope covering face, linear motion.
