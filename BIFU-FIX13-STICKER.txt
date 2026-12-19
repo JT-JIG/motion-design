@@ -1,0 +1,20 @@
+BiFu FIX13 Official BB.BOY Sticker Rebuild (JT critique Dec 19 governing)
+Phase01 ONLY 4s surfing test, no full film. 12B/12C rejected style/movement, retain ticket concept/brand only. Yellow ref authoritative movement, official sticker repo authoritative design/style.
+Catalogue ENTIRE pack first: decode animated webp/gif/apng/png/svg/lottie preserving frames/duration/alpha/resolution/colours. Categories flying riding surfing jumping crouch landing lean point wave reach balance run look blink smile celebrate hold grip wind squash.
+Assets: 104 gold rocket flight posture/confidence (remove rocket/flames/arrow, reconstruct obscured, ticket replaces); 93 running reach arm/glove/lean; 98 compressed landing crouch/weight/wink asymmetrical; 99 reaction blink/eyelid/gold smile/cheek. Prioritise official art, custom poses where needed.
+Style lock official: black B silhouette horns uneven contour white eyes gold smile thin limbs oversized gloves sneakers proportions shading white contour, sampled colours, premium 2D cel minimal shading squash, no 3D/photoreal/sunglasses/human.
+Ref exact 4.60-8.60s, 120f30fps original speed/holds: 0-0.8 raised hand; 0.8-1.2 sweep out/back; 1.2-2.8 low cruise; 2.8-3.3 point up; 3.3-4 settle.
+Motion extraction landmarks every frame centre/inclination/head/shoulders/elbows/wrists/fingertip/grip/knees/feet/board corners/centre/inclination/CoG, manual if auto fails, normalise retarget BB proportions, identity priority.
+Hero asymmetrical crouch lean grip, 3/4, one knee raised, other compressed, feet angled, diagonal line, thumbnail readable, effortless confidence.
+Grip viewer-right hand wraps near edge all time, fingers/thumb separate, layer depth, separate sneaker, anchor validate, never float/slide/merge/penetrate.
+Free arm A point outside horn negative space; B sweep shoulder>elbow>wrist uncurl arc; C extended screen-left cruise trail; D return point readable mobile.
+Ticket illustrated gold notches perforations LUXE PASS white outline 2-3 tone, diagonal 3/4 top/underside leading corner, extends feet grip space, not horizontal/carpet.
+Flight stable composition environment speed, weight shifts, no bounce/sine/bank/turbulence, holds respected.
+BG golden-yellow brand, no buildings, tapered speed lines gold stars airflow highlights 2-3 layers bursts, BB right centre locked camera safe margins, original graphics no ref eyes/hearts/bubble.
+Production Rive/Spine/Moho/Harmony/AE/SVG/Pixi/Remotion/GSAP best available, 24 layers body horns eyes lids mouth arms gloves legs sneakers ticket graphics outline, custom replacements. Prohibited single sticker move/global rotate/stretch PNG/optical flow/crossfade/morph/rocket paste/motion blur hide/ghost.
+Timing ones/twos holds breakdowns inbetweens overlap arcs ease, no boneless interpolation.
+Gates 01 catalogue contact sheet selected frames ref frames landmarks mapping file list; 02 four poses A point B sweep C cruise D return beside ref + silhouette; 03 4s normal half sync comparison contact transparent yellow; 04 inspect 120f defects. No full film without JT approval.
+Export 4s1920x1080 30fps120f H264 silent, transparent webm/png, side-by-side, editable source, assets/tools/new components/commands/deps/limits proof. Listing != using.
+Accept official recognisable, low asym pose knee raised grip secure arm timing point readable diagonal ticket confidence illustrated source rhythm mobile no 3D remnants. Side-by-side same choreography different character.
+If succeeds full film illustrated scenes envelope/open/reveal/transform/mount/surf/accel/finale brand lockup.
+Use repo contest pack assets rejoined + key assets.
