@@ -12,3 +12,10 @@ SOUND (sync ±2 frames, hero cues only): paper crinkle 0.5s + 1.4s, soft slide 2
 
 FAIL if: droopy/grey eyes, mitten hands, floating envelope, static >0.5s, body sliding without squash/weight, sound off sync >2 frames, logo missing, cut/teleport.
 Deliver: mp4 + stills at 1s/4s/7s/10s + TOOL PLAN run output + waveform.
+
+REFERENCE TIMESTAMPS (match action beats, not 1:1 copy):
+- refs/01-wonka-ticket-reveal.jpg: peel angle, ticket glint composition for 2.0-4.0s.
+- refs/02-float-surf-action.mp4 (10.8s): use 0-3s crouch/anticipation → 3-6s rise/surf sway → 6-10.8s joyful balance arms. Map to our 6.5-12.0s compressed: anticipation 6.5s, rise 8.0s, sway period 1.6s, arms counter-balance.
+- Golden ticket ref image in repo root: ticket proportions, perforated edge, notch, gold gradient — ticket must match this design at all times, LUXE PASS text centered.
+- Penthouse background: golden-hour skyline blurred, warm rim light on BB left side, particles drifting upward 20-40px/s, parallax: background moves 0.3x camera, particles 0.7x, BB 1x.
+NATURAL FLOW RULES: every motion eases in/out (no linear), anticipation before every big move (crouch/dip 0.3s), follow-through after (overshoot settle 0.8s), secondary motion lag 3 frames (horns, gloves, ticket edge flutter 2°), breathing always, blink at 1.2/7.0s, camera push-in 100%→112% scale over 12s smooth, no sudden zooms.
