@@ -1,0 +1,2083 @@
+Next JT, Gate 04B is officially locked. 😼
+
+And yes, we’re going back to the first scene. 👀
+
+I’ve checked the BiFu repository, specifically BIFU-GATE04-NEXT.txt⁠￼ and BIFU-FULL-FILM-45S-MAP.txt⁠￼.
+
+The next phase is the opening seven seconds of the film, covering BB’s entrance, the envelope opening, the golden ticket discovery and his reaction.
+
+I want us to establish something particularly important here. The surfing test established how BB moves. This opening needs to establish why the audience should care about BB.
+
+We need curiosity, anticipation, comedic timing, expressive eyes, convincing hand interaction and a genuinely magical ticket reveal.
+
+Send El the following prompt in full.
+
+⸻
+
+BIFU — FIX 13 / GATE 05A
+
+The Luxe Life — Opening sequence, envelope discovery and golden ticket reveal
+
+Official illustrated sticker production direction
+
+Project status: Gate 04B approved by JT.
+
+Current production phase: Gate 05A — Opening sequence visual development and character acting.
+
+Target sequence: 00:00–00:07.
+
+Current deliverable: Production-quality illustrated key poses, visual storyboard, character acting studies, lighting studies and transition planning.
+
+Approval requirement: Stop after completing the visual development package. Obtain JT’s approval before animating the opening sequence.
+
+⸻
+
+01 — Official approval and production continuity
+
+Gate 04B has been reviewed and officially approved.
+
+The approved four-second surfing animation now establishes the character identity, illustration quality, animation language and visual direction for the remaining BiFu promotional film.
+
+Preserve the approved Gate 04B production source and all corresponding assets.
+
+Do not reopen the previous surfing polish process.
+
+Do not replace the approved character design.
+
+Do not introduce another substantial art-direction change.
+
+Do not revert to the previous fully rendered 3D character approach from FIX12, FIX12B or FIX12C.
+
+The film will now proceed using the official BB Boy animated sticker aesthetic across its entire duration.
+
+The previous production work remains useful for research, storytelling, staging, lighting concepts and prop interaction. Retain those lessons while translating them into the approved illustrated visual language.
+
+The ultimate objective remains a premium, entertaining, character-driven animated promotional film titled:
+
+BB BOY — THE LUXE LIFE
+
+The film should feel like an exceptionally well-directed animated short belonging to BiFu’s official character universe.
+
+⸻
+
+02 — Mandatory repository and source inspection
+
+Before producing any artwork, reopen the connected repository.
+
+Repository
+
+JT-JIG/motion-design
+Branch: main
+
+Read the current versions of the following governing materials.
+
+BIFU-GATE04-NEXT.txt
+BIFU-FULL-FILM-45S-MAP.txt
+BIFU-FIX13-STICKER.txt
+
+Locate and inspect the remaining relevant materials through the repository history and directory structure.
+
+Required research includes:
+
+* Original BiFu competition brief.
+* Official BB Boy character guidelines.
+* Official BiFu logo assets.
+* Official sticker collection.
+* Official character voice and personality guidance.
+* Original approved Wonka-inspired narrative.
+* Original envelope-opening references.
+* Golden ticket design references.
+* Previous FIX12B and FIX12C opening studies.
+* Previous lighting corrections.
+* Existing scene-by-scene production briefs.
+* Gate 01 official asset catalogue.
+* Gate 02B character construction studies.
+* Gate 03B approved movement source.
+* Gate 04B approved animation source.
+* Latest exact Gate 04B production instructions.
+
+Also locate and inspect the previously approved production files.
+
+BiFu-Fix13-Gate04B-Editable-Source.zip
+BiFu-Fix13-Gate04B-Surf-4s.mp4
+BiFu-Fix13-Gate04B-Surf-Half-Speed-8s.mp4
+BiFu-Fix13-Gate04B-Three-Way.mp4
+BiFu-Fix13-Gate04B-QC.md
+BiFu-Fix13-Gate04B-Measurements.json
+
+Use the existing official asset catalogue wherever possible.
+
+Reopen the original animated files for any sticker selected as a performance reference.
+
+Do not substitute a recreated approximation when the original relevant official artwork is available.
+
+Instruction hierarchy
+
+Apply the latest approved decisions in this order.
+
+1. JT’s explicit approval of Gate 04B.
+2. This Gate 05A production brief.
+3. The corrected 45-second full-film map.
+4. The official FIX13 illustrated sticker direction.
+5. The official BiFu branding and competition requirements.
+6. Previous production briefs where they remain compatible with the above.
+
+Older rejected visual directions must remain superseded.
+
+Report any genuine missing source material or material conflict before allowing it to compromise the artwork.
+
+⸻
+
+03 — Full film continuity
+
+This project remains a continuous approximately 45-second animated promotional film.
+
+The four-second surfing test was a character animation development exercise within the larger production.
+
+Preserve the following structure.
+
+Timeline	Sequence	Production status
+00–04s	BB enters and opens the mysterious envelope	Current phase
+04–07s	Golden Luxe Pass reveal and reaction	Current phase
+07–10s	Ticket transformation and mounting	Subsequent phase
+10–18s	Full surfing performance	Approved movement foundation
+18–26s	Chains, breakout and freedom	Pending
+26–36s	Humorous wealth escalation	Pending
+36–43s	Dream interruption and wake-up	Pending
+43–45s	Final BiFu brand payoff	Pending
+
+The emotional journey remains:
+
+Curiosity → anticipation → discovery → excitement → freedom → absurd luxury → reality → satisfied smile.
+
+The opening sequence is responsible for making the rest of the film emotionally meaningful.
+
+The plain envelope and ordinary surroundings introduced at the beginning should also provide visual continuity when BB wakes up toward the end.
+
+Do not generate the entire film during this gate.
+
+⸻
+
+04 — Creative objective for the opening
+
+The opening must immediately establish BB as a character with a personality.
+
+The viewer should understand what is happening even with the sound muted.
+
+Within the first few seconds, the audience should understand that:
+
+* BB has received something mysterious.
+* He is curious about its contents.
+* He is trying to appear composed.
+* The envelope appears ordinary.
+* Something extraordinary is hiding inside.
+* The discovery changes his mood.
+* The golden ticket is about to take him somewhere unexpected.
+
+The envelope should create a small visual mystery.
+
+The ticket reveal should provide a satisfying answer.
+
+BB’s expression should sell the discovery.
+
+The audience should feel the anticipation before seeing the entire ticket.
+
+Think of the emotional rhythm of someone opening an ordinary-looking package and discovering something unexpectedly valuable inside.
+
+The humour comes from BB’s attempt to maintain his effortless, cool attitude while his excitement gradually becomes impossible to conceal.
+
+The opening should be charming, visually economical and immediately understandable.
+
+⸻
+
+05 — Visual direction
+
+5.1 Approved illustrated character universe
+
+The character must retain the exact design language established in Gate 04B and the official BB animated stickers.
+
+Maintain:
+
+* Distinctive charcoal-black silhouette.
+* Recognisable horn construction.
+* Compact body proportions.
+* Large expressive white eyes.
+* Characteristic eyelids.
+* Official pupil construction.
+* Small curved golden smile.
+* Flexible black limbs.
+* White cartoon gloves.
+* Official black-and-white sneakers.
+* Clean white sticker outline.
+* Controlled internal shading.
+* Crisp shape separation.
+* Strong silhouette readability.
+
+The character must look like the same BB who appears on the surfing ticket.
+
+The opening can contain different expressions, poses, angles and emotional states without losing the official construction.
+
+5.2 Overall illustration quality
+
+The desired aesthetic combines:
+
+* Official animated sticker artwork.
+* Premium illustrated advertising.
+* Traditional cartoon character acting.
+* Clean graphic composition.
+* Controlled dimensional shading.
+* Carefully designed negative space.
+* Confident motion-design staging.
+* Strong visual storytelling.
+
+The visual quality should feel intentionally art-directed at every stage.
+
+Every shape should contribute to the scene.
+
+Avoid generic AI illustration characteristics.
+
+Avoid inconsistent linework, unnecessary textures, random decorations, over-rendered backgrounds and artificial cinematic effects.
+
+5.3 Explicitly prohibited visual directions
+
+Do not introduce:
+
+* Fully realistic 3D BB.
+* Clay-style characters.
+* Plush-toy textures.
+* Glossy plastic characters.
+* Realistic human hands.
+* Photorealistic interiors.
+* Photographic city skylines.
+* Unrealistic metallic skin.
+* Thick cinematic fog.
+* Excessive bloom.
+* Heavy lens flares.
+* Generic neon environments.
+* Floating interface elements.
+* Unrelated crypto iconography.
+* Random dollar signs.
+* Unrequested captions.
+* Additional characters.
+* Decorative text competing with the ticket.
+
+Preserve the simplicity and recognisability of the official animated sticker universe.
+
+⸻
+
+06 — Opening environment and art direction
+
+The opening should establish an ordinary environment before the dream becomes extraordinary.
+
+BB begins in a modest, visually simple illustrated setting.
+
+The environment should support BB’s performance without competing for attention.
+
+Proposed environment
+
+Develop a restrained illustrated room or small personal space using BiFu-compatible colours.
+
+Potential elements include:
+
+* A simplified floor plane.
+* A warm neutral background.
+* A small illustrated window shape where appropriate.
+* A minimal architectural corner.
+* A subtle contact shadow beneath BB.
+* One restrained background object if required for scale or continuity.
+
+Keep the environment deliberately economical.
+
+The audience’s attention must remain on BB, his gloves, the envelope and his changing expression.
+
+Do not fill the scene with furniture merely to make the environment appear complete.
+
+Environmental storytelling
+
+The room should communicate:
+
+* Ordinary life.
+* Familiarity.
+* Simplicity.
+* Modest circumstances.
+* A slight sense of routine.
+
+This makes the later absurd luxury sequence funnier and gives the wake-up scene a recognisable visual callback.
+
+The opening environment should be reusable in the wake-up sequence.
+
+Save its editable layers separately.
+
+Background colour development
+
+Develop two controlled background treatments for comparison.
+
+Direction A — Warm illustrated ordinary world
+
+* Warm ivory.
+* Soft cream.
+* Pale butter yellow.
+* Muted golden accents.
+* Restrained charcoal linework.
+* Subtle illustrated floor separation.
+
+This is the preferred starting direction.
+
+It establishes an ordinary world while reserving the saturated BiFu yellow for the discovery and dream transition.
+
+Direction B — Graphic BiFu world
+
+* More prominent approved BiFu yellow.
+* Simplified geometric background.
+* Minimal grounded details.
+* Restrained contrasting accent shapes.
+* Stronger immediate brand presence.
+
+Use the official brand colours obtained from the repository as the authority.
+
+Do not invent new permanent brand colours.
+
+Prepare both background directions using the same primary character pose and framing.
+
+This allows the visual treatment to be evaluated independently.
+
+⸻
+
+07 — Colour progression and visual storytelling
+
+The opening should contain a deliberate visual progression.
+
+Beginning
+
+The palette is comparatively restrained.
+
+BB’s dark silhouette stands clearly against the warm background.
+
+The envelope is ordinary and understated.
+
+There is very little visible gold outside BB’s characteristic smile and existing brand elements.
+
+Discovery
+
+A thin gold reflection appears from within the envelope.
+
+This becomes the first meaningful indication that its contents are unusual.
+
+Warm light begins interacting with BB’s glove and lower face.
+
+Gold becomes a local point of interest.
+
+Reveal
+
+The LUXE PASS becomes the dominant golden object in the scene.
+
+The surrounding environment receives a small amount of controlled warmth.
+
+The ticket gains visual prominence through composition, contrast and restrained highlights.
+
+Transition preparation
+
+Toward the final frames of the opening, introduce the approved yellow graphic language that will eventually lead into the surfing environment.
+
+Keep the transformation understated during this gate.
+
+The complete change of environment belongs to the following sequence.
+
+⸻
+
+08 — BB’s opening performance
+
+BB should begin in his familiar cool, mildly unimpressed state.
+
+The envelope gradually earns his attention.
+
+His personality must remain recognisable even while surprised.
+
+Emotional progression
+
+Beat	Emotion	Visible behaviour
+Entrance	Casual curiosity	Relaxed walk, half-lidded eyes
+Inspection	Suspicion	Glance down, slight head inclination
+Preparation	Concentration	Shoulders engage, gloves reposition
+Opening	Anticipation	Controlled pull, eyes follow seam
+First glint	Surprise	Small interruption in movement
+Discovery	Disbelief	Eyes widen, posture changes
+Confirmation	Delight	Smile grows, shoulders relax
+Final reaction	Confident excitement	Gold grin and purposeful attention
+
+BB must remain expressive without becoming a completely different character.
+
+Avoid generic exaggerated cartoon reactions.
+
+The expression should develop through specific changes to the eyes, eyelids, mouth, body posture and glove tension.
+
+⸻
+
+09 — Mandatory official sticker performance research
+
+The repository contains a large collection of official BB animated scenes.
+
+Use that collection as a production resource throughout this phase.
+
+Do not restrict the research to the four stickers used for the surfing test.
+
+Search the complete existing catalogue for relevant actions.
+
+Required action categories
+
+* Walking.
+* Entering.
+* Carrying.
+* Holding an object.
+* Holding paper.
+* Holding money.
+* Inspecting something.
+* Looking downward.
+* Looking sideways.
+* Raising eyebrows through eyelid shape.
+* Blinking.
+* Confusion.
+* Suspicion.
+* Surprise.
+* Disbelief.
+* Pulling.
+* Opening.
+* Pinching.
+* Gripping.
+* Receiving.
+* Reading.
+* Celebrating.
+* Smiling.
+* Leaning.
+* Turning.
+* Stepping backward.
+* Weight transfer.
+* Looking at a valuable object.
+
+Prioritise any official sticker that contains comparable glove-to-object interactions.
+
+Known useful references
+
+Sticker #99 — Reaction
+
+Study:
+
+* Blink compression.
+* Eyelid changes.
+* Transition from relaxed eyes to open eyes.
+* Change in eye spacing and pupil direction.
+* Gold smile construction.
+* Controlled expression changes.
+
+Sticker #93 — Running reach
+
+Study:
+
+* Flexible arm construction.
+* Glove anatomy.
+* Shoulder attachment.
+* Directional body lean.
+* Open glove silhouettes.
+
+Sticker #98 — Compressed landing
+
+Study:
+
+* Leg compression.
+* Weight absorption.
+* Asymmetrical posture.
+* Ground contact.
+* Recovery timing.
+
+Sticker #104 — Gold rocket ride
+
+Study:
+
+* Familiar confident expression.
+* Relationship between BB and a golden object.
+* Controlled riding attitude.
+* Character proportions.
+* Expression continuity into the following sequence.
+
+Asset verification
+
+For every selected official sticker, record:
+
+* Original filename.
+* Sticker identifier.
+* Native resolution.
+* Frame count.
+* Original duration.
+* Selected frame numbers.
+* Relevant action.
+* Intended application.
+* Whether artwork is reused directly, adapted or studied as a reference.
+
+Provide a contact sheet of the actual selected official frames.
+
+Do not claim to have used an official asset based solely on its filename.
+
+⸻
+
+10 — Envelope design
+
+The envelope is the opening’s first important prop.
+
+It must feel intentionally ordinary.
+
+The visual contrast between the envelope and the golden contents is essential.
+
+Appearance
+
+Use:
+
+* Warm off-white or light kraft-paper colour.
+* Clean illustrated outline.
+* Simple triangular or folded flap.
+* Visible paper seams.
+* Minimal interior shading.
+* Slight paper thickness.
+* Restrained corner detailing.
+* Clean silhouette.
+
+The envelope should be large enough to accommodate the existing Luxe Pass convincingly.
+
+Maintain consistent physical proportions between the ticket and envelope.
+
+The ticket must fit inside before it is revealed.
+
+Do not make the ticket inexplicably larger than its container before the magical transformation begins.
+
+Envelope construction
+
+Build the envelope using separate editable layers.
+
+envelope_back
+envelope_interior
+envelope_left_fold
+envelope_right_fold
+envelope_front_panel
+envelope_flap
+envelope_flap_inner
+envelope_opening_mask
+envelope_contact_shadows
+envelope_highlights
+
+The construction should support physically understandable opening mechanics.
+
+The flap must rotate, fold or peel from a believable attachment point.
+
+The interior must become visible as the flap opens.
+
+The golden ticket must be correctly occluded by the front paper panel while inside.
+
+Avoid making the entire envelope behave like a single rigid rectangle.
+
+Envelope restrictions
+
+Do not introduce:
+
+* Unapproved printed messaging.
+* Random postal information.
+* Fake addresses.
+* QR codes.
+* Unnecessary wax seals.
+* Large BiFu advertisements.
+* Excessive gold decoration.
+* Premature LUXE PASS lettering on the exterior.
+* Unnecessary magical effects before opening.
+
+The contents should remain a mystery.
+
+⸻
+
+11 — Golden Luxe Pass construction
+
+The golden ticket must be recognisably the same ticket BB rides during the approved surfing animation.
+
+Inspect the actual approved Gate 04B ticket artwork.
+
+Preserve:
+
+* Correct LUXE PASS spelling.
+* Existing typography character.
+* Ticket outline.
+* Gold colour palette.
+* Existing corner treatment.
+* Side notches.
+* Internal border construction.
+* Decorative linework.
+* Ticket proportions.
+* Existing graphic hierarchy.
+
+Create an editable front-facing version suitable for the reveal if the current asset is strictly perspective-specific.
+
+Derive that front-facing version from the actual approved ticket design.
+
+Do not redesign the ticket as a credit card, bank card, cryptocurrency token or luxury membership card.
+
+Ticket material
+
+The ticket should communicate premium gold through illustrated shading.
+
+Use:
+
+* Controlled warm gold gradients.
+* Darker amber edge separation.
+* A small bright highlight.
+* Intentional printed linework.
+* Restrained reflective graphic shapes.
+* Clean lettering.
+
+Maintain the illustration language.
+
+The ticket should appear special without requiring photorealistic metal rendering.
+
+Ticket continuity
+
+Maintain a single consistent ticket identity across:
+
+1. Ticket hidden inside envelope.
+2. First visible gold edge.
+3. Partially extracted ticket.
+4. Fully extracted ticket.
+5. Readable front-facing reveal.
+6. Magical hovering preparation.
+7. Subsequent ride transformation.
+8. Approved surfing appearance.
+
+The transformation should feel like the same object acquiring magical behaviour.
+
+⸻
+
+12 — Hand-to-object interaction
+
+This is one of the highest-priority technical requirements in the opening sequence.
+
+BB’s hands must establish convincing, readable contact with the envelope and ticket.
+
+Every glove placement must have a clear purpose.
+
+Supporting glove
+
+The supporting glove is responsible for:
+
+* Carrying the envelope.
+* Preventing it from moving during opening.
+* Supporting its weight.
+* Holding the paper steady during extraction.
+* Responding to the pulling force.
+
+Maintain an understandable relationship between the fingers, palm, thumb and envelope surface.
+
+Opening glove
+
+The opening glove is responsible for:
+
+* Locating the envelope flap.
+* Approaching the seam.
+* Pinching the flap edge.
+* Establishing contact.
+* Applying pulling force.
+* Opening the flap.
+* Repositioning for ticket extraction.
+* Gripping the ticket.
+* Pulling it free.
+
+These must be staged as distinct, causally connected actions.
+
+Do not allow the hand to teleport between grips.
+
+Finger construction
+
+Use the official BB glove digit count and construction.
+
+Maintain:
+
+* Correct thumb orientation.
+* Consistent glove size.
+* Clear finger overlap.
+* Rounded fingertips.
+* Readable cuff.
+* Natural finger curling.
+* Appropriate perspective.
+
+Prepare separate glove drawings wherever a three-dimensional change in orientation is necessary.
+
+Do not rotate a single open-palm illustration through all the required interactions.
+
+Occlusion order
+
+The envelope and ticket must pass correctly between the fingers and palms.
+
+For example, a supporting grip may require:
+
+* Rear fingers behind the envelope.
+* Envelope body.
+* Front thumb overlapping the paper.
+* Correct small contact shading.
+
+A pulling grip may require:
+
+* Rear finger surface.
+* Paper flap or ticket.
+* Front finger and thumb.
+* Visible separation around the pinch.
+
+Use editable masks and properly separated layers.
+
+Avoid:
+
+* Fingers intersecting through paper.
+* Unattached gloves.
+* Missing thumbs.
+* Sudden finger duplication.
+* Paper passing through closed fingers.
+* A ticket floating away before the grip releases.
+* Contact shadows moving independently from the object.
+
+⸻
+
+13 — Camera and composition
+
+The scene should be directed through visual storytelling.
+
+Use a consistent illustrated camera language with controlled changes in framing.
+
+Avoid excessive camera activity.
+
+The camera should guide the audience through the discovery.
+
+Preferred camera progression
+
+1. A medium-wide introduction establishing BB and his environment.
+2. A gradually closer composition as BB becomes curious.
+3. A more intimate view of the envelope opening.
+4. A clear relationship between BB’s expression and the golden ticket.
+5. A final composition that creates room for the magical transformation.
+
+Use a continuous visual progression where practical.
+
+Maintain screen direction and spatial consistency.
+
+Camera movement restrictions for the eventual motion pass
+
+Avoid:
+
+* Random zooms.
+* Abrupt scale changes.
+* Unmotivated camera shake.
+* Repeated close-ups.
+* Fast push-ins that obscure the hand interaction.
+* Orbiting around flat artwork.
+* Artificial depth-of-field blur.
+* Cropping BB’s horns.
+* Cutting off important glove movements.
+* Enlarging the ticket until the rest of the story disappears.
+
+Composition priorities
+
+The audience’s attention should move naturally through:
+
+BB’s face → envelope → opening seam → gold glint → BB’s eyes → golden ticket → BB’s smile.
+
+Plan the key poses around this visual rhythm.
+
+Keep the BiFu logo in its established upper-left position throughout.
+
+Maintain its approved proportions and clear space.
+
+⸻
+
+14 — Detailed seven-second production storyboard
+
+The eventual opening animation will be produced at 30 fps.
+
+Total intended duration is 7.000 seconds.
+
+Total intended frame count is 210 frames.
+
+For Gate 05A, produce the following production-quality key poses as still images.
+
+The frame numbers establish the intended future timing. They do not authorise the full motion render during this gate.
+
+⸻
+
+KEY POSE 01 — f000 / 0.00s
+
+Opening hook
+
+Establish the ordinary world immediately.
+
+BB is entering the composition carrying a plain envelope.
+
+The opening frame must already contain a clear visual subject.
+
+Avoid starting on an empty background.
+
+BB should be partially into his entrance, with a readable silhouette and the envelope visible.
+
+Character direction
+
+* Familiar half-lidded eyes.
+* Small relaxed gold smile.
+* Casual posture.
+* One sneaker beginning a step.
+* Natural opposing arm relationship.
+* Envelope held comfortably.
+* Slight forward momentum.
+
+Composition
+
+* Establish the room using minimal graphic shapes.
+* Keep sufficient negative space in BB’s direction of movement.
+* Maintain the top-left BiFu logo.
+* Ensure the envelope is immediately identifiable.
+
+The frame should encourage the audience to wonder what BB is carrying.
+
+⸻
+
+KEY POSE 02 — f018 / 0.60s
+
+Entrance and weight transfer
+
+BB has moved further into the scene.
+
+His leading sneaker establishes contact with the floor.
+
+His trailing leg prepares to catch up.
+
+The envelope responds slightly to the movement of his body.
+
+Character direction
+
+* Shoulders remain relaxed.
+* Body leans naturally into the step.
+* The carrying glove supports the envelope.
+* Head carries a slight delayed response.
+* Horn silhouette remains stable.
+* Eyes begin shifting toward the envelope.
+
+The pose should contain the same quality of natural body mechanics established in the approved surfing animation.
+
+⸻
+
+KEY POSE 03 — f036 / 1.20s
+
+Something catches his attention
+
+BB slows down.
+
+His eyes move toward the envelope.
+
+The expression begins changing from routine confidence to curiosity.
+
+Character direction
+
+* One eyelid adjusts slightly.
+* Head inclines toward the envelope.
+* Upper body begins turning.
+* Supporting glove raises the envelope.
+* The free glove begins approaching.
+* Legs establish a comfortable standing position.
+
+Do not make BB suddenly appear shocked.
+
+The emotional beat is simple curiosity.
+
+⸻
+
+KEY POSE 04 — f054 / 1.80s
+
+Inspection
+
+BB has stopped walking.
+
+He examines the envelope more closely.
+
+The free glove approaches the flap.
+
+Character direction
+
+* Slight asymmetry in the eyelids.
+* Mildly suspicious facial attitude.
+* Small reduction in the smile if supported by official assets.
+* Head inclined toward the opening seam.
+* Torso leaning forward.
+* Knees slightly relaxed.
+* Both feet convincingly grounded.
+
+The audience should clearly understand that BB is about to open the envelope.
+
+⸻
+
+KEY POSE 05 — f066 / 2.20s
+
+Establishing the pinch
+
+The opening glove makes deliberate contact with the envelope flap.
+
+This is a critical interaction drawing.
+
+Requirements
+
+* Thumb and finger positioned correctly.
+* Visible flap edge between the gripping digits.
+* Supporting glove holding the envelope securely.
+* Elbows forming naturally curved silhouettes.
+* Clear separation between glove and face.
+* Eyes focused on the exact contact area.
+* Slight shoulder engagement.
+
+Show the moment immediately before pulling begins.
+
+The envelope should still appear closed.
+
+⸻
+
+KEY POSE 06 — f078 / 2.60s
+
+Initial resistance
+
+BB begins lifting or peeling the flap.
+
+The paper provides a small amount of resistance.
+
+This should create a subtle comedic concentration beat.
+
+Character direction
+
+* Supporting arm braces the envelope.
+* Pulling shoulder moves outward.
+* Opening elbow bends naturally.
+* Torso leans slightly in the opposite direction.
+* Eyes remain concentrated.
+* Feet support the movement.
+* Glove maintains continuous contact.
+
+The envelope flap should show the beginning of deformation around its attachment.
+
+The action should read as paper being opened by a character applying force.
+
+⸻
+
+KEY POSE 07 — f090 / 3.00s
+
+Envelope opens
+
+The flap releases.
+
+BB experiences a small recovery from the previous pulling force.
+
+Character direction
+
+* Opening glove moves naturally with the released flap.
+* Supporting hand remains secure.
+* Elbow responds to the release.
+* Torso recovers slightly.
+* Head reacts with a small delayed adjustment.
+* Eyes remain directed toward the interior.
+
+The envelope opening should be visible.
+
+Most of the ticket remains concealed.
+
+Avoid revealing the entire ticket at this point.
+
+⸻
+
+KEY POSE 08 — f102 / 3.40s
+
+First golden glint
+
+A narrow golden edge becomes visible inside the envelope.
+
+This is the first magical moment.
+
+The audience should register the change before BB fully understands it.
+
+Lighting direction
+
+* A thin controlled golden highlight.
+* Small warm reflection on the nearest glove.
+* Restrained warmth beneath BB’s eyes.
+* A subtle highlight along the inner envelope opening.
+* Very limited glow beyond the immediate object.
+
+Character direction
+
+* Movement appears interrupted.
+* Eyes become slightly more attentive.
+* Mouth remains small.
+* Head moves marginally closer.
+* Shoulders retain a believable relationship to the envelope.
+
+Do not create an explosion of light.
+
+The discovery needs room to develop.
+
+⸻
+
+KEY POSE 09 — f114 / 3.80s
+
+Wait… what is that?
+
+BB notices the golden contents.
+
+This is a short reaction beat.
+
+Character direction
+
+* Eyes open slightly further.
+* Head begins moving backward.
+* The opening glove prepares to reposition.
+* Supporting glove keeps the envelope steady.
+* The ticket remains partially concealed.
+* A small change in mouth shape communicates uncertainty.
+
+Use official sticker #99 and any more relevant discovered reaction assets.
+
+The expression should feel like BB is processing unexpected information.
+
+⸻
+
+KEY POSE 10 — f126 / 4.20s
+
+First ticket extraction
+
+BB grips the exposed portion of the ticket and begins pulling it upward.
+
+Make the transition between opening the envelope and gripping the ticket physically understandable.
+
+Requirements
+
+* Correct ticket grip.
+* Clear opposing force from the supporting glove.
+* Partial exposure of the gold ticket.
+* Correct paper occlusion.
+* Visible separation between ticket and envelope.
+* Believable extraction angle.
+* Eyes following the upward movement.
+
+Approximately one-third of the ticket may be visible at this stage, adjusted according to the final composition.
+
+Avoid revealing the entire lettering prematurely.
+
+⸻
+
+KEY POSE 11 — f138 / 4.60s
+
+The golden ticket emerges
+
+More of the ticket is visible.
+
+BB begins understanding what he has discovered.
+
+Character direction
+
+* Eyes open wider.
+* Body leans backward slightly.
+* Head follows the ticket.
+* Glove maintains its secure grip.
+* Supporting envelope moves lower.
+* The mouth begins changing toward a surprised expression.
+
+Ticket direction
+
+* Gold is now clearly visible.
+* Ticket borders become identifiable.
+* The beginnings of the lettering can be seen.
+* The existing illustration language is preserved.
+* Highlights help separate the ticket from the paper.
+
+Ensure the ticket remains the same physical size relative to the envelope during extraction.
+
+⸻
+
+KEY POSE 12 — f150 / 5.00s
+
+Full LUXE PASS reveal
+
+This is the principal hero frame of the opening sequence.
+
+The entire ticket has emerged.
+
+The audience can read:
+
+LUXE PASS
+
+This text must be correct, clean, stable and unobstructed.
+
+Composition
+
+* BB’s face remains visible.
+* The ticket occupies a prominent position.
+* The opening glove avoids covering the lettering.
+* The envelope remains secondary.
+* The ticket faces the audience at a readable angle.
+* The logo remains unobstructed.
+* The background supports the golden object.
+
+Character direction
+
+* Eyes open.
+* Official surprised expression.
+* Slight backward lean.
+* Shoulders respond to the discovery.
+* Mouth communicates genuine surprise.
+
+Lighting
+
+Establish a controlled golden highlight along the ticket.
+
+Allow a small illustrated reflection on the nearest glove and lower face.
+
+This frame must look strong enough to serve as a promotional still.
+
+⸻
+
+KEY POSE 13 — f162 / 5.40s
+
+Disbelief
+
+BB studies the ticket.
+
+Allow a short emotional pause before the delighted reaction.
+
+Character direction
+
+* Eyes lock onto the ticket.
+* Head inclines slightly.
+* Hands maintain secure contact.
+* Body settles after the initial surprise.
+* The ticket remains clearly visible.
+* The envelope begins lowering naturally.
+
+Consider a very short official-style eyelid compression if supported by the decoded reaction references.
+
+Avoid introducing unnecessary facial expressions.
+
+The emotional question is whether BB can believe what he is seeing.
+
+⸻
+
+KEY POSE 14 — f174 / 5.80s
+
+Realisation
+
+BB’s expression transitions into delight.
+
+His gold smile begins expanding.
+
+Character direction
+
+* Eyes brighten through their official drawn expression.
+* Eyelids begin recovering.
+* Cheek treatment follows the official artwork.
+* Smile becomes more pronounced.
+* Shoulder tension reduces.
+* Ticket remains firmly presented.
+* Torso begins returning toward a confident posture.
+
+Study the timing and construction of official sticker #99.
+
+The transition should retain BB’s recognisable personality.
+
+Avoid stretching his mouth into an unrelated oversized cartoon grin.
+
+⸻
+
+KEY POSE 15 — f186 / 6.20s
+
+The confident gold smile
+
+BB now understands the significance of the Luxe Pass.
+
+He has regained his effortless confidence.
+
+Character direction
+
+* Recognisable gold smile.
+* Official confident eyelids.
+* Slightly raised chin or equivalent head orientation.
+* Relaxed shoulders.
+* Ticket presented clearly.
+* Stable supporting legs.
+* Peaceful, satisfied attitude.
+
+The expression should communicate:
+
+“Oh, this is going to be good.”
+
+Do not place that sentence on screen.
+
+Communicate it entirely through acting.
+
+⸻
+
+KEY POSE 16 — f198 / 6.60s
+
+Something begins to happen
+
+The ticket displays the earliest indication of magical behaviour.
+
+The audience should feel that the discovery is about to lead somewhere.
+
+Ticket direction
+
+* A restrained new gold accent.
+* A small change in the relationship between ticket and glove.
+* A controlled reflection.
+* A suggestion that the ticket is becoming lighter.
+
+Character direction
+
+* BB notices the change.
+* Eyes follow the ticket.
+* The grip begins relaxing naturally.
+* Supporting posture adjusts.
+* Smile remains present.
+
+Keep the ticket approximately within its established presentation size.
+
+The main transformation belongs to the next phase.
+
+⸻
+
+KEY POSE 17 — f209 / 6.967s
+
+Transition-ready final pose
+
+Design the final frame of the opening to connect seamlessly into the ticket transformation and mounting sequence.
+
+BB should be looking toward the ticket.
+
+The ticket should be positioned so it can naturally transition into its hovering ride orientation during the next sequence.
+
+Requirements
+
+* Clear character silhouette.
+* Readable LUXE PASS artwork.
+* Glove interaction resolved or visibly preparing to release.
+* Appropriate negative space beneath and around the ticket.
+* Feet grounded.
+* Body prepared to respond.
+* Head orientation directed toward the prop.
+* Background ready for the subsequent visual transformation.
+* Logo continuity maintained.
+
+Do not show BB already riding the ticket.
+
+Do not prematurely begin the surfing action.
+
+This is the anticipation frame immediately before the magical transformation develops.
+
+⸻
+
+15 — Lighting design
+
+Lighting has been a recurring issue in previous iterations.
+
+This gate must resolve the lighting language for the illustrated film.
+
+The lighting should remain graphic, deliberate and integrated with the character artwork.
+
+Base lighting
+
+Establish one consistent, soft directional source.
+
+Suggested direction is from the upper-left or another direction supported by the final environment.
+
+Maintain:
+
+* Gentle tonal separation across BB’s body.
+* Readable facial features.
+* Clean glove whites.
+* Controlled paper shading.
+* Stable floor contact.
+* Restrained shadows.
+* Clear character silhouette.
+
+Avoid lighting the entire character uniformly.
+
+Even a simple illustrated character benefits from a coherent relationship between light-facing and shadow-facing surfaces.
+
+Golden ticket illumination
+
+The ticket becomes a local secondary light source during the discovery.
+
+Its influence should increase according to its exposure.
+
+Stage	Intended lighting influence
+Closed envelope	No visible internal illumination
+Flap opening	Tiny warm interior indication
+First glint	Small concentrated highlight
+Partial extraction	Restrained warmth on nearby surfaces
+Full reveal	Clearly readable golden interaction
+Confident hold	Controlled settled golden presence
+
+Apply the golden influence selectively to:
+
+* The inner envelope paper.
+* The nearest glove fingers.
+* The underside of the face.
+* The nearest edge of the torso.
+* Appropriate local surface details.
+
+Do not brighten BB’s entire black body.
+
+Do not turn charcoal surfaces brown.
+
+Do not turn white gloves completely yellow.
+
+Do not place an artificial yellow circle over BB’s face.
+
+The light must respond to the direction and proximity of the ticket.
+
+Required lighting comparison
+
+Produce three versions of the hero reveal frame at f150.
+
+Version A
+
+Standard illustrated shading with no magical spill.
+
+Version B
+
+Restrained local golden illumination with a controlled highlight.
+
+Version C
+
+Slightly stronger illustrated magical illumination while retaining clean linework and colour separation.
+
+My preferred starting direction is Version B.
+
+Present all three using identical character geometry, framing, ticket placement and background.
+
+This allows the actual lighting treatment to be assessed independently.
+
+⸻
+
+16 — Golden sparkle design
+
+The ticket reveal may contain a small, carefully authored sparkle.
+
+The sparkle must communicate the discovery of something precious.
+
+Use restrained, brand-compatible graphic shapes.
+
+Possible construction:
+
+* One primary four-point illustrated sparkle.
+* One or two smaller supporting highlights.
+* A narrow highlight travelling along a ticket edge during the subsequent motion pass.
+
+Avoid filling the frame with glitter.
+
+Avoid creating a constant sparkle system.
+
+Avoid large stars crossing BB’s face.
+
+The primary sparkle should occur at one meaningful moment and then resolve.
+
+Prepare its intended location and scale in the relevant key pose.
+
+Do not add unrelated particle effects.
+
+⸻
+
+17 — Character motion planning for the subsequent gate
+
+Although this gate delivers still artwork, build every pose in preparation for actual animation.
+
+The motion must eventually follow the same principles established in Gate 04B.
+
+Walking
+
+* Weight transfers between planted sneakers.
+* Hips and shoulders respond naturally.
+* Head movement is controlled.
+* Carrying arm responds to the envelope.
+* Feet maintain ground contact.
+* Knees compress appropriately.
+* No sliding walk cycle.
+
+Inspection
+
+* Eyes move toward the target.
+* Head follows.
+* Shoulders adjust.
+* Glove approaches.
+* Body settles into the new posture.
+
+Opening
+
+* Fingers establish contact.
+* Shoulder creates pulling force.
+* Elbow bends.
+* Wrist follows.
+* Supporting arm compensates.
+* Paper responds.
+* Torso recovers from resistance.
+
+Reveal
+
+* Glove extracts the ticket.
+* Eyes follow.
+* Head reacts.
+* Body redistributes weight.
+* Mouth changes expression.
+* Supporting hand lowers.
+* Ticket settles into a clear presentation.
+
+Expression
+
+* Eyelids compress or expand.
+* Pupils maintain coherent direction.
+* Mouth changes through authored shapes.
+* Body supports the expression.
+* The reaction has a beginning, development and resolution.
+
+Do not plan a sequence of identical sticker sprites sliding between positions.
+
+The character performance should survive an animation review without background graphics, camera movement or sound.
+
+⸻
+
+18 — Camera framing and visual continuity into surfing
+
+The opening sequence will eventually connect to the approved surfing animation.
+
+Prepare that continuity now.
+
+The ticket should retain enough visual similarity that the viewer immediately recognises it as it changes role.
+
+The final opening pose should support the following future action.
+
+1. The ticket becomes unexpectedly light.
+2. BB’s grip releases.
+3. The ticket moves into a hovering position.
+4. The ticket rotates toward a rideable orientation.
+5. BB follows it with his eyes.
+6. BB prepares to mount.
+7. A foot establishes contact.
+8. Weight transfers onto the ticket.
+9. Knees compress.
+10. The gripping glove finds its established anchor.
+11. BB enters the approved Gate 02B/Gate 04B riding stance.
+12. The illustrated environment develops into the approved surfing world.
+
+Produce a small transition-planning strip showing the relationship between:
+
+* The final opening pose.
+* The proposed hovering orientation.
+* The approved surfing pose.
+
+The hovering orientation is a planning reference only.
+
+Do not develop the complete mounting sequence during Gate 05A.
+
+Do not modify the approved surf artwork to accommodate an inconsistent opening.
+
+⸻
+
+19 — Sound-design planning
+
+Do not render or mix the final soundtrack during Gate 05A.
+
+Prepare a sound cue sheet for the eventual animation.
+
+The opening should use sound selectively.
+
+Suggested sound direction
+
+Time	Sound cue
+0.00–1.20s	Light stylised footsteps
+1.20–2.00s	Quiet envelope handling
+2.00–2.60s	Small paper contact and pinch
+2.60–3.10s	Controlled paper peel
+3.10–3.80s	Subtle anticipation and reduction in competing sound
+3.80–4.80s	Soft ticket extraction
+Around 5.00s	One distinctive golden chime
+5.00–6.30s	Musical space for the reaction
+6.30–7.00s	Restrained magical transition cue
+
+Preserve the original film-map requirement of a single meaningful golden chime during the reveal.
+
+Avoid:
+
+* Repeated chimes.
+* Cash-register sounds.
+* Excessive boings.
+* Loud cinematic impacts.
+* Unnecessary whooshes for every hand movement.
+* Generic notification sounds.
+* Random character laughter.
+* Unapproved voice-over.
+
+Any eventual music must be original or appropriately licensed.
+
+The visual storytelling must remain understandable without sound.
+
+⸻
+
+20 — Technical artwork requirements
+
+Master production specification
+
+Canvas: 1920 × 1080
+Aspect ratio: 16:9
+Future frame rate: 30 fps
+Opening duration: 7.000 seconds
+Future total frames: 210
+Colour space: sRGB / consistent video conversion
+Character assets: Editable vector or supported layered artwork
+Transparency: Preserved for isolated character and prop assets
+Logo: Official supplied artwork
+
+Use higher-resolution rasterisation for artwork if needed to achieve clean native-resolution output.
+
+Preserve mathematical vector paths wherever practical.
+
+Suggested editable architecture
+
+Gate05A/
+    references/
+        official-stickers/
+        approved-surf/
+        envelope-references/
+        lighting-references/
+    artwork/
+        backgrounds/
+        room/
+        floor/
+        shadows/
+        character/
+        gloves/
+        expressions/
+        envelope/
+        ticket/
+        lighting/
+        sparkles/
+        branding/
+    poses/
+        f000/
+        f018/
+        f036/
+        f054/
+        f066/
+        f078/
+        f090/
+        f102/
+        f114/
+        f126/
+        f138/
+        f150/
+        f162/
+        f174/
+        f186/
+        f198/
+        f209/
+    diagnostics/
+        silhouettes/
+        contact-studies/
+        lighting/
+        mobile/
+        continuity/
+    production/
+        scripts/
+        pose-data/
+        manifests/
+        dependencies/
+        instructions/
+    exports/
+
+Adapt the structure to the existing repository architecture where necessary.
+
+Avoid duplicating the entire official asset library inside every pose directory.
+
+Maintain reusable components and shared character construction.
+
+⸻
+
+21 — Required production tools
+
+Continue using the verified Gate 04B production workflow wherever suitable.
+
+Available previous tools include:
+
+* Python for pose generation and scene assembly.
+* Editable SVG artwork.
+* Inkscape for native vector rasterisation.
+* Pillow for diagnostic layouts and evidence sheets.
+* FFmpeg and FFprobe for future animation assembly and validation.
+
+Inspect existing installed tools and project dependencies.
+
+Use additional suitable tools only where they provide a specific production benefit.
+
+Preserve the existing successful illustrated pipeline.
+
+Do not rebuild the character through a generic prompt-to-video generation process.
+
+Do not use generative video interpolation to establish the official character poses.
+
+Do not paste entire unrelated stickers into the scene.
+
+Do not deform a single finished PNG to simulate new body mechanics.
+
+Use original official artwork wherever appropriate, coupled with precisely authored vector components for the new interactions.
+
+⸻
+
+22 — Required quality-control tests
+
+Test A — Official character comparison
+
+Place the following side by side:
+
+* Relevant original official sticker frame.
+* Approved Gate 04B character.
+* Newly authored opening pose.
+
+Confirm consistency in:
+
+* Horn construction.
+* Body proportions.
+* Eye dimensions.
+* Eyelid treatment.
+* Smile construction.
+* Arm thickness.
+* Glove proportion.
+* Shoe design.
+* White outline.
+* Internal shading.
+
+The character must remain immediately identifiable as official BB Boy.
+
+Test B — Silhouette readability
+
+Render the principal opening poses as solid silhouettes.
+
+Review whether the following actions remain recognisable:
+
+* Carrying an envelope.
+* Looking at it.
+* Approaching the flap.
+* Pinching.
+* Pulling.
+* Opening.
+* Extracting.
+* Reacting.
+* Presenting the ticket.
+
+If an action is unreadable in silhouette, improve the pose before relying on interior detail.
+
+Test C — Glove interaction
+
+Inspect enlarged crops of:
+
+* f066.
+* f078.
+* f090.
+* f114.
+* f126.
+* f138.
+* f150.
+* f198.
+
+Confirm:
+
+* Finger count.
+* Thumb placement.
+* Paper contact.
+* Ticket contact.
+* Layer ordering.
+* No penetration.
+* Consistent glove scale.
+* Correct wrist attachment.
+
+Test D — Lighting consistency
+
+Compare f054, f102, f138, f150 and f186.
+
+Check that the progression of golden illumination makes sense.
+
+The ticket must remain the source of the golden interaction.
+
+The surrounding environment must not change brightness unpredictably.
+
+Test E — Mobile readability
+
+Review representative frames at:
+
+* 1920 × 1080.
+* 960 × 540.
+* 480 × 270.
+* Approximately 390 × 219.
+
+Confirm that the following remain readable:
+
+* BB’s expression.
+* Envelope action.
+* Glove positioning.
+* LUXE PASS lettering.
+* BiFu logo.
+* Ticket silhouette.
+
+Test F — Narrative comprehension
+
+Arrange the 17 key poses in chronological order without captions.
+
+Review whether the sequence communicates the intended story visually.
+
+A viewer should understand the discovery without reading production notes.
+
+If the story depends on explanatory labels, improve the staging.
+
+Test G — Wake-up continuity
+
+Preserve the ordinary opening environment as a reusable asset.
+
+Record:
+
+* Background colours.
+* Floor plane.
+* Character scale.
+* Environmental details.
+* Camera angle.
+* Envelope appearance.
+* Ordinary-world lighting.
+
+These details will be required when the dream ends.
+
+⸻
+
+23 — Rejection criteria
+
+Reject and correct any artwork containing the following issues before delivery.
+
+Character identity
+
+* BB resembles a generic black cartoon cat.
+* BB becomes a photorealistic or plastic 3D character.
+* Horn proportions change arbitrarily.
+* Eyes become human-like.
+* Smile loses its official construction.
+* Sneakers change between poses.
+* White outline disappears or becomes inconsistent.
+* Limbs become mechanically angular.
+
+Envelope and ticket
+
+* Envelope appears larger or smaller without justification.
+* Ticket cannot physically fit inside the envelope.
+* Ticket changes shape during extraction.
+* Incorrect LUXE PASS spelling.
+* Lettering becomes distorted.
+* Golden ticket resembles an unrelated bank card.
+* Envelope opens without glove contact.
+* Ticket appears outside the envelope without extraction.
+* Paper passes through fingers.
+* Ticket floats before the magical behaviour is established.
+
+Acting
+
+* BB wears the same expression throughout.
+* BB appears surprised before seeing anything unusual.
+* Eyes look away from the important object.
+* Shoulders remain disconnected from the pulling action.
+* Unsupported poses.
+* Unmotivated arm placement.
+* Inconsistent body scale.
+* Feet lose ground contact.
+* The emotional progression becomes unclear.
+
+Lighting
+
+* Excessive yellow glow.
+* Overexposed white gloves.
+* Flat, featureless black character.
+* Inconsistent shading direction.
+* Artificial lens flare.
+* Gold spill appearing before the envelope opens.
+* Unmotivated background brightness changes.
+* Ticket lettering lost in highlights.
+
+Composition
+
+* Cropped horns.
+* Cropped glove interactions.
+* Logo obstruction.
+* Cluttered background.
+* Ticket covering BB’s entire expression.
+* Excessive empty space around tiny artwork.
+* Random graphic effects.
+* Unnecessary captions.
+
+⸻
+
+24 — Mandatory Gate 05A deliverables
+
+Deliver the finished Gate 05A visual development package directly in the chat.
+
+Deliverable 01 — Complete opening storyboard
+
+BiFu-Fix13-Gate05A-Opening-Storyboard.pdf
+
+Include all 17 production-quality key poses.
+
+Each storyboard entry must contain:
+
+* Full artwork.
+* Frame number.
+* Intended timestamp.
+* Intended action.
+* Character emotion.
+* Camera framing.
+* Relevant interaction notes.
+
+Present the artwork at a size suitable for evaluating on a phone.
+
+Avoid miniature thumbnails surrounded by excessive production text.
+
+Deliverable 02 — Clean visual contact sheet
+
+BiFu-Fix13-Gate05A-Opening-Contact-Sheet.jpg
+
+Present the 17 key poses in chronological order with minimal labels.
+
+The purpose is to evaluate whether the story reads visually.
+
+Deliverable 03 — Individual full-resolution artwork
+
+BiFu-Fix13-Gate05A-Opening-17-Keyframes.zip
+
+Include all 17 clean 1920 × 1080 PNG images.
+
+No diagnostic text, frame counters or review markings on the clean artwork.
+
+Deliverable 04 — Six priority preview images
+
+Deliver these separately in the chat for immediate review.
+
+Gate05A-01-Entrance.png
+Gate05A-02-Inspection.png
+Gate05A-03-Envelope-Peel.png
+Gate05A-04-First-Gold-Glint.png
+Gate05A-05-Luxe-Pass-Reveal.png
+Gate05A-06-Confident-Reaction.png
+
+These six images must represent the finished intended art direction.
+
+Deliverable 05 — Official sticker evidence
+
+BiFu-Fix13-Gate05A-Official-Asset-Study.pdf
+
+Include actual extracted sticker frames and the corresponding new authored poses.
+
+Clearly identify reused assets, adapted artwork and newly constructed components.
+
+Deliverable 06 — Character expression sheet
+
+BiFu-Fix13-Gate05A-Expression-Study.png
+
+Show the following expression progression at a consistent scale:
+
+1. Neutral confidence.
+2. Curiosity.
+3. Suspicion.
+4. Concentration.
+5. First surprise.
+6. Disbelief.
+7. Delight.
+8. Confident gold smile.
+
+Deliverable 07 — Hand and object interaction study
+
+BiFu-Fix13-Gate05A-Glove-Interaction.pdf
+
+Provide enlarged drawings of:
+
+* Carrying the envelope.
+* Establishing the pinch.
+* Pulling the flap.
+* Opening the envelope.
+* Repositioning the glove.
+* Gripping the ticket.
+* Extracting the ticket.
+* Presenting the ticket.
+* Preparing to release.
+
+Deliverable 08 — Background comparison
+
+BiFu-Fix13-Gate05A-Environment-A-B.jpg
+
+Show the warm illustrated ordinary world and the graphic BiFu environment using identical staging.
+
+Deliverable 09 — Lighting comparison
+
+BiFu-Fix13-Gate05A-Reveal-Lighting-A-B-C.jpg
+
+Show all three prescribed lighting treatments with identical geometry and framing.
+
+Deliverable 10 — Transition continuity strip
+
+BiFu-Fix13-Gate05A-Mount-Continuity.jpg
+
+Show the relationship between the final reveal pose, planned hovering orientation and existing approved surfing stance.
+
+Deliverable 11 — Editable source
+
+BiFu-Fix13-Gate05A-Editable-Source.zip
+
+Include:
+
+* Editable character drawings.
+* Editable glove components.
+* Editable envelope.
+* Editable Luxe Pass.
+* Expression drawings.
+* Background layers.
+* Lighting layers.
+* Key pose data.
+* Rendering scripts.
+* Dependency information.
+* Reproduction instructions.
+* Source asset manifest.
+
+Deliverable 12 — Production and QC report
+
+BiFu-Fix13-Gate05A-Production-QC.md
+
+Include:
+
+* Repository files inspected.
+* Official assets selected.
+* Tools actually used.
+* Artwork adapted.
+* Artwork newly authored.
+* Remaining technical limitations.
+* Contact and readability checks performed.
+* Recommended environment direction.
+* Recommended lighting direction.
+* Suggested future animation exposure plan.
+* Planned sound cue sheet.
+
+Do not fabricate performance results or claim motion validation from still artwork.
+
+⸻
+
+25 — Production gates after Gate 05A
+
+Maintain the staged approval workflow.
+
+Gate	Scope
+05A	Opening key poses, expressions, environment and lighting
+05B	Entrance and envelope inspection animation, 0–2s
+05C	Envelope opening and first golden glint, 2–4s
+05D	Ticket extraction, reveal and reaction, 4–7s
+05E	Complete continuous opening review, 0–7s
+06	Ticket transformation and mounting, 7–10s
+07	Full surfing performance, 10–18s
+08	Breakout and freedom, 18–26s
+09	Humorous wealth escalation, 26–36s
+10	Dream interruption and wake-up, 36–43s
+11	Final brand payoff, 43–45s
+12	Complete film assembly, sound, continuity and final QC
+
+This is the proposed production workflow for subsequent approvals.
+
+Do not automatically proceed through these gates.
+
+The objective is to maintain consistent quality throughout the film while preventing unnecessary regeneration of approved work.
+
+⸻
+
+26 — Final creative acceptance standard
+
+The opening must feel like an authentic animated short featuring official BB Boy.
+
+Within seven seconds, it must establish:
+
+* A recognisable character.
+* A visually interesting mystery.
+* An understandable physical interaction.
+* A clear emotional progression.
+* A premium golden ticket.
+* A satisfying magical discovery.
+* A natural reason to continue watching.
+
+The audience should find BB charming before the high-energy surfing sequence begins.
+
+The opening should have enough personality to hold attention independently.
+
+The lighting should make the golden ticket feel special.
+
+The glove interaction should make the envelope feel tangible.
+
+The expression changes should make the discovery feel earned.
+
+The final pose should create anticipation for the magical ride.
+
+Most importantly, the opening and approved surfing test must feel like they belong to the same animated film.
+
+⸻
+
+27 — Execution instruction
+
+Proceed immediately with Gate 05A.
+
+Read the repository materials.
+
+Recover the approved assets.
+
+Inspect the official animated sticker catalogue.
+
+Develop the illustrated opening environment.
+
+Construct the envelope and Golden Luxe Pass interaction.
+
+Author the 17 production-quality key poses.
+
+Prepare the expression sheet, glove interaction studies, lighting comparisons and transition continuity evidence.
+
+Perform the necessary quality-control reviews.
+
+Deliver the actual artwork and editable source files.
+
+Do not return only a written plan.
+
+Do not substitute rough stick figures for production artwork.
+
+Do not deliver a text-only storyboard.
+
+Do not simulate finished deliverables through descriptions.
+
+Do not generate the complete animation during this gate.
+
+Do not make changes to the approved Gate 04B master.
+
+Do not proceed into Gate 05B until JT approves the visual development.
+
+Complete Gate 05A and stop for visual approval.
+
+⸻
+
+My personal direction for this opening
+
+I’d lean toward the warm cream illustrated room with restrained golden-hour lighting. Then, as BB discovers the ticket, the environment gradually becomes saturated with BiFu yellow before transitioning into the surfing world.
+
+That gives us a visual storytelling device throughout the film.
+
+* Ordinary world — warm cream and muted colours.
+* Discovery — concentrated golden light.
+* Dream world — energetic BiFu yellow.
+* Luxury sequence — increasingly extravagant gold compositions.
+* Wake-up — return to the original warm cream room.
+* Final payoff — clean BiFu brand colours.
+
+That way, when BB wakes up, the audience immediately recognises where he is without us having to explain that everything was a dream.
+
+And I particularly want to see what El does with the moment BB sees the gold inside the envelope. That little pause before his eyes widen could become one of the most memorable moments in the entire film.
