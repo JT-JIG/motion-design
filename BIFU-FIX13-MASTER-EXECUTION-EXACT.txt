@@ -1,0 +1,2364 @@
+JT, this is the master execution prompt I’d give El now. We’re changing the workflow slightly so El can complete the entire film without us spending several more rounds approving individual static poses.
+
+El owns the animation, storytelling, choreography and complete editable production. Astra 6.3 will handle the subsequent visual upgrade.
+
+I’ve also accounted for the latest BiFu asset register, the existing scene boards and the actual 45-second film map in your GitHub repository.
+
+⸻
+
+MASTER EXECUTION PROMPT — BIFU FIX13
+
+COMPLETE ANIMATION PRODUCTION AND ASTRA 6.3 VISUAL UPGRADE PREPARATION
+
+Project: BiFu — BB Boy / The Luxe Life
+Production phase: Complete animation production
+Current operator: El
+Subsequent visual refinement: Astra 6.3
+Target duration: 45.000 seconds
+Resolution: 1920 × 1080
+Frame rate: 30fps
+Total frames: 1,350
+Aspect ratio: 16:9
+Current creative direction: Official BB Boy animated sticker language
+Final objective: Complete, coherent, fully animated and editable film ready for advanced visual production.
+
+⸻
+
+01. EXECUTION AUTHORITY — READ FIRST
+
+El, you are now authorised to complete the remaining animation production for the entire BiFu film.
+
+This instruction updates the previous production workflow.
+
+Previous instructions required individual approval before advancing from static poses into animation for subsequent gates. For this production phase, I am authorising you to proceed through the remaining gates, complete their animation, assemble the entire 45-second review film and prepare the complete editable production package.
+
+You may perform internal reviews, make corrections and iterate independently throughout execution.
+
+Do not repeatedly stop to request approval for ordinary implementation decisions, individual intermediate poses, routine animation corrections or technical production choices.
+
+Maintain all existing approved creative decisions.
+
+The following rules remain in force.
+
+* Preserve approved Gate 04B surfing choreography.
+* Preserve BB Boy’s official character identity.
+* Preserve the original narrative.
+* Preserve the first bedroom scene.
+* Preserve the complete 45-second structure.
+* Preserve the official BiFu branding.
+* Preserve the LUXE PASS design.
+* Preserve the previously established quality requirements.
+* Maintain complete source editability.
+* Do not publish or submit the film.
+* Do not begin the Astra 6.3 visual upgrade.
+* Do not declare the film finally approved on my behalf.
+
+Your new approval checkpoint is the delivery of the complete animated review film, supporting evidence and editable handover package.
+
+If a genuine blocker prevents one section from progressing, document it and continue all independent production work.
+
+Do not abandon the rest of the film because one asset requires repair.
+
+⸻
+
+02. NEW PRODUCTION STRATEGY
+
+The project is now divided into three major production phases.
+
+PHASE A — Animation production by El
+
+Your responsibility is to complete the entire film’s:
+
+* Storytelling.
+* Character acting.
+* Physical movement.
+* Anatomical integrity.
+* Emotional progression.
+* Facial animation.
+* Object interaction.
+* Timing.
+* Scene continuity.
+* Camera choreography.
+* Transitions.
+* Comedy.
+* Environmental staging.
+* Sound synchronisation.
+* Editable source preparation.
+
+Produce a complete film that is enjoyable and understandable in its existing illustrated style.
+
+The animation must be strong enough to survive subsequent changes to lighting, materials, environments and rendering technology.
+
+PHASE B — Advanced visual production by Astra 6.3
+
+A later production phase will investigate and potentially implement:
+
+* Dimensional BB Boy character rendering.
+* Stylised 2.5D character treatment.
+* Fully modelled environments.
+* Three-dimensional props.
+* Advanced lighting.
+* Physically responsive shadows.
+* Metallic gold materials.
+* Paper thickness and folds.
+* Cinematic camera depth.
+* Volumetric environmental effects.
+* Improved reflections.
+* Enhanced compositing.
+* Higher-quality rendering.
+
+Prepare for this phase without undertaking it now.
+
+The exact final visual approach will be selected following a conversion test.
+
+PHASE C — Final mastering
+
+The final production phase will address:
+
+* Visual consistency.
+* Final rendering.
+* Colour grading.
+* Sound mastering.
+* Compression and export.
+* Final compliance.
+* Submission preparation.
+
+Maintain enough flexibility for these later stages.
+
+⸻
+
+03. MANDATORY REPOSITORY AND SOURCE AUDIT
+
+Before implementing new animation, inspect the latest state of:
+
+JT-JIG/motion-design
+
+Read the relevant production documents, including:
+
+* BIFU-FULL-FILM-45S-MAP.txt
+* BIFU-FIX13-GATE05B-EXACT.txt
+* BIFU-GATE05-PROCEED.txt
+* Existing FIX13 production instructions.
+* Approved Gate 04B source.
+* Gate 05A-R2 source.
+* Latest Gate 05B work.
+* Gate 06 mounting artwork.
+* Gate 08 breakout artwork.
+* Gate 09 wealth artwork.
+* Gate 10 wake-up artwork.
+* Gate 11 end-card artwork.
+* Original storyboard.
+* Original movement references.
+* Existing technical QC reports.
+* Official character assets.
+* Music and sound references.
+
+Also inspect:
+
+BiFu-Cross-Scene-Asset-Register.md
+
+BiFu-Official-Sticker-Timing-and-Proof.zip
+
+The latest asset register documents 14 official animated WebPs containing 611 decoded RGBA frames.
+
+Verify the actual available assets and their native durations before use.
+
+Record the current repository revision.
+
+Create a separate production branch or equivalent recoverable checkpoint before modifying existing work.
+
+Recommended branch name:
+
+bifu/fix13-complete-animation-master
+
+Preserve previous working versions.
+
+Do not overwrite the approved surfing source or delete earlier production evidence.
+
+Where repository documents contain older stop conditions, follow the updated execution authority in this instruction for completing the review film. Existing creative constraints continue to apply.
+
+⸻
+
+04. COMPLETE FILM TIMELINE
+
+Use zero-based frame numbering.
+
+Gate	Sequence	Time	Frames	Count
+05B	Bedroom and discovery	0–7s	0000–0209	210
+06	Transformation and mounting	7–10s	0210–0299	90
+07	Surf performance	10–18s	0300–0539	240
+08	Breakout	18–26s	0540–0779	240
+09	Funny wealth	26–36s	0780–1079	300
+10	Wake-up	36–43s	1080–1289	210
+11	End card	43–45s	1290–1349	60
+
+Total output must contain exactly 1,350 frames.
+
+Maintain a single master timeline.
+
+Each scene must also remain independently renderable and editable.
+
+Transitions must occur within the designated timeline.
+
+Do not extend the film accidentally through duplicated boundary frames, handles, overlapping exports or additional title cards.
+
+⸻
+
+05. CHARACTER ANIMATION BIBLE
+
+BB Boy is the central performance of the entire production.
+
+The audience must recognise the same character throughout every section, including the dream sequences, wealth transformations, comedy and return to reality.
+
+5.1 Character construction
+
+Preserve:
+
+* Official B-shaped silhouette.
+* Characteristic horn placement.
+* Correct horn proportions.
+* Correct upper and lower body volumes.
+* Dark charcoal-black appearance.
+* Recognisable white sticker contour.
+* Official eye shapes.
+* Correct pupil construction.
+* Characteristic eyelid angles.
+* Gold mouth and smile.
+* Thin expressive arms.
+* Thin expressive legs.
+* Official glove anatomy.
+* Correct sneaker construction.
+* Recognisable confident personality.
+
+Prevent character drift between scenes.
+
+BB must never gradually transform into an unrelated cartoon mascot.
+
+Do not create a generic black cat, rounded blob, plush toy or conventional human-shaped character.
+
+5.2 Official animated sticker references
+
+Use the actual decoded source frames as character construction and movement references.
+
+Sticker	Intended application
+#104	Confident riding, pointing and supported balance
+#93	Reaching, glove articulation and arm extension
+#98	Compression, weight acceptance and recovery
+#99	Surprise, eyelid progression and confident grin
+#59	Cool expression and restrained comedy
+#61	Curiosity and inspection
+#65	Low-body poses and hand bracing
+#94	Alert eyes and sudden recognition
+#103	Pleased posture and confident silhouette
+#106	Finger curling and firm object grip
+
+Respect the source timing recorded in the cross-scene asset register.
+
+Use original sticker components where appropriate.
+
+Author new transitional drawings whenever the specific action requires them.
+
+Do not paste complete unrelated stickers into the film.
+
+Remove unrelated source accessories, captions, flags, rockets, buttons, financial slogans, coin props or other elements that do not belong to this narrative.
+
+⸻
+
+06. NON-NEGOTIABLE MOVEMENT REQUIREMENTS
+
+The film must demonstrate actual character animation.
+
+Avoid relying on:
+
+* Sliding a complete character image.
+* Rotating a flattened character.
+* Uniform scaling to simulate physical movement.
+* Repeated idle loops.
+* Continuous sinusoidal bobbing.
+* Crossfading between unrelated poses.
+* Automatic morphing that breaks anatomy.
+* Optical-flow-generated in-between frames.
+* Unmotivated camera movement.
+* Repeated use of the same facial reaction.
+
+Each major physical action should include an understandable sequence of preparation, execution and recovery.
+
+6.1 Body weight
+
+For every grounded movement:
+
+* Identify the supporting foot.
+* Establish the centre of gravity.
+* Transfer weight through the supporting leg.
+* Show knee compression where appropriate.
+* Allow the torso to react.
+* Maintain floor contact.
+* Recover naturally.
+
+For every airborne movement:
+
+* Establish the launch force.
+* Define the movement trajectory.
+* Maintain coherent momentum.
+* Create readable airborne positioning.
+* Establish the landing contact.
+* Absorb the impact.
+* Recover into the next action.
+
+6.2 Limb mechanics
+
+Maintain explicit control of:
+
+* Shoulder anchors.
+* Elbow positions.
+* Wrist positions.
+* Finger articulation.
+* Hip connections.
+* Knee positions.
+* Ankle positions.
+* Sneaker contact points.
+
+Every glove must remain connected to its corresponding arm.
+
+Every sneaker must remain connected to its corresponding leg.
+
+Prevent extra limbs, disconnected hands, unexplained black shapes and sudden limb-length changes.
+
+6.3 Secondary movement
+
+Introduce natural overlap where required.
+
+Action	Suggested delay
+Eyes leading the head	2–3 frames
+Head following the torso	1–3 frames
+Wrist following the elbow	1–2 frames
+Fingers closing after contact	1–2 frames
+Prop settling after body movement	2–4 frames
+Body recovery after impact	3–6 frames
+
+These are initial animation targets.
+
+Adapt them to the specific movement and official reference timing.
+
+Avoid applying the same delay mechanically throughout the film.
+
+⸻
+
+07. GATE 05B — COMPLETE THE FIRST BEDROOM SCENE
+
+Frames 0000–0209
+
+Duration — 7 seconds
+
+The first scene remains essential to the entire narrative.
+
+The final wake-up depends on the audience remembering this ordinary environment.
+
+Complete the active Gate 05B polish instruction in full.
+
+If a corrected Gate 05B render already exists, inspect it and repair remaining defects before proceeding.
+
+7.1 Entrance
+
+Preserve the existing bedroom, warm morning atmosphere, window, floor, bed and envelope.
+
+Improve:
+
+* Walking weight.
+* Shoe contact.
+* Torso compression.
+* Shoulder response.
+* Head follow-through.
+* Envelope movement.
+* Natural stopping motion.
+
+The envelope must feel physically held.
+
+7.2 Opening the envelope
+
+Maintain permanent ownership of both arms.
+
+The supporting glove stabilises the envelope.
+
+The manipulating glove performs the entire opening, regripping, extraction, presentation and release sequence.
+
+Correct the previous forearm disappearance around 3.20–3.60 seconds.
+
+Inspect every frame of the flap opening.
+
+Maintain accurate layer ordering between:
+
+* Envelope interior.
+* Flap.
+* Ticket.
+* Arm.
+* Wrist.
+* Fingers.
+* Envelope front surface.
+
+No detached glove.
+
+No third arm.
+
+No floating black triangle.
+
+No unexplained hand exchange.
+
+7.3 Ticket discovery
+
+Preserve the gradual gold illumination.
+
+The light should originate from the envelope opening.
+
+BB’s eyes must notice the unusual reflection before his complete facial reaction.
+
+Preserve the established recognition and confident grin.
+
+Keep the LUXE PASS inscription readable.
+
+7.4 Magical release
+
+The ticket must initiate its own movement.
+
+BB should notice its upward tendency.
+
+The wrist follows briefly.
+
+The fingers loosen.
+
+The ticket separates naturally.
+
+The eyes track its ascent.
+
+Preserve a measurable upward movement at the end.
+
+7.5 Mandatory transition data
+
+Extract the actual final corrected state of frames 204–209.
+
+Record:
+
+* Ticket centre.
+* Four ticket corners.
+* Ticket rotation.
+* Ticket velocity.
+* Character position.
+* Eye direction.
+* Facial expression.
+* Limb controls.
+* Envelope ownership.
+* Camera position.
+* Camera velocity.
+* Environmental lighting.
+
+The existing Gate 06 board uses an earlier opening boundary.
+
+Replace that incoming boundary with the actual corrected Gate 05B result.
+
+Do not continue using obsolete frame 209-B staging where it conflicts with the finished opening.
+
+⸻
+
+08. GATE 06 — TRANSFORMATION AND MOUNTING
+
+Frames 0210–0299
+
+Duration — 3 seconds
+
+This is the bridge from ordinary reality into the fantasy.
+
+It must become one continuous, physically understandable action.
+
+Use the existing seven-pose mounting board as the basis for the sequence.
+
+Revise its poses wherever necessary to match the actual corrected opening and approved surfing entry.
+
+8.1 Frames 210–224 — Independent lift
+
+The ticket continues the upward motion established at the end of Gate 05B.
+
+Do not restart its position or velocity.
+
+BB’s manipulating glove remains momentarily beneath it.
+
+The pupils follow the movement.
+
+The wrist drops slightly as BB recognises that he is no longer supporting the ticket.
+
+Introduce a subtle surprised reaction.
+
+Avoid a full expression reset.
+
+The supporting hand must maintain ownership of the envelope.
+
+8.2 Frames 225–239 — Transformation
+
+The ticket begins expanding into a rideable platform.
+
+Preserve:
+
+* Original ticket proportions where applicable.
+* Corner cut-outs.
+* Gold border.
+* Printed bands.
+* Perforation details.
+* LUXE PASS lettering.
+* Recognisable ticket identity.
+
+Animate the transformation through a controlled combination of:
+
+* Perspective change.
+* Spatial movement.
+* Dimensional expansion.
+* Rotation into the receiving position.
+
+The ticket should appear to become capable of carrying BB.
+
+Avoid rapidly scaling a flat rectangle directly towards the viewer.
+
+Resolve the envelope through the established lowering and leave-behind action.
+
+Show sufficient physical continuity for the viewer to understand where it went.
+
+8.3 Frames 240–254 — Anticipation
+
+BB prepares to mount.
+
+His gaze identifies the landing surface.
+
+His knees compress.
+
+The torso lowers.
+
+The arms move for balance.
+
+The sneakers establish a firm floor position.
+
+Use official sticker #98 for compression construction.
+
+The ticket positions itself beneath or within reach of BB’s trajectory.
+
+Avoid having BB and the ticket move independently without a shared spatial relationship.
+
+8.4 Frames 255–269 — Launch
+
+BB pushes against the floor.
+
+The legs extend.
+
+The trailing foot completes its release.
+
+The body rises along a readable arc.
+
+The arms counterbalance.
+
+The torso begins rotating towards the surfing stance.
+
+Maintain strong silhouette separation.
+
+The floor shadow should respond to BB’s increasing height.
+
+Avoid hovering motion during the jump.
+
+8.5 Frames 270–284 — Contact and compression
+
+Establish the first sneaker’s physical contact with the ticket.
+
+Maintain its local board-space position.
+
+The second sneaker follows.
+
+The ticket responds with a restrained downward movement and controlled rotation.
+
+BB absorbs the landing through the knees.
+
+The torso follows.
+
+The gripping glove approaches its established ticket-edge anchor.
+
+Do not allow either foot to pass through the ticket.
+
+Do not allow the ticket to drift beneath a stationary character.
+
+8.6 Frames 285–299 — Surf preparation
+
+Resolve the complete mounting action.
+
+The gripping glove establishes contact.
+
+Both sneakers are registered against the ticket.
+
+The knees reach the correct loaded position.
+
+The free arm approaches the approved surfing attitude.
+
+The expression transitions towards confident enjoyment.
+
+The surrounding bedroom gives way to the fantasy environment according to the established storyboard and movement direction.
+
+Maintain continuity into the approved Gate 04B opening frame.
+
+Frame 299 must lead naturally into frame 300 without a duplicated pose or visible positioning reset.
+
+⸻
+
+09. GATE 07 — COMPLETE EIGHT-SECOND SURF PERFORMANCE
+
+Frames 0300–0539
+
+Duration — 8 seconds
+
+The approved four-second Gate 04B surfing test is protected.
+
+Its established choreography must remain intact.
+
+This section requires extending the performance into a complete eight-second sequence.
+
+9.1 Approved performance
+
+Preserve the approved:
+
+* Pointing gesture.
+* Sweeping arm.
+* Palm-down low cruise.
+* Return point.
+* Glove anatomy.
+* Character expression.
+* Ticket grip.
+* Knee positioning.
+* Body compression.
+* Reference timing.
+* Surfing attitude.
+
+The original yellow movement reference controls the action.
+
+The official BB Boy sticker references control the character construction.
+
+Do not reinterpret the surfing movement from memory.
+
+9.2 Frames 300–419 — Approved four-second foundation
+
+Use the approved Gate 04B sequence at its intended native timing.
+
+Preserve its source separately.
+
+Verify the placement against the actual approved four-second export.
+
+Avoid changing its internal choreography to compensate for Gate 06.
+
+Repair Gate 06’s outgoing movement instead.
+
+9.3 Frames 420–449 — Continuation and acceleration
+
+Continue from the actual final position and velocity of the approved performance.
+
+Introduce a controlled acceleration.
+
+BB responds by lowering his centre of gravity.
+
+The free arm adjusts for balance.
+
+The ticket changes its pitch slightly.
+
+Environmental speed graphics respond to the acceleration.
+
+Keep the gripping glove anchored.
+
+9.4 Frames 450–479 — Directional carve
+
+Introduce a readable change in direction.
+
+The ticket banks.
+
+The knees redistribute weight.
+
+The torso counterbalances.
+
+The free arm follows an expressive curved trajectory.
+
+The head follows the movement with a subtle delay.
+
+Keep BB’s face legible.
+
+Preserve ticket edge and sneaker contacts.
+
+The movement should feel like surfing a moving surface.
+
+9.5 Frames 480–509 — Confident cruising variation
+
+Allow BB to enjoy the ride.
+
+Introduce an original variation based on the established sticker acting.
+
+Possible acting details include:
+
+* A relaxed half-lidded expression.
+* A restrained gold grin.
+* A short directional glance.
+* A low balancing gesture.
+* A subtle recovery from the carve.
+
+Avoid replaying the original four seconds.
+
+Avoid mirroring the approved sequence as a shortcut.
+
+Avoid holding a frozen pose over a moving background.
+
+9.6 Frames 510–539 — Breakout preparation
+
+Introduce the approaching breakout environment through the existing visual language.
+
+BB notices the upcoming obstacle or dream transformation.
+
+The eyes lead.
+
+The torso prepares.
+
+The ticket begins following the trajectory that will carry the action into Gate 08.
+
+Record the exact outgoing state.
+
+The existing Gate 08 board currently relies on the end of the four-second surfing test as a proxy.
+
+Replace that proxy with the actual final frame and velocity of the completed eight-second surf.
+
+⸻
+
+10. GATE 08 — BREAKOUT
+
+Frames 0540–0779
+
+Duration — 8 seconds
+
+This sequence communicates the transition between restriction and exaggerated dream freedom.
+
+Use the existing Gate 08 six-pose artwork and original storyboard as the visual foundation.
+
+The audience must understand that the grey BB and gold BB represent connected states of the same character.
+
+Avoid introducing an unexplained additional protagonist.
+
+10.1 Frames 540–584 — Establish the contrast
+
+Carry the actual surfing movement into the graphic breakout environment.
+
+Introduce the restricted grey dream version of BB.
+
+Establish the decorative chains clearly.
+
+Use composition and colour to communicate the contrast.
+
+The grey version should feel restricted, subdued or weighed down.
+
+The confident dream version should retain the established silhouette.
+
+Keep the scene readable.
+
+Avoid excessive visual noise.
+
+10.2 Frames 585–629 — Recognition and anticipation
+
+BB recognises the restrictive situation.
+
+Introduce a readable change in eye direction.
+
+The posture responds.
+
+The hands and shoulders indicate the restriction.
+
+Establish where each decorative chain connects.
+
+Show the relationship between the ticket and the upcoming release.
+
+Maintain physically consistent chain movement.
+
+10.3 Frames 630–674 — The LUXE PASS activates
+
+The pass becomes the visual catalyst for the dream transformation.
+
+Use the established gold visual language.
+
+Introduce directional energy through:
+
+* Controlled illumination.
+* Expanding graphic shapes.
+* Deliberate movement.
+* Restrained highlights.
+* Clear character reaction.
+
+The viewer must be able to identify the cause of the transformation.
+
+Do not cover BB’s face or primary action with a large explosion.
+
+10.4 Frames 675–719 — Chain release
+
+The chains respond progressively.
+
+Introduce tension.
+
+Apply a small anticipatory body compression.
+
+Release the decorative restraint.
+
+Transform the breaking chain sections into graphic confetti.
+
+Maintain a playful, nonviolent tone.
+
+Ensure that:
+
+* The hands remain anatomically intact.
+* Chain segments do not intersect BB’s face.
+* The chains separate visibly from the gloves.
+* Confetti originates from the breaking elements.
+* Particle movement follows the established directional force.
+
+Avoid random full-screen particle generation.
+
+10.5 Frames 720–749 — Freedom and landing
+
+BB moves through the release.
+
+The silhouette opens.
+
+The arms become unrestricted.
+
+Introduce a satisfying airborne or celebratory movement consistent with the storyboard.
+
+Establish a clear weighted landing.
+
+Use sticker #98 compression.
+
+The sneakers contact the surface.
+
+The knees compress.
+
+The body recovers.
+
+The expression opens into confident delight.
+
+10.6 Frames 750–779 — Resolve into the wealth fantasy
+
+Resolve the grey echo into a single recognisable BB Boy.
+
+Prevent accidental duplication.
+
+Allow the remaining confetti to support the transition.
+
+Create a visual bridge towards the wealth sequence through the existing approved stage, prop or movement direction.
+
+The audience should understand that the dream is escalating.
+
+⸻
+
+11. GATE 09 — FUNNY WEALTH SEQUENCE
+
+Frames 0780–1079
+
+Duration — 10 seconds
+
+This sequence is the principal comedy section.
+
+The central joke is:
+
+“Money won’t change me”
+
+BB then changes completely.
+
+The comedy depends on clear setup, contrast, escalation and timing.
+
+Do not turn the sequence into a generic montage of expensive objects.
+
+Maintain a recognisable single gag.
+
+Use the existing six-pose Gate 09 artwork as the foundation.
+
+11.1 Frames 780–839 — The setup
+
+Give BB a moment of apparent composure.
+
+Establish his ordinary or restrained appearance from the existing board.
+
+Display the approved caption:
+
+Money won’t change me
+
+Preserve the approved spelling and punctuation from the source artwork.
+
+Make the caption immediately readable.
+
+Use a clean layout with strong contrast.
+
+Allow sufficient reading time.
+
+BB should appear entirely sincere.
+
+Use subtle confidence.
+
+Avoid giving away the punchline too early.
+
+11.2 Frames 840–884 — The first contradiction
+
+Introduce the first small luxury transformation.
+
+Use a controlled reveal involving the existing approved dream accessory or regalia.
+
+BB maintains an increasingly pleased expression.
+
+Let the audience register the contradiction.
+
+The first escalation should be restrained enough to leave room for subsequent exaggeration.
+
+11.3 Frames 885–944 — Escalation
+
+Introduce the next major luxury elements from the storyboard.
+
+Possible source-approved elements include:
+
+* Extravagant clothing.
+* Oversized accessories.
+* Luxury vehicle staging.
+* Limousine imagery.
+* Yacht imagery.
+* Helicopter imagery.
+
+Prioritise the actual existing scene-board order.
+
+Allow each major element to obtain a readable visual beat.
+
+Maintain a clear connection between BB and the luxury elements.
+
+Avoid filling every available background space.
+
+11.4 Frames 945–1004 — Absurdity
+
+Escalate the situation deliberately.
+
+BB should now look dramatically different in presentation while remaining unmistakably BB Boy.
+
+Use confident acting from stickers #59, #103 and #99.
+
+Possible facial progression:
+
+1. Restrained satisfaction.
+2. Self-important confidence.
+3. Increasing amusement.
+4. Exaggerated contentment.
+
+Maintain a clear character silhouette.
+
+If multiple props appear, stagger their introductions.
+
+Do not animate all props at maximum speed simultaneously.
+
+11.5 Frames 1005–1052 — Punchline
+
+Deliver the strongest visual contradiction to the original caption.
+
+Allow the audience to appreciate how completely BB has changed.
+
+Create a short, confident hold with meaningful secondary motion.
+
+Use carefully timed environmental movement.
+
+Allow BB’s expression to sell the joke.
+
+The punchline should remain readable with the audio muted.
+
+Do not add explanatory paragraphs.
+
+Do not add unnecessary captions.
+
+11.6 Frames 1053–1079 — Peak fantasy
+
+Allow the extravagant dream to reach its peak.
+
+Prepare a strong contrast with the upcoming ordinary bedroom.
+
+Establish BB’s head position, gaze or hand-held object in a composition that supports the snap back into reality.
+
+Avoid prematurely revealing the bedroom.
+
+11.7 Brand and narrative restrictions
+
+The wealth sequence must remain unmistakably comedic fantasy.
+
+Do not introduce:
+
+* Guaranteed income claims.
+* Earnings figures.
+* Profit percentages.
+* Investment returns.
+* Product-benefit promises.
+* Trading advice.
+* Claims that BiFu makes users rich.
+* Unapproved financial slogans.
+* Real account balances.
+
+The joke belongs to BB’s dream.
+
+⸻
+
+12. GATE 10 — WAKE-UP AND RETURN TO REALITY
+
+Frames 1080–1289
+
+Duration — 7 seconds
+
+This sequence completes the emotional loop established by the first bedroom scene.
+
+Use the existing six authored wake-up poses and the original wake-up movement reference.
+
+The bedroom must be the same environment used in Gate 05B.
+
+12.1 Environment continuity
+
+Reuse the actual opening master layers.
+
+Preserve:
+
+* Left-side window.
+* Window proportions.
+* Curtains.
+* Morning sunlight direction.
+* Wall colour.
+* Bed position.
+* Bedding.
+* Wall decorations.
+* Floor colour.
+* Floor perspective.
+* Room proportions.
+* BiFu logo placement.
+
+Use the same spatial environment with a camera appropriate to the wake-up action.
+
+Do not create a vaguely similar replacement bedroom.
+
+12.2 Frames 1080–1109 — Sudden return
+
+Execute the intentional comedic snap from extravagant fantasy to ordinary reality.
+
+Use the established record-scratch concept.
+
+BB is back at the bed edge.
+
+The extravagant clothing, vehicles, confetti and dream lighting are gone.
+
+The gold LUXE PASS is now ordinary folded paper.
+
+The paper should occupy the correct corresponding hand.
+
+Maintain immediately recognisable character identity.
+
+Allow a brief moment for the viewer to understand the contrast.
+
+12.3 Frames 1110–1139 — Inspecting the paper
+
+BB looks down.
+
+His pupils identify the paper.
+
+The wrist rotates slightly.
+
+The paper responds naturally.
+
+Maintain a readable view of its ordinary, unlettered appearance.
+
+No remaining gold illumination.
+
+No LUXE PASS typography.
+
+No magical sparkle.
+
+BB briefly processes what happened.
+
+Allow the humour to breathe.
+
+12.4 Frames 1140–1176 — First stagger
+
+Use the original wake-up movement reference for the intended physical acting.
+
+BB attempts to regain balance.
+
+His weight shifts towards one side.
+
+The supporting foot responds.
+
+The torso follows.
+
+The free glove reaches for balance.
+
+The hand holding the paper maintains ownership.
+
+Introduce natural imperfections in the balance.
+
+Avoid a mathematically symmetrical rocking loop.
+
+12.5 Frames 1177–1217 — Opposing stagger
+
+Reverse the weight transfer with an appropriate delay.
+
+BB overcorrects.
+
+The second leg reacts.
+
+The head follows slightly late.
+
+The arm extends further.
+
+The paper moves consistently with the gripping hand.
+
+Maintain the character’s volume through the action.
+
+The audience should anticipate the loss of balance.
+
+12.6 Frames 1218–1259 — Gentle tumble
+
+BB loses balance and descends towards the floor.
+
+Use a deliberately exaggerated but soft comedic movement.
+
+Maintain a readable trajectory.
+
+The bracing glove approaches the floor.
+
+The body compresses.
+
+The legs follow.
+
+The ordinary paper remains in his grip.
+
+Use the low-body construction from sticker #65 and the compression language of sticker #98.
+
+Avoid a rigid whole-character rotation.
+
+Avoid an uncontrolled ragdoll effect.
+
+Avoid making the fall look painful or violent.
+
+12.7 Frames 1260–1289 — Emotional resolution
+
+BB settles at floor level.
+
+He looks at the ordinary paper.
+
+The expression softens.
+
+The eyes settle.
+
+He draws the paper closer.
+
+Introduce the small gold smile from the approved wake-up board.
+
+The audience should understand:
+
+The dream was good.
+
+Do not add this sentence as on-screen copy unless it already belongs to the approved storyboard.
+
+The feeling should come from the character performance.
+
+Allow a gentle final moment before the brand payoff.
+
+⸻
+
+13. GATE 11 — FINAL BRAND PAYOFF
+
+Frames 1290–1349
+
+Duration — 2 seconds
+
+Use the existing editable end-card artwork.
+
+Preserve the approved title:
+
+BB BOY
+
+THE LUXE LIFE
+
+Use the official BiFu mark.
+
+Maintain clear typography and comfortable spacing.
+
+The card should be readable immediately.
+
+Preserve the official top-left mark where required by the existing brief.
+
+Avoid competing logos.
+
+Avoid unnecessary additional promotional text.
+
+Avoid replacing the approved artwork with a generic outro.
+
+Avoid excessive zooming, spinning or bouncing.
+
+Allow the final title to remain readable through the last frame.
+
+Preserve the planned two-second duration.
+
+No additional gold chime.
+
+No abrupt audio truncation.
+
+No blank trailing frames.
+
+No software watermark.
+
+No production credits unless required by the approved brief.
+
+⸻
+
+14. TRANSITION AND CONTINUITY SYSTEM
+
+Every scene boundary must be deliberately authored.
+
+14.1 Mandatory boundary checks
+
+Boundary	Required continuity
+05B → 06	Ticket release position, velocity, glove and gaze
+06 → 07	Sneaker contact, ticket angle, grip and surfing stance
+07 → 08	Actual eight-second surf endpoint and incoming momentum
+08 → 09	Single BB identity, landing and fantasy escalation
+09 → 10	Intentional dream-to-reality contrast and paper ownership
+10 → 11	Emotional resolution and readable title payoff
+
+Inspect at least twelve frames on either side of every transition.
+
+Export the boundary sequences independently for review.
+
+Record incoming and outgoing movement values.
+
+Avoid:
+
+* Unexplained position resets.
+* Repeated boundary frames.
+* Instantaneous unintended scale changes.
+* Conflicting directions.
+* Limb teleportation.
+* Disappearing objects.
+* Incorrect camera velocity.
+* Background popping.
+* Unmotivated crossfades.
+* Accidental blank frames.
+
+The intentional snap into reality is permitted and should remain distinct from the continuous physical transitions.
+
+⸻
+
+15. CAMERA DESIGN
+
+Create a coherent camera language across the complete film.
+
+The camera must support the viewer’s attention.
+
+Bedroom
+
+* Stable establishing composition.
+* Gentle motivated approach.
+* Discovery close-up.
+* Controlled pullback.
+* Additional headroom for the floating pass.
+
+Transformation
+
+* Follow the ticket’s rise.
+* Maintain spatial understanding.
+* Reveal the receiving surface.
+* Preserve BB’s launch silhouette.
+* Transition naturally into the surfing composition.
+
+Surfing
+
+* Track the character and ticket.
+* Preserve established action-reference framing.
+* Introduce environmental depth through relative movement.
+* Allow readable negative space around the gesture.
+* Maintain directional consistency.
+
+Breakout
+
+* Establish the restricted state.
+* Emphasise the transformation.
+* Support the release.
+* Allow enough space for the landing.
+
+Wealth
+
+* Use staging and framing to escalate the joke.
+* Direct attention towards one dominant action at a time.
+* Preserve caption readability.
+
+Wake-up
+
+* Return to a grounded camera.
+* Re-establish the bedroom.
+* Maintain spatial continuity through the stagger.
+* Allow the final smile to register.
+
+End card
+
+* Remain stable.
+* Preserve readability.
+
+Store all camera transformations independently from the moving character.
+
+Do not permanently bake camera movement into character artwork.
+
+⸻
+
+16. CURRENT VISUAL QUALITY REQUIREMENTS
+
+Although Astra will later handle advanced visuals, maintain a polished illustrated presentation throughout the current production.
+
+Do not deliberately lower the quality of the rough master.
+
+Complete the following now:
+
+* Consistent character outlines.
+* Clean edge rendering.
+* Accurate contact shadows.
+* Controlled colour palettes.
+* Legible ticket artwork.
+* Coherent environmental lighting.
+* Correct visual hierarchy.
+* Appropriate contrast.
+* Stable composition.
+* Clean backgrounds.
+* Consistent prop geometry.
+
+Defer expensive visual redevelopment involving full environment modelling, advanced material shaders and final cinematic rendering.
+
+Do not use the future Astra phase as an excuse to leave visible animation errors.
+
+⸻
+
+17. SOUND DESIGN AND MUSIC
+
+Build an editable audio timeline matching the completed animation.
+
+Use the existing approved music assets where available.
+
+Use only original, appropriately licensed or authorised audio.
+
+Do not introduce copyrighted reference music without permission.
+
+17.1 Suggested sound structure
+
+Time	Sound direction
+0–2s	Quiet room atmosphere, subtle footsteps and paper handling
+2–4s	Paper resistance, flap opening and discovery
+4–7s	Single golden reveal chime and restrained magical lift
+7–10s	Rising transformation, launch and soft landing
+10–18s	Rhythmic airflow and controlled movement accents
+18–26s	Restriction, tension, release and confetti accents
+26–36s	Comedic escalation and luxury reveals
+36s	Deliberate record scratch
+36–43s	Quiet bedroom, paper movement, stagger and soft tumble
+43–45s	Gentle musical resolution
+
+Use one golden discovery chime only.
+
+Avoid repetitive cartoon sound effects.
+
+Avoid attaching a whoosh to every camera movement.
+
+Avoid excessive bass impacts.
+
+Avoid unnecessary crowd sounds or voiceovers.
+
+Preserve the emotional contrast between fantasy and reality.
+
+17.2 Audio source preparation
+
+Maintain independent stems for:
+
+* Music.
+* Room ambience.
+* Footsteps.
+* Paper.
+* Ticket.
+* Surfing.
+* Breakout.
+* Comedy.
+* Wake-up.
+* Final payoff.
+
+Provide uncompressed 48kHz WAV stems where available.
+
+Maintain the original source files and licensing information.
+
+Export a clean silent animation master alongside the sound-design review version.
+
+If approved music is unavailable, complete the animation, deliver the available sound design and preserve an exact cue sheet for subsequent music placement.
+
+⸻
+
+18. ASTRA 6.3 VISUAL UPGRADE — MANDATORY TECHNICAL PREPARATION
+
+This section is critical.
+
+The completed animation will subsequently be handed to Astra 6.3 for visual enhancement.
+
+It must be possible to reconstruct, replace, reposition or render individual visual components without recreating the entire animation from an MP4.
+
+Design the production around a separation between animation data and visual appearance.
+
+18.1 Character separation
+
+Maintain independently editable character components wherever the existing production technique permits.
+
+BB_BOY
+    ROOT
+    BODY
+        Main silhouette
+        Upper volume
+        Lower volume
+        Horn left
+        Horn right
+        White contour
+    FACE
+        Eye left
+        Eye right
+        Pupil left
+        Pupil right
+        Upper eyelids
+        Lower eyelids
+        Eyebrows where applicable
+        Mouth
+        Gold smile
+    ARM_A
+        Shoulder
+        Upper arm
+        Elbow
+        Forearm
+        Wrist
+        Glove
+        Finger controls
+    ARM_B
+        Shoulder
+        Upper arm
+        Elbow
+        Forearm
+        Wrist
+        Glove
+        Finger controls
+    LEG_A
+        Hip
+        Knee
+        Ankle
+        Sneaker
+        Sole contact
+    LEG_B
+        Hip
+        Knee
+        Ankle
+        Sneaker
+        Sole contact
+    SHADOWS
+    HIGHLIGHTS
+    OCCLUSION_MASKS
+
+If the current animation uses authored vector paths rather than a conventional rig, retain the original paths, control points, transformations and drawing substitutions.
+
+Do not unnecessarily convert working vector animation into another rig solely for this requirement.
+
+Provide a mapping that allows Astra to understand its construction.
+
+18.2 Character registration
+
+Create a character reference sheet containing:
+
+* Front view.
+* Existing three-quarter view.
+* Side reference where available.
+* Neutral stance.
+* Walking pose.
+* Compressed pose.
+* Jump pose.
+* Surfing pose.
+* Confident grin.
+* Surprise.
+* Low floor pose.
+* Glove variations.
+* Sneaker variations.
+
+Distinguish original official assets from newly authored views.
+
+Do not invent unseen official reference views and label them official.
+
+These reference sheets will guide possible dimensional reconstruction.
+
+⸻
+
+19. PROP AND ENVIRONMENT SEPARATION
+
+19.1 LUXE PASS
+
+Maintain independent layers for:
+
+* Base geometry.
+* Front surface.
+* Rear surface where available.
+* Printed lettering.
+* Border.
+* Perforations.
+* Corner cut-outs.
+* Edge treatment.
+* Gold colour.
+* Highlight.
+* Magical illumination.
+* Contact shadow.
+* Transformation controls.
+
+Record the original proportions and ticket coordinate system.
+
+Maintain consistent registration between the small hand-held ticket and the enlarged surfing platform.
+
+Provide four-corner coordinates for every frame in which the ticket is visible.
+
+Where the ticket behaves as a perspective plane, preserve the relevant plane transformation or homography.
+
+19.2 Envelope
+
+Separate:
+
+* Front paper.
+* Rear paper.
+* Side folds.
+* Upper flap.
+* Fold hinge.
+* Interior.
+* Ticket occlusion.
+* Glove occlusion.
+* Contact points.
+* Shadows.
+* Internal illumination.
+
+Preserve its opening and folding motion.
+
+19.3 Bedroom
+
+Maintain independent environmental components.
+
+BEDROOM_MASTER
+    Rear wall
+    Side wall
+    Floor
+    Floor perspective
+    Window frame
+    Window exterior
+    Curtain
+    Curtain shadows
+    Morning sunlight
+    Bed frame
+    Mattress
+    Pillow
+    Blanket
+    Wall artwork
+    Ambient shading
+    Contact shadows
+    Foreground elements
+
+Record approximate spatial relationships.
+
+Create a simple floor plan or staging diagram indicating:
+
+* Camera position.
+* Window position.
+* Bed position.
+* BB entrance route.
+* Envelope-opening position.
+* Ticket transformation position.
+* Wake-up position.
+* Tumble position.
+* Primary light direction.
+
+This will support later three-dimensional environment construction.
+
+19.4 Fantasy environments
+
+Keep separately editable:
+
+* Background colour fields.
+* Speed lines.
+* Motion accents.
+* Foreground graphics.
+* Decorative chains.
+* Confetti.
+* Wealth props.
+* Vehicles.
+* Luxury accessories.
+* Dream lighting.
+* Transition shapes.
+* Particle systems.
+* Captions.
+* Logos.
+
+Preserve each major asset’s individual motion.
+
+Avoid permanently flattening multiple moving props into a single background image.
+
+⸻
+
+20. EXPORT MACHINE-READABLE ANIMATION DATA
+
+Astra must receive actual animation information alongside the source artwork.
+
+Create a documented machine-readable export using JSON, CSV or another open format appropriate to the production system.
+
+Where available, export the following at every frame.
+
+Category	Required information
+Timeline	Global frame, local frame, time and scene ID
+Character	Root position, rotation and scale
+Body	Pose identifier and deformation controls
+Arms	Shoulder, elbow, wrist and contact coordinates
+Legs	Hip, knee, ankle and sole coordinates
+Face	Pupil positions, eyelid states and mouth pose
+Ticket	Corners, angle, scale and transformation
+Envelope	Position, rotation, flap state and ownership
+Camera	Position, framing, scale and rotation
+Lighting	Light direction, intensity and effect values
+Layers	Visibility, depth order and occlusion
+Contacts	Active grip, floor, board and prop anchors
+Animation	Keyframes, curves, easing and interpolation
+
+Document the coordinate system explicitly.
+
+Include:
+
+* Origin.
+* Positive axis directions.
+* Pixel dimensions.
+* Normalised coordinate conventions.
+* Angle units.
+* Time units.
+* Rotation pivots.
+* Parent-child relationships.
+* Local-to-world transformations.
+* World-to-screen transformations.
+* Camera transformations.
+
+Where only two-dimensional positioning exists, describe it honestly as two-dimensional information.
+
+Do not fabricate unavailable three-dimensional coordinates, camera focal lengths, depth values, normals or physical measurements.
+
+Separate measured animation data from proposed spatial reconstruction guidance.
+
+Provide a small verification script that reads these exported values and reproduces representative control points over the original frames.
+
+⸻
+
+21. ASTRA-READY RENDER PASSES
+
+Generate independent render passes where supported by the existing production system.
+
+Recommended passes:
+
+1. Clean beauty render.
+2. Character only with transparency.
+3. Character outline only.
+4. Character facial components.
+5. Props only.
+6. Environment only.
+7. Foreground only.
+8. Shadows only.
+9. Highlights only.
+10. Magical effects only.
+11. Particles only.
+12. Typography only.
+13. Branding only.
+14. Object identification masks.
+15. Occlusion mattes.
+
+Use lossless RGBA PNG sequences or another appropriate alpha-capable production format.
+
+Clearly identify whether alpha is straight or premultiplied.
+
+Document compositing order and blend modes.
+
+Provide representative passes for every scene and scripts capable of regenerating the complete frame sequences.
+
+Where storage permits, include the full sequences.
+
+If storage is constrained, retain deterministic render commands, source assets and caches required to regenerate them.
+
+Do not manufacture fake physical depth, motion vectors or normal passes from a flat image and present them as genuine render data.
+
+⸻
+
+22. CAMERA AND DEPTH PREPARATION FOR ASTRA
+
+The future visual upgrade may introduce a genuine three-dimensional camera.
+
+Prepare the existing composition in a transferable form.
+
+For each scene, document:
+
+* Current camera transform.
+* Intended subject of attention.
+* Screen-space framing.
+* Main subject size.
+* Foreground placement.
+* Midground placement.
+* Background placement.
+* Intended movement direction.
+* Approximate relative depth.
+* Important screen-space anchors.
+* Camera transition timing.
+* Protected framing requirements.
+
+For the surfing sequence, document the relationship between:
+
+* BB and the ticket.
+* Ticket and camera.
+* Character movement and background movement.
+* Foreground speed lines.
+* Distant background elements.
+* Gripping glove and edge anchor.
+* Both feet and ticket plane.
+
+Astra should be able to replace the illustrated environment with a dimensional environment while preserving the original screen-space choreography.
+
+⸻
+
+23. DEFINE WHAT ASTRA MAY CHANGE
+
+Create a formal visual upgrade specification.
+
+Protected elements
+
+Astra should preserve the approved:
+
+* 45-second narrative structure.
+* Character identity.
+* Scene order.
+* Surfing choreography.
+* Comedy timing.
+* Facial performance.
+* Character trajectory.
+* Ticket ownership.
+* Contact timing.
+* Camera intent.
+* Approved captions.
+* LUXE PASS wording.
+* Official BiFu mark.
+* Emotional progression.
+* Sound synchronisation.
+
+Elements eligible for visual enhancement
+
+Astra may subsequently investigate:
+
+* Character depth.
+* Stylised surface shading.
+* Edge treatments.
+* Dimensional environments.
+* Physical paper construction.
+* Gold materials.
+* Metallic reflections.
+* Contact shadows.
+* Global illumination.
+* Atmospheric effects.
+* Depth of field.
+* Spatial camera reconstruction.
+* Environmental parallax.
+* Improved detailed props.
+* Higher-quality particle rendering.
+* Cinematic colour treatment.
+
+Any visual enhancement that materially changes BB’s recognisability or approved movement must be reviewed before being applied throughout the film.
+
+⸻
+
+24. REQUIRED PROJECT STRUCTURE
+
+Maintain a clean, documented production structure.
+
+An equivalent structure is acceptable if the existing project already has an established convention.
+
+BIFU_FIX13_ANIMATION_MASTER/
+│
+├── 00_README/
+│   ├── START_HERE.md
+│   ├── PRODUCTION_STATUS.md
+│   ├── APPROVAL_HISTORY.md
+│   └── FILM_TIMELINE.md
+│
+├── 01_ORIGINAL_ASSETS/
+│   ├── official_stickers/
+│   ├── decoded_stickers/
+│   ├── official_logo/
+│   ├── references/
+│   ├── fonts/
+│   └── licenses/
+│
+├── 02_CHARACTER/
+│   ├── character_master/
+│   ├── facial_components/
+│   ├── gloves/
+│   ├── sneakers/
+│   ├── pose_library/
+│   └── character_controls/
+│
+├── 03_PROPS/
+│   ├── envelope/
+│   ├── luxe_pass/
+│   ├── chains/
+│   ├── wealth_props/
+│   └── vehicles/
+│
+├── 04_ENVIRONMENTS/
+│   ├── bedroom_master/
+│   ├── surfing/
+│   ├── breakout/
+│   └── wealth/
+│
+├── 05_SCENES/
+│   ├── Gate05B_Opening/
+│   ├── Gate06_Mount/
+│   ├── Gate07_Surf/
+│   ├── Gate08_Breakout/
+│   ├── Gate09_Wealth/
+│   ├── Gate10_Wake/
+│   └── Gate11_EndCard/
+│
+├── 06_ANIMATION_DATA/
+│   ├── keyframes/
+│   ├── motion_curves/
+│   ├── contact_points/
+│   ├── character_tracking/
+│   ├── camera_data/
+│   └── scene_boundaries/
+│
+├── 07_AUDIO/
+│   ├── music/
+│   ├── sound_effects/
+│   ├── stems/
+│   ├── licenses/
+│   └── cue_sheet/
+│
+├── 08_RENDER_PASSES/
+│   ├── character/
+│   ├── environment/
+│   ├── props/
+│   ├── shadows/
+│   ├── effects/
+│   └── masks/
+│
+├── 09_MASTER_TIMELINE/
+│   ├── composition/
+│   ├── transitions/
+│   └── render_configuration/
+│
+├── 10_QC/
+│   ├── contact_sheets/
+│   ├── arm_diagnostics/
+│   ├── foot_diagnostics/
+│   ├── continuity_checks/
+│   └── reports/
+│
+├── 11_ASTRA_HANDOVER/
+│   ├── ASTRA_START_HERE.md
+│   ├── VISUAL_UPGRADE_BRIEF.md
+│   ├── ANIMATION_LOCKS.md
+│   ├── COORDINATE_SYSTEM.md
+│   ├── ASSET_MANIFEST.json
+│   ├── CONVERSION_TEST_PLAN.md
+│   └── KNOWN_LIMITATIONS.md
+│
+├── 12_EXPORTS/
+│   ├── normal_speed/
+│   ├── half_speed/
+│   ├── scene_previews/
+│   └── review_master/
+│
+└── 13_BUILD/
+    ├── scripts/
+    ├── dependencies/
+    └── render_instructions/
+
+Do not deliver a folder structure containing empty placeholder files presented as completed production assets.
+
+Every included file must serve an actual documented purpose.
+
+⸻
+
+25. REPRODUCIBLE BUILD REQUIREMENTS
+
+The project must remain usable outside the current execution environment.
+
+Provide:
+
+* Complete dependency list.
+* Required software versions.
+* Installation instructions.
+* Build commands.
+* Individual scene render commands.
+* Full film render command.
+* Audio assembly command.
+* Render-pass generation commands.
+* Animation-data export commands.
+* QC commands.
+* Required fonts.
+* External asset inventory.
+* Source licensing information.
+* Random seeds for deterministic effects.
+
+Use relative file paths wherever possible.
+
+Remove dependencies on temporary machine-specific locations.
+
+Avoid hardcoded personal directories.
+
+Do not include passwords, credentials, tokens or unrelated private files.
+
+Validate the package by reconstructing representative scenes from a clean working directory.
+
+Prefer a complete rebuild when resources allow.
+
+Document exactly what was tested.
+
+⸻
+
+26. MULTI-PASS QUALITY CONTROL
+
+Do not deliver the first successful render automatically.
+
+Perform the following reviews.
+
+PASS 1 — Technical integrity
+
+Verify:
+
+* Exactly 1,350 output frames.
+* Exactly 45.000 seconds.
+* Constant 30fps.
+* 1920 × 1080 resolution.
+* Correct aspect ratio.
+* No missing frames.
+* No unintended blank frames.
+* No corrupt exports.
+* No incorrect scene durations.
+* No accidental duplicated transitions.
+* No missing assets.
+* No broken fonts.
+
+PASS 2 — Character integrity
+
+Inspect for:
+
+* Extra arms.
+* Extra fingers.
+* Detached gloves.
+* Missing wrists.
+* Disappearing sneakers.
+* Distorted eyes.
+* Incorrect horn construction.
+* Character volume changes.
+* Inconsistent silhouette.
+* Broken white outlines.
+* Inappropriate expression changes.
+* Unexplained accessory changes.
+
+PASS 3 — Physical integrity
+
+Inspect:
+
+* Foot planting.
+* Weight transfer.
+* Envelope contacts.
+* Flap movement.
+* Ticket grip.
+* Ticket extraction.
+* Ticket release.
+* Jump trajectory.
+* Sneaker landing.
+* Surfing grip.
+* Chain release.
+* Wake-up paper ownership.
+* Tumble mechanics.
+
+PASS 4 — Temporal integrity
+
+Inspect the complete film at normal speed.
+
+Inspect the complete film at half speed.
+
+Inspect critical actions at quarter speed.
+
+Review the six scene boundaries frame by frame.
+
+Check for:
+
+* Motion discontinuity.
+* Accidental freezes.
+* Changing limb lengths.
+* Camera jitter.
+* Outline flicker.
+* Shadow popping.
+* Object teleportation.
+* Unmotivated acceleration.
+* Abrupt facial resets.
+* Repeated animation patterns.
+
+PASS 5 — Storytelling review
+
+Watch the complete film with audio muted.
+
+Confirm that the viewer can understand:
+
+1. BB receives or carries an envelope.
+2. BB discovers the LUXE PASS.
+3. The ticket becomes magical.
+4. BB mounts the ticket.
+5. BB experiences an exhilarating ride.
+6. BB breaks free inside the fantasy.
+7. BB claims money will not change him.
+8. BB becomes extravagantly wealthy in the dream.
+9. BB suddenly wakes up.
+10. The magical ticket is ordinary paper.
+11. BB appreciates the dream.
+12. The brand and title conclude the story.
+
+Repair any beat that requires external explanation.
+
+PASS 6 — Audio review
+
+Review:
+
+* Sound synchronisation.
+* Music placement.
+* Dialogue or caption clarity where applicable.
+* Single discovery chime.
+* Record-scratch timing.
+* Natural ending.
+* Consistent sound levels.
+* No clipping.
+* No accidental silence gaps.
+* No truncated audio.
+
+PASS 7 — Mobile viewing review
+
+Review the film at reduced display size equivalent to ordinary mobile playback.
+
+Verify:
+
+* Character expressions remain readable.
+* The LUXE PASS is legible.
+* The comedy caption can be read.
+* The logo remains clear.
+* The final title is comfortably readable.
+* Important hand actions are visible.
+* Background details do not overwhelm the subject.
+
+PASS 8 — Astra handover review
+
+Confirm that another operator can identify and access:
+
+* Every scene.
+* Every major asset.
+* Every approved movement.
+* Every camera transformation.
+* Original animation data.
+* Important contact points.
+* Editable character components.
+* Render settings.
+* Sound elements.
+* Known limitations.
+* Visual upgrade opportunities.
+
+Do not mark unavailable data as complete.
+
+⸻
+
+27. MANDATORY REVIEW DELIVERABLES
+
+Deliver the following as actual downloadable files.
+
+A. Complete film
+
+BiFu-Fix13-Full-Animation-Master-45s.mp4
+
+* 1920 × 1080.
+* 30fps.
+* 45.000 seconds.
+* Complete narrative.
+* Current illustrated style.
+* Clean presentation.
+* iPhone-compatible H.264.
+* Available approved sound design.
+
+B. Complete silent film
+
+BiFu-Fix13-Full-Animation-Silent-45s.mp4
+
+For independent assessment of movement and storytelling.
+
+C. Half-speed film
+
+BiFu-Fix13-Full-Animation-Half-Speed-90s.mp4
+
+Use original rendered frames without optical-flow synthesis.
+
+D. Individual scene previews
+
+Gate05B-Opening-7s.mp4
+Gate06-Transformation-Mount-3s.mp4
+Gate07-Surf-8s.mp4
+Gate08-Breakout-8s.mp4
+Gate09-Funny-Wealth-10s.mp4
+Gate10-Wake-Up-7s.mp4
+Gate11-End-Card-2s.mp4
+
+E. Transition review
+
+BiFu-Fix13-All-Transitions-Review.mp4
+
+Include normal-speed and slowed views of every scene boundary.
+
+F. Contact sheets
+
+BiFu-Fix13-Full-Film-Contact-Sheet.jpg
+
+Include one representative frame per second.
+
+Also provide:
+
+BiFu-Fix13-Critical-Action-Contact-Sheets.zip
+
+Include detailed evidence of:
+
+* Opening arm continuity.
+* Ticket extraction.
+* Ticket release.
+* Mounting.
+* Surfing.
+* Breakout.
+* Wealth escalation.
+* Wake-up stumble.
+* Floor-level recovery.
+* Final title.
+
+G. Complete editable production
+
+BiFu-Fix13-Complete-Editable-Animation-Master.zip
+
+Include all files necessary to reproduce the production.
+
+H. Astra handover
+
+BiFu-Fix13-Astra63-Handover.zip
+
+Include the complete visual upgrade documentation, original animation data, asset manifest, controls, source mappings, render-pass instructions and upgrade restrictions.
+
+Where the package depends on the complete editable master, explicitly document that dependency.
+
+I. Quality-control report
+
+BiFu-Fix13-Full-Animation-QC.md
+
+Include:
+
+* Completed work.
+* Source assets used.
+* Original sticker references.
+* Newly authored actions.
+* Corrections performed.
+* Automated checks.
+* Visual playback checks.
+* Audio checks.
+* Actual measured frame counts.
+* Known limitations.
+* Outstanding concerns.
+* Repository revision.
+* Render settings.
+* Reproduction instructions.
+
+J. Astra conversion test plan
+
+BiFu-Fix13-Astra63-Conversion-Test-Plan.md
+
+Prepare a proposed two-second conversion test drawn from the actual opening.
+
+Recommended range:
+
+3.40–5.40 seconds, frames 102–161.
+
+This selection should demonstrate:
+
+* BB’s character fidelity.
+* Glove and arm anatomy.
+* Envelope construction.
+* Ticket extraction.
+* Gold material response.
+* Facial expressions.
+* Environmental perspective.
+* Camera movement.
+* Lighting.
+* Object contact.
+
+Include the exact original two-second reference export and corresponding editable source.
+
+Do not execute the visual conversion yet.
+
+⸻
+
+28. EXECUTION MANAGEMENT
+
+Organise the work into independent production tasks wherever dependencies allow.
+
+Workstream A
+
+Complete Gate 05B.
+
+Repair the Gate 06 incoming boundary.
+
+Complete transformation and mounting.
+
+Workstream B
+
+Protect the approved Gate 04B source.
+
+Complete the remaining four seconds of surfing.
+
+Validate the full eight-second performance.
+
+Workstream C
+
+Complete breakout animation.
+
+Complete the wealth comedy animation.
+
+Complete wake-up animation.
+
+Complete end-card timing.
+
+Update dependent boundaries as upstream scenes become available.
+
+Workstream D
+
+Prepare source separation.
+
+Prepare machine-readable animation data.
+
+Prepare camera data and prop ownership information.
+
+Prepare reproducible build scripts.
+
+Prepare the Astra handover.
+
+Workstream E
+
+Prepare sound effects.
+
+Prepare the audio timeline.
+
+Assemble the review film.
+
+Perform complete QC.
+
+Use parallel execution where supported and beneficial.
+
+Avoid simultaneous conflicting modifications to shared source files.
+
+Maintain recoverable checkpoints.
+
+Provide concise progress updates as meaningful milestones are completed.
+
+Do not substitute progress reports for finished deliverables.
+
+⸻
+
+29. FINAL ACCEPTANCE CRITERIA
+
+The film may be presented for my final animation review when:
+
+* The complete 45-second narrative exists.
+* Every scene contains genuine authored animation.
+* The opening is present and corrected.
+* The mounting action is physically understandable.
+* The approved surfing movement remains protected.
+* The extended surfing sequence contains original continuation.
+* The breakout action is clear.
+* The comedy lands.
+* The bedroom continuity is preserved.
+* The wake-up movement is convincing.
+* The end card is readable.
+* The sound timeline is prepared.
+* All scene transitions have been inspected.
+* All major assets remain editable.
+* The complete source package is available.
+* Astra can access the required production information.
+* Known limitations have been disclosed.
+
+If a requirement remains unresolved, identify it precisely and explain what was attempted.
+
+Do not manufacture proof.
+
+Do not describe an unrendered scene as complete.
+
+Do not describe a static pose board as completed animation.
+
+Do not claim that source files are editable when they contain only flattened footage.
+
+⸻
+
+30. FINAL DIRECTIVE
+
+El, proceed with the complete execution of this production phase.
+
+Your primary goal is to make BB Boy feel alive.
+
+His curiosity must feel genuine.
+
+His discovery must feel exciting.
+
+His surfing must feel confident.
+
+His breakout must feel liberating.
+
+His wealth transformation must feel funny.
+
+His return to reality must feel unexpected.
+
+His final smile must feel satisfying.
+
+The complete film should already work as an entertaining animated commercial before Astra touches its visuals.
+
+Prioritise the quality of the performance, movement, storytelling, timing and emotional progression.
+
+Protect every successful creative decision.
+
+Complete all remaining scenes.
+
+Assemble the entire 45-second review film.
+
+Prepare everything required for the subsequent Astra 6.3 visual upgrade.
+
+Deliver the complete review package.
+
+Stop for JT’s approval after the full animation master and Astra handover are ready.
+
+Do not publish.
+
+Do not submit.
+
+Do not initiate the advanced visual upgrade.
+
+Begin execution now.
+
+⸻
+
+Our production plan from here
+
+Phase	Responsibility	Target
+1	El	Complete all 45 seconds of animation
+2	You and me	Review the entire film and correct movement
+3	Astra 6.3	Two-second visual conversion test
+4	You and me	Select the final visual direction
+5	Astra 6.3	Upgrade visuals across all seven sections
+6	Final mastering	Sound, colour, rendering and submission checks
+
+One deliberate change I’ve made is authorising El to complete the entire review film without waiting for individual gate approvals. That permission applies to animation production only. You retain final creative approval.
+
+And I’ve specifically selected 3.40–5.40 seconds for Astra’s eventual test because it combines almost every difficult visual element in the project. If Astra can convincingly improve BB, the gloves, the envelope, the gold ticket, the bedroom and the lighting while preserving that movement, we’ll have a much stronger basis for committing to the full upgrade.
