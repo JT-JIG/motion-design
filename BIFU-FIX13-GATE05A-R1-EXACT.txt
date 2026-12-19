@@ -1,0 +1,2957 @@
+JT, this revision needs to be considerably stricter about character construction, physical interaction, lighting and visual storytelling.
+
+I’ve also included a requirement for El to demonstrate that it’s actually studying the official animated stickers in the repository. There are too many useful character assets available for us to settle for repeatedly rotating the same pointing glove.
+
+Send this entire prompt.
+
+⸻
+
+BIFU — FIX 13 / GATE 05A-R1 EXACT
+
+Opening sequence — Character reconstruction, anatomical correction, illustrated environment, cinematic staging and golden ticket discovery
+
+Project: BB BOY — THE LUXE LIFE
+Production format: Premium illustrated animated promotional short
+Current sequence: 00:00–00:07
+Current gate: Gate 05A-R1
+Previous approved gate: Gate 04B
+Previous Gate 05A status: Revision required
+Current deliverable: Revised production-quality storyboard and keyframe artwork
+Animation authorisation: Pending revised artwork approval
+
+⸻
+
+01 — Official revision instruction
+
+The original Gate 05A opening storyboard has been reviewed across all 17 supplied keyframes, including the glove interaction study, environment comparison, lighting comparison, expression study and final ticket presentation.
+
+The current Gate 05A artwork is not approved for animation.
+
+The overall narrative, official illustrated sticker direction, warm ordinary-world environment concept and golden ticket discovery remain approved creative foundations.
+
+The following areas require substantial improvement:
+
+1. BB’s anatomical construction.
+2. Arm length and attachment.
+3. Leg construction and weight distribution.
+4. Glove size and anatomy.
+5. Hand-to-object interaction.
+6. Envelope opening mechanics.
+7. Golden ticket extraction.
+8. Facial expression variety.
+9. Eye direction and emotional acting.
+10. Character posture and silhouette.
+11. Environmental design.
+12. Lighting and reflected illumination.
+13. Golden ticket presentation.
+14. Camera framing and visual progression.
+15. Spatial continuity.
+16. Transition preparation.
+17. Overall illustration finish.
+
+This revision requires genuinely improved drawings and scene construction.
+
+Small positional adjustments, superficial colour changes or additional decorative effects will not satisfy the intended correction.
+
+Reopen the editable Gate 05A source and retain the previous version as an intact checkpoint.
+
+Create a separate Gate 05A-R1 production branch or working directory.
+
+Preserve the approved Gate 04B animation unchanged.
+
+Do not proceed to Gate 05B until JT explicitly approves this revision.
+
+⸻
+
+02 — Full project context
+
+This is a 45-second illustrated animated film built around BB Boy discovering a magical golden Luxe Pass.
+
+The film follows an ordinary-to-extraordinary dream narrative with escalating visual comedy.
+
+The opening sequence must establish the ordinary world, BB’s personality, the mysterious envelope and the emotional significance of discovering the ticket.
+
+The existing full-film structure remains active.
+
+Timeline	Sequence	Status
+00–04s	BB enters, inspects and opens an envelope	Current revision
+04–07s	Golden ticket discovery and reaction	Current revision
+07–10s	Magical transformation and mounting	Pending
+10–18s	Full surfing performance	Gate 04B foundation approved
+18–26s	Breakout and freedom	Pending
+26–36s	Humorous luxury escalation	Pending
+36–43s	Dream interruption and wake-up	Pending
+43–45s	Final BiFu brand payoff	Pending
+
+The opening environment must also support the eventual wake-up sequence.
+
+The film’s narrative progression remains:
+
+Ordinary life → mysterious discovery → magical transformation → freedom → extraordinary wealth fantasy → return to reality.
+
+Maintain the dream framing throughout the project.
+
+Avoid visual suggestions that BiFu guarantees financial wealth or makes users rich.
+
+The exaggerated luxury sequence belongs to BB’s imagination.
+
+⸻
+
+03 — Mandatory repository inspection
+
+Before creating revised artwork, reopen the primary repository.
+
+JT-JIG/motion-design
+Branch: main
+
+Locate and inspect the current governing production documents, including:
+
+BIFU-GATE04-NEXT.txt
+BIFU-FULL-FILM-45S-MAP.txt
+BIFU-FIX13-STICKER.txt
+
+Locate the latest exact versions of:
+
+* FIX13 Gate 05A production brief.
+* FIX13 Gate 04B production brief.
+* Official BB Boy character construction requirements.
+* BiFu competition guidelines.
+* Official brand specification.
+* Original character asset collection.
+* Official animated sticker catalogue.
+* Earlier golden ticket references.
+* Earlier envelope interaction references.
+* Earlier lighting correction documents.
+* Existing scene-specific production guidance.
+
+Reopen the supplied Gate 05A materials.
+
+BiFu-Fix13-Gate05A-Editable-Source.zip
+BiFu-Fix13-Gate05A-Opening-17-Keyframes.zip
+BiFu-Fix13-Gate05A-Opening-Storyboard.pdf
+BiFu-Fix13-Gate05A-Opening-Contact-Sheet.jpg
+BiFu-Fix13-Gate05A-Expression-Study.png
+BiFu-Fix13-Gate05A-Glove-Interaction.pdf
+BiFu-Fix13-Gate05A-Environment-A-B.jpg
+BiFu-Fix13-Gate05A-Reveal-Lighting-A-B-C.jpg
+BiFu-Fix13-Gate05A-Official-Asset-Study.pdf
+BiFu-Fix13-Gate05A-Production-QC.md
+
+Reopen the approved Gate 04B master and editable source.
+
+Compare the actual approved character artwork with the current opening drawings.
+
+Document the visible differences.
+
+Do not rely exclusively on previous production summaries.
+
+⸻
+
+04 — Mandatory visual diagnosis before rebuilding
+
+Examine every supplied Gate 05A keyframe individually at full resolution.
+
+Inspect the following specific problems.
+
+Frame	Required inspection
+f000	Walking anatomy, carrying posture, oversized-looking envelope
+f018	Leg separation, foot placement, weight transfer
+f036	Shoulder attachment and approaching glove
+f054	Unconvincing surface contact
+f066	Pointing glove used as a pinch
+f078	Missing tension, weak paper interaction
+f090	Awkward opening arm and flap construction
+f102	Sharp arm bend, pointing hand, barely visible golden glint
+f114	Weak surprise progression
+f126	Ticket grip and hand transfer
+f138	Ticket extraction, long supporting arm, changing facial construction
+f150	Pointing glove, undersized hero ticket, weak illumination
+f162	Insufficient disbelief
+f174	Limited expression development
+f186	Restrained final reaction
+f198	Unclear preparation for magical behaviour
+f209	Weak transition setup and unresolved release
+
+Prepare a short internal diagnosis before rebuilding.
+
+Identify which existing components can remain and which must be reconstructed.
+
+The previous version should remain available for direct comparison throughout production.
+
+⸻
+
+05 — Primary artistic objective
+
+The revised opening must feel like the original creators of the official BB Boy animated stickers have been commissioned to produce a premium seven-second narrative sequence.
+
+Every character pose should be strong enough to exist as an individual official animated sticker.
+
+Every frame should communicate a clear character intention.
+
+Every important gesture should remain readable when viewed on a phone.
+
+The audience should understand the following without dialogue or captions:
+
+* BB is carrying a mysterious envelope.
+* He notices something about it.
+* He becomes curious.
+* He decides to open it.
+* The envelope requires a little effort.
+* Something golden catches his attention.
+* He briefly freezes.
+* He pulls out the ticket.
+* He realises what he has discovered.
+* His excitement develops into a confident smile.
+* Something magical is about to happen.
+
+Give the sequence genuine character acting.
+
+The first seven seconds should already feel entertaining before the surfing and luxury scenes begin.
+
+⸻
+
+06 — Official sticker research and asset selection
+
+6.1 Reinspect the animated collection
+
+The repository contains numerous official animated BB assets.
+
+Search the entire existing catalogue for relevant actions.
+
+Do not restrict the opening to the previously selected surfing references.
+
+Identify useful official drawings for:
+
+* Walking.
+* Standing.
+* Carrying.
+* Holding.
+* Reading.
+* Looking downward.
+* Examining an object.
+* Receiving a gift.
+* Suspicious expressions.
+* Confused expressions.
+* Raising an object.
+* Opening something.
+* Pulling.
+* Pinching.
+* Gripping.
+* Leaning backward.
+* Leaning forward.
+* Bracing.
+* Surprise.
+* Sudden realisation.
+* Smiling.
+* Satisfaction.
+* Excited anticipation.
+* Celebration.
+
+Search for assets involving comparable objects such as signs, money, documents, phones, boxes, tickets or cards.
+
+Where the relevant action is available in a different context, study its character construction and adapt the pose appropriately.
+
+6.2 Decode the actual animated assets
+
+For relevant WebP, GIF, APNG or other animated files:
+
+* Preserve original source resolution.
+* Preserve transparency.
+* Decode individual frames.
+* Record frame durations.
+* Record frame numbers.
+* Study held drawings.
+* Study the actual transitional drawings.
+* Identify reusable hand construction.
+* Identify useful eye and mouth combinations.
+* Identify changes in body silhouette.
+* Identify character-specific deformation.
+
+Do not study only the first frame or static thumbnail.
+
+6.3 Known useful references
+
+Official sticker #93
+
+Use for:
+
+* Arm flexibility.
+* Shoulder attachment.
+* Hand proportions.
+* Open glove construction.
+* Directional leaning.
+* Asymmetrical movement.
+
+Official sticker #98
+
+Use for:
+
+* Knee compression.
+* Standing recovery.
+* Ground contact.
+* Weight transfer.
+* Body compression.
+* Expressive posture.
+
+Official sticker #99
+
+Use for:
+
+* Half-lidded confidence.
+* Eyelid compression.
+* Eye opening.
+* Surprise.
+* Gold smile development.
+* Controlled expression changes.
+
+Official sticker #104
+
+Use for:
+
+* BB’s confident attitude.
+* Relaxed expression.
+* Relationship between character and golden prop.
+* Character continuity into the upcoming surfing sequence.
+
+These are supporting references.
+
+Prioritise any more directly relevant official holding, gripping, reading and reaction assets discovered during research.
+
+6.4 Evidence requirement
+
+Produce a visual evidence sheet containing actual decoded official frames alongside their revised opening applications.
+
+Include:
+
+* Official asset filename.
+* Asset identifier.
+* Source frame number.
+* Source timestamp.
+* Relevant anatomical feature.
+* Intended application.
+* Whether the artwork was reused, adapted or studied.
+
+Do not invent missing sticker identifiers.
+
+If a required hand pose does not exist in the official library, construct a new drawing based on verified official glove anatomy and identify it as newly authored.
+
+⸻
+
+07 — Complete BB anatomical correction
+
+The current opening artwork differs noticeably from the approved surfing character in the relationship between BB’s body, arms, gloves and legs.
+
+Reconstruct the character using the approved official proportions.
+
+7.1 Establish a character proportion model
+
+Create a reference measurement sheet using the actual official stickers.
+
+Use BB’s visible main body width as the normalisation unit.
+
+Record comparative measurements for:
+
+* Overall character height.
+* Main body width.
+* Main body height.
+* Horn height.
+* Horn separation.
+* Eye width.
+* Eye height.
+* Eye spacing.
+* Mouth width.
+* Glove width.
+* Glove height.
+* Arm thickness.
+* Upper-arm length.
+* Forearm length.
+* Leg thickness.
+* Leg length.
+* Sneaker width.
+* Sneaker height.
+* White outline thickness.
+
+Measure several relevant official poses.
+
+Account for perspective, flexion and deliberate cartoon deformation.
+
+These measurements are construction guides.
+
+Avoid forcing every expressive pose into a rigid identical silhouette.
+
+The purpose is to eliminate accidental character drift.
+
+⸻
+
+7.2 Main body construction
+
+Preserve BB’s distinctive compact black shape.
+
+Requirements:
+
+* Recognisable official body silhouette.
+* Correct relationship between the upper and lower body.
+* Balanced rounded corners.
+* Controlled asymmetry.
+* Official head-to-body relationship.
+* Consistent visual mass.
+* Appropriate lower-body compression.
+* Clean external white outline.
+
+The main body must retain its volume when leaning, crouching or reacting.
+
+Do not stretch the entire character vertically to reach a glove target.
+
+Do not squash the body into an unrelated shape.
+
+Do not introduce a human neck or realistic shoulders.
+
+The official body silhouette must remain identifiable even when the facial features are temporarily removed.
+
+⸻
+
+7.3 Horn construction
+
+The horns must remain integral to the primary character shape.
+
+Maintain:
+
+* Correct horn length.
+* Correct base width.
+* Rounded or tapered tips matching the official design.
+* Consistent spacing.
+* Appropriate perspective.
+* Clean white outline.
+
+When BB tilts his head, the horns must follow the resulting head orientation.
+
+Avoid:
+
+* Warped tips.
+* Floating horn components.
+* Unintended changes in horn thickness.
+* Asymmetry unrelated to perspective.
+* White border contamination.
+* Horns disappearing into the background.
+
+Inspect the horns at full resolution and reduced mobile size.
+
+⸻
+
+7.4 Shoulder attachment
+
+This is a major correction.
+
+Several current drawings make BB’s arms appear to originate from underneath the body.
+
+Establish anatomically understandable shoulder attachment zones based on official assets.
+
+The shoulder should be implied through the side of the main body silhouette.
+
+The arm must visually emerge from the appropriate side region.
+
+The exact attachment must respond to:
+
+* Body lean.
+* Body rotation.
+* Arm elevation.
+* Whether the arm is in front of or behind the torso.
+* Whether the character is carrying, pulling or presenting.
+
+Create clear depth relationships.
+
+Use proper overlap and masking.
+
+Avoid visible mechanical socket joints.
+
+Avoid a long detached black line emerging from beneath the character’s stomach.
+
+The upper arm should feel structurally connected even when part of it is hidden behind the body.
+
+⸻
+
+7.5 Arm length correction
+
+The current supporting arm becomes excessively long in the later reveal drawings.
+
+The first solution should be improved staging.
+
+Bring the envelope closer to BB’s body.
+
+Raise its supporting position.
+
+Adjust the shoulder placement.
+
+Allow BB to bend or lean toward the object.
+
+Reposition the ticket presentation angle.
+
+Only extend the arm within the expressive range established by the official stickers.
+
+Track:
+
+* Shoulder-to-elbow length.
+* Elbow-to-wrist length.
+* Total curved arm centreline.
+* Visible arm thickness.
+* Degree of foreshortening.
+
+Compare these with comparable official gestures.
+
+Unexpected length increases must be corrected.
+
+The arm must never resemble a rope extending from the base of the body.
+
+⸻
+
+7.6 Elbow construction
+
+Retain the organic arm language established in the approved Gate 04B revision.
+
+The elbow must have:
+
+* A smooth outer curve.
+* A controlled inner curve.
+* Natural thickness.
+* A readable bend.
+* Consistent attachment.
+* Sufficient visual flexibility.
+
+Use properly constructed Bézier contours or equivalent editable paths.
+
+Avoid:
+
+* Perfect right angles.
+* Sharp rectangular bends.
+* Triangular elbows.
+* Excessively thin corners.
+* Two rigid line segments connected by a hinge.
+* Elbows bending in visually impossible directions.
+* Abrupt changes in arm width.
+
+The arm should retain its compact cartoon flexibility throughout the entire opening.
+
+⸻
+
+7.7 Leg construction
+
+The original Gate 05A legs appear overly thin, straight and inactive.
+
+Reconstruct their proportions using the official standing and crouching assets.
+
+Pay particular attention to:
+
+* Leg thickness.
+* Knee placement.
+* Ankle attachment.
+* Sneaker connection.
+* Slight natural knee flexibility.
+* Centre of gravity.
+* Relationship between feet and body.
+
+During inspection, BB should bend into the action.
+
+During pulling, the supporting leg should brace.
+
+During surprise, the body should redistribute weight.
+
+During the confident reaction, the legs should return to a comfortable stance.
+
+Avoid two perfectly straight parallel leg lines supporting an otherwise expressive character.
+
+Leg posing must support the emotional performance.
+
+⸻
+
+7.8 Sneaker construction
+
+Maintain consistent official BB sneakers.
+
+Preserve:
+
+* Black upper.
+* White toe construction.
+* White sole.
+* Lace or stripe details.
+* Correct outline thickness.
+* Rounded silhouette.
+* Existing proportions.
+
+Each sneaker requires an understandable contact with the floor.
+
+During walking:
+
+* One foot carries weight.
+* The other foot travels or prepares to land.
+* Heel and toe orientation follow the step.
+
+During standing:
+
+* Both feet should establish believable support.
+* Do not create symmetrical mannequin poses.
+
+During pulling:
+
+* A slight stagger or difference in foot spacing should establish resistance.
+
+The floor shadow must support the actual position of each sneaker.
+
+⸻
+
+08 — Glove reconstruction and hand anatomy
+
+This is the highest-priority drawing correction.
+
+The current Gate 05A repeatedly uses a pointing glove in situations that require an entirely different hand gesture.
+
+A pointing hand is unsuitable for carrying, pinching, gripping, pulling or presenting an envelope.
+
+Reconstruct the required glove silhouettes individually.
+
+8.1 Glove proportions
+
+Inspect the actual official glove sizes in comparable sticker poses.
+
+The current gloves appear too small relative to BB’s body and envelope.
+
+Increase their apparent size where necessary to match the official construction and improve readability.
+
+Use official measurements as the controlling reference.
+
+As an initial visual experiment, compare the original glove size against a version approximately 15–25% larger where the original hand appears undersized.
+
+Do not automatically scale every glove by the same percentage.
+
+The correct size depends on perspective and gesture.
+
+The final gloves must feel large enough to:
+
+* Clearly grip paper.
+* Communicate finger tension.
+* Show thumb placement.
+* Support the ticket.
+* Remain readable on a phone.
+
+8.2 Required independent glove drawings
+
+Create the following dedicated glove states.
+
+G01 — Relaxed walking glove
+
+* Slightly curled fingers.
+* Relaxed thumb.
+* Soft cuff.
+* Natural wrist angle.
+* No extended index finger.
+
+G02 — Envelope carrying glove
+
+* Palm supporting the object.
+* Fingers wrapping around or behind its edge.
+* Thumb visible on the front.
+* Clear contact.
+* Natural weight support.
+
+G03 — Approaching glove
+
+* Partially open hand.
+* Fingers preparing to make contact.
+* Thumb separated sufficiently for the upcoming pinch.
+* Wrist aligned with the surface.
+
+G04 — Surface inspection glove
+
+* Fingers gently contacting the paper.
+* Relaxed palm.
+* Small visible compression.
+* Appropriate finger overlap.
+
+G05 — Precision pinch glove
+
+* Thumb and index finger opposing each other.
+* Remaining fingers naturally curled.
+* Small paper edge captured between digits.
+* Clear pressure and contact.
+
+G06 — Tensioned pinch glove
+
+* Thumb and finger maintain contact.
+* Slight change in finger curvature.
+* Wrist begins responding to the pull.
+* Fingers visibly support the paper tension.
+
+G07 — Flap release glove
+
+* Pinching pressure decreases.
+* Fingers begin to open.
+* Wrist follows the released paper.
+* Glove retains a natural rounded silhouette.
+
+G08 — Ticket acquisition glove
+
+* Open grip.
+* Thumb positioned to receive the ticket.
+* Fingers established behind the golden edge.
+* Palm oriented toward the ticket.
+
+G09 — Ticket extraction glove
+
+* Secure grip.
+* Fingers partially hidden behind the ticket.
+* Thumb overlapping its front edge.
+* Cuff aligned with the pulling direction.
+* No index finger extending unnecessarily.
+
+G10 — Ticket presentation glove
+
+* Relaxed but secure grip.
+* Ticket held by one outer edge.
+* Thumb and fingers visibly supporting it.
+* Lettering unobstructed.
+* Natural wrist orientation.
+
+G11 — Surprise reaction glove
+
+* Small release of tension.
+* Fingers opening or adjusting naturally.
+* Appropriate response to the unexpected discovery.
+
+G12 — Magical release glove
+
+* Fingers beginning to uncurl.
+* Palm rotating toward the hovering ticket.
+* Reduced contact.
+* Understandable transition into the next sequence.
+
+These must be actual purpose-built drawings.
+
+Do not disguise the same pointing glove through rotation or scaling.
+
+⸻
+
+09 — Envelope reconstruction
+
+The envelope should feel like a small ordinary paper object that BB can comfortably carry and inspect.
+
+The previous artwork makes the envelope dominate portions of the composition.
+
+Adjust its size and placement relative to the revised glove proportions.
+
+9.1 Appearance
+
+Maintain:
+
+* Warm cream or light kraft-paper colour.
+* Simple folded construction.
+* Restrained illustrated linework.
+* Visible flap.
+* Clearly identifiable opening seam.
+* Subtle paper thickness.
+* Limited shadow definition.
+* A clean silhouette.
+
+The envelope should remain visually ordinary.
+
+Avoid ornate decorations that compete with the ticket.
+
+9.2 Size and physical consistency
+
+Create a reusable envelope master.
+
+Establish dimensions that accommodate the approved golden ticket at its initial discovery size.
+
+Suggested starting relationships:
+
+* Ticket width approximately 84–92% of the envelope’s usable internal width.
+* Ticket height comfortably within the available interior.
+* Visible side clearance during extraction.
+* Sufficient flap depth to close naturally.
+* A believable opening width for the ticket.
+
+Verify these relationships through a front-facing construction study.
+
+Maintain the same physical dimensions across all perspectives.
+
+Apparent screen size may change with framing and orientation.
+
+Physical dimensions must remain consistent until the magical transformation begins.
+
+9.3 Editable envelope layers
+
+Envelope_Master
+    Back_Panel
+    Interior_Base
+    Interior_Shadow
+    Left_Fold
+    Right_Fold
+    Bottom_Fold
+    Front_Panel
+    Flap_Exterior
+    Flap_Interior
+    Flap_Crease
+    Opening_Mask
+    Paper_Edge
+    Contact_Shadow
+    Golden_Interior_Reflection
+
+The ticket must sit behind the front envelope panel while inside.
+
+The opening flap must be capable of folding naturally around its crease.
+
+The paper should respond to pressure where the glove makes contact.
+
+9.4 Required envelope states
+
+Create separate meaningful drawings for:
+
+1. Completely closed.
+2. Supported and inspected.
+3. Flap pinched.
+4. Flap beginning to lift.
+5. Flap under tension.
+6. Flap partially released.
+7. Fully opened.
+8. Ticket visible inside.
+9. Ticket partially removed.
+10. Empty envelope after extraction.
+
+Ensure that the artwork makes the paper mechanics understandable.
+
+Avoid the appearance of a triangle simply reversing orientation.
+
+⸻
+
+10 — Physically believable opening mechanics
+
+The envelope must open through an understandable sequence of forces.
+
+Step 1 — Stabilise
+
+The supporting glove holds the lower portion or side edge of the envelope.
+
+The hand supports its weight.
+
+The envelope is positioned close enough to BB’s body to avoid arm overextension.
+
+Step 2 — Locate the flap
+
+The free glove approaches the visible flap edge.
+
+The fingers prepare for a pinch.
+
+BB looks directly toward the seam.
+
+Step 3 — Establish the pinch
+
+The thumb approaches one side of the paper.
+
+The index finger approaches the opposite side.
+
+The paper edge becomes visibly captured between the two digits.
+
+The wrist remains aligned with the intended pulling direction.
+
+Step 4 — Apply pressure
+
+The fingers close slightly.
+
+The paper shows a small local response.
+
+The supporting hand prevents the envelope from moving freely.
+
+BB’s shoulder engages.
+
+Step 5 — Apply resistance
+
+The pulling elbow bends.
+
+The supporting elbow responds.
+
+The body leans subtly in the opposite direction.
+
+The feet establish a stable base.
+
+The envelope flap begins lifting.
+
+Step 6 — Release
+
+The flap opens.
+
+The wrist continues a small distance along the established action arc.
+
+The torso responds to the change in resistance.
+
+The fingers retain contact until the paper has clearly released.
+
+Step 7 — Reposition
+
+The opening glove releases the flap.
+
+The fingers open.
+
+The hand travels toward the exposed ticket edge.
+
+This creates a believable transfer between the two grips.
+
+Step 8 — Extract
+
+The ticket is captured between the appropriate digits.
+
+The pulling glove moves away from the envelope.
+
+The supporting glove maintains stability.
+
+The ticket emerges through the opening with correct occlusion.
+
+Do not skip the release and regrip between the envelope flap and golden ticket.
+
+⸻
+
+11 — Golden Luxe Pass presentation
+
+The golden ticket is the central narrative object.
+
+Its reveal must feel important.
+
+The current ticket presentation is comparatively small, visually flat and insufficiently separated from the envelope.
+
+11.1 Design continuity
+
+Rebuild the front-facing reveal from the approved Gate 04B ticket artwork.
+
+Preserve:
+
+* Existing LUXE PASS lettering.
+* Correct spelling.
+* Approved typeface or original lettering paths.
+* Gold colour family.
+* Ticket aspect ratio.
+* Side notches.
+* Border detailing.
+* Existing printed embellishments.
+* Approved graphic identity.
+
+Do not redesign the ticket.
+
+11.2 Hero framing
+
+At the main reveal, the ticket should occupy sufficient screen space for the audience to read it immediately.
+
+Use camera framing to achieve this.
+
+As an initial composition target, test approximately 26–34% of the full frame width for the fully presented ticket.
+
+Adjust based on the actual artwork and mobile readability.
+
+The ticket must remain visually connected to BB’s glove.
+
+BB’s expression must remain visible.
+
+The ticket must avoid overlapping the eyes or smile.
+
+The supporting envelope should move into a secondary area of the composition.
+
+11.3 Readability
+
+At the full reveal:
+
+* LUXE PASS must be completely visible.
+* No glove may obscure any letter.
+* No highlight may wash out the typography.
+* No excessive perspective may distort readability.
+* No sparkle may cross through the lettering.
+* The title should remain readable at approximately 390-pixel-wide playback.
+
+Ensure the lettering is retained as editable vector artwork wherever possible.
+
+11.4 Ticket material
+
+Use a refined illustrated gold treatment including:
+
+* Light warm gold upper surface.
+* Controlled amber edge.
+* Subtle internal gradient.
+* Restrained highlight.
+* Fine decorative separation.
+* Small edge reflections.
+* Clear border definition.
+
+The ticket should look more valuable than the envelope through colour, contrast and illustration quality.
+
+Avoid photorealistic chrome.
+
+Avoid overexposed yellow rectangles.
+
+Avoid excessive visual noise.
+
+⸻
+
+12 — Facial expression reconstruction
+
+The original Gate 05A expressions are too similar throughout several key moments.
+
+BB needs a clearer emotional performance.
+
+The opening must contain distinct readable facial beats.
+
+Expression 01 — Casual confidence
+
+Use at the entrance.
+
+* Familiar half-lidded eyes.
+* Relaxed pupil direction.
+* Small gold smile.
+* Neutral horn orientation.
+* Comfortable body posture.
+* Minimal effort.
+
+BB appears to be going about his day.
+
+Expression 02 — Curiosity
+
+Something about the envelope earns his attention.
+
+* Pupils shift toward the envelope.
+* One eyelid adjusts.
+* Slight reduction in the smile.
+* Small head inclination.
+* Increased attention.
+
+The expression should remain subtle.
+
+Expression 03 — Suspicion
+
+BB studies the envelope more closely.
+
+* Slight asymmetrical squint.
+* Mild sideways or downward gaze.
+* Head inclination.
+* A small variation in the gold smile.
+* Shoulder posture supporting the inspection.
+
+Avoid making him appear angry.
+
+Expression 04 — Concentration
+
+BB begins opening the flap.
+
+* Eyes settle on the contact point.
+* Eyelid shape narrows slightly.
+* Mouth becomes smaller.
+* Body leans toward the action.
+* Shoulders communicate effort.
+
+The expression must support the pinch and pull.
+
+Expression 05 — Initial surprise
+
+The first golden reflection appears.
+
+* Eyes interrupt their previous expression.
+* Eyelids open slightly.
+* Pupils focus on the golden seam.
+* Mouth begins opening.
+* Body momentarily pauses.
+* Head moves closer or subtly recoils according to the selected acting pose.
+
+The discovery should be readable without explaining it.
+
+Expression 06 — Wide-eyed discovery
+
+Use the actual official sticker #99 reaction construction as the principal reference.
+
+* Clearly enlarged eye opening.
+* Recognisable official pupils.
+* Correct eye spacing.
+* Small surprised gold mouth.
+* Slight backward redistribution of weight.
+* Head and horns working together.
+* A distinct change from the previous concentration pose.
+
+This should be an unmistakable reaction.
+
+Do not reduce it to a tiny eyelid adjustment.
+
+Expression 07 — Disbelief
+
+BB examines the fully revealed ticket.
+
+* Eyes remain directed toward it.
+* Head inclines slightly.
+* One eyelid may carry more tension.
+* Smile has not completely developed.
+* Body remains responsive.
+
+The audience should feel that he is processing what he has discovered.
+
+Expression 08 — Realisation
+
+BB begins understanding the significance of the ticket.
+
+* Mouth curvature increases.
+* Eyelids begin relaxing.
+* Eyes retain focus.
+* Shoulders release.
+* Posture becomes more confident.
+
+Expression 09 — Genuine delight
+
+Use the broad official golden smile construction.
+
+* Clearly visible gold grin.
+* Correct mouth anatomy.
+* Expressive eye treatment.
+* Small forward presentation of the ticket.
+* Comfortable, delighted posture.
+
+The expression should feel authentic to the official character.
+
+Expression 10 — Confident anticipation
+
+BB regains his signature attitude.
+
+* Recognisable half-lidded confidence.
+* Satisfied golden smile.
+* Relaxed shoulders.
+* Head slightly elevated.
+* Eyes following the ticket’s emerging magical behaviour.
+
+The emotional message is:
+
+“Oh. This is about to get interesting.”
+
+Do not display this sentence as text.
+
+Communicate it through the character performance.
+
+⸻
+
+13 — Eye direction and attention
+
+Several previous poses do not clearly establish the relationship between BB’s eyes and the object he is examining.
+
+Create an explicit gaze target for every key pose.
+
+Frame	Primary gaze target
+f000	Direction of travel
+f018	Envelope
+f036	Envelope face
+f054	Flap seam
+f066	Pinch position
+f078	Moving flap edge
+f090	Envelope interior
+f102	Golden reflection
+f114	Exposed ticket
+f126	Ticket grip
+f138	Emerging lettering
+f150	Full golden ticket
+f162	LUXE PASS lettering
+f174	Ticket centre
+f186	Presented ticket or brief confident audience acknowledgement
+f198	Emerging magical behaviour
+f209	Ticket’s anticipated hovering position
+
+The pupils must move coherently.
+
+Avoid accidental crossed eyes, disconnected pupil orientation or identical gaze across changing object positions.
+
+Use subtle head movement where pupil movement alone cannot communicate the target.
+
+The head, eyes, eyelids, mouth and posture must cooperate.
+
+⸻
+
+14 — Environment A redevelopment
+
+Environment A is selected as the foundation for the revised opening.
+
+Retain the warm cream ordinary-world palette.
+
+The current environment is too sparse and lacks enough visual character.
+
+Develop a more intentional illustrated room while retaining simplicity.
+
+The room should communicate that BB is in a modest personal space before entering his dream.
+
+14.1 Environmental personality
+
+The room should feel:
+
+* Warm.
+* Familiar.
+* Modest.
+* Quiet.
+* Slightly playful.
+* Comfortable.
+* Visually designed.
+* Consistent with the sticker universe.
+
+The room should also have recognisable features that can be restored when BB wakes up in the later sequence.
+
+Keep environmental detail subordinate to BB.
+
+14.2 Window redesign
+
+The existing window is too small and visually disconnected from the rest of the environment.
+
+Create a more intentional illustrated window.
+
+Consider:
+
+* A simplified rounded rectangular frame.
+* A consistent geometric division.
+* Restrained warm white frame edges.
+* Pale exterior sky shapes.
+* A minimal curtain or blind detail if appropriate.
+* A small visible windowsill.
+* A clear relationship between the window and sunlight entering the room.
+
+The window must feel integrated into the wall.
+
+Avoid realistic cityscape detail.
+
+Avoid drawing the window directly behind BB’s horns, eyes or glove interaction.
+
+14.3 Bedroom continuity element
+
+Introduce one recognisable feature that establishes this as a space BB can wake up in later.
+
+Preferred options include:
+
+* The edge of a simple illustrated bed.
+* A soft pillow corner.
+* A low bedside table.
+* A small stylised lamp.
+* A restrained bedside clock.
+
+Use one primary bedroom element and a limited supporting detail.
+
+The bed edge and pillow are particularly useful because they create a recognisable callback for the wake-up scene.
+
+Do not clutter the opening with an entire furnished bedroom.
+
+14.4 Wall decoration
+
+Consider a small understated geometric print or framed graphic.
+
+Use simplified visual shapes that belong to the BiFu design language.
+
+Avoid readable secondary text.
+
+Avoid additional logos.
+
+Avoid motivational quotes.
+
+Avoid financial graphics.
+
+The wall decoration should work as a quiet compositional balancing element.
+
+14.5 Floor construction
+
+Improve the relationship between the character and the floor.
+
+Use:
+
+* A warm muted floor tone.
+* Controlled tonal separation from the wall.
+* A simple skirting line or illustrated wall-floor transition.
+* Minimal perspective detail where necessary.
+* A registered sunlight shape.
+* Contact shadows beneath the sneakers.
+
+The floor should support the character spatially.
+
+Avoid overly detailed wood textures or photorealistic reflections.
+
+14.6 Background depth
+
+Separate the environment into editable layers.
+
+Room_Background
+    Wall_Base
+    Wall_Gradient
+    Window_Exterior
+    Window_Frame
+    Window_Sill
+    Window_Light
+    Wall_Accent
+    Bed_Or_Table
+    Floor_Base
+    Floor_Line
+    Sunlight_Shape
+    Environmental_Shadow
+
+Prepare the environment for modest camera movement and 2.5D parallax during the future animation pass.
+
+Do not bake every component into one flattened background.
+
+⸻
+
+15 — Composition and negative space
+
+The previous frames contain large unused regions, particularly on the right side of the composition.
+
+Rebalance the visual weight.
+
+Every area should serve one of the following functions:
+
+* Character staging.
+* Intended movement direction.
+* Object presentation.
+* Environmental storytelling.
+* Visual breathing room.
+* Brand presentation.
+* Preparation for the next action.
+
+Avoid leaving large areas empty without compositional purpose.
+
+Suggested composition guidelines
+
+At the entrance:
+
+* BB occupies approximately 58–68% of frame height where appropriate.
+* His direction of travel has visible negative space.
+* The envelope is readable immediately.
+* The room establishes enough context.
+
+During inspection:
+
+* BB becomes more prominent.
+* The glove and envelope occupy attention.
+* Environmental details reduce in visual importance.
+
+During discovery:
+
+* BB’s face and the envelope form a strong visual relationship.
+* The golden highlight sits near a meaningful focal area.
+* The camera creates intimacy.
+
+During the hero reveal:
+
+* The ticket occupies a prominent area.
+* BB’s expression remains readable.
+* The envelope becomes visually secondary.
+* The surroundings support the object through contrast.
+
+During the transition preparation:
+
+* The composition opens slightly.
+* Space becomes available for the ticket’s subsequent change in orientation.
+* BB remains positioned to follow it.
+
+Treat these percentages as composition starting points.
+
+Prioritise strong visual staging over rigid numerical conformity.
+
+⸻
+
+16 — Lighting reconstruction
+
+The lighting comparison provided in the original Gate 05A contains insufficient visible differentiation between Versions A, B and C at normal viewing size.
+
+The current Version C should become the minimum starting reference for developing the revised magical lighting.
+
+The objective is a visible, intentional interaction between the golden ticket, BB’s face, the gloves and the envelope.
+
+Maintain the approved illustrated aesthetic.
+
+16.1 Establish the ordinary-world light
+
+Use a motivated warm directional sunlight source entering through the room window.
+
+The source should remain spatially consistent.
+
+Suggested direction:
+
+* Upper-left or rear-left.
+* Soft diagonal travel across the room.
+* Warm highlights on appropriate edges.
+* Controlled soft shadow separation.
+
+The chosen window position must support the lighting.
+
+Do not place the window on one side and illuminate the room from an unrelated direction without another visible light source.
+
+16.2 Diagonal sunlight
+
+Introduce a simple, designed patch of sunlight.
+
+The sunlight may:
+
+* Travel across part of the floor.
+* Create an understated geometric shape.
+* Introduce visual direction.
+* Establish the time-of-day feeling.
+* Add warmth.
+* Provide environmental depth.
+
+Use restrained shape edges and small tonal differences.
+
+Where a window division casts a shadow, ensure that the shadow is consistent with the window construction and direction of light.
+
+Avoid excessive realistic volumetric rays.
+
+16.3 Character base illumination
+
+BB must retain his deep charcoal-black appearance.
+
+Improve shape separation using controlled illustrated shading.
+
+Possible treatments:
+
+* A restrained warm-facing upper edge.
+* A slightly cooler shadow-facing region.
+* A small highlight along the horn or body edge.
+* Limited secondary tonal variation.
+* Understated separation between overlapping black limbs and body.
+
+Avoid:
+
+* Turning BB grey.
+* Turning BB brown.
+* Adding bright artificial neon outlines.
+* Making BB appear metallic.
+* Strong shiny plastic highlights.
+* Broad airbrushed gradients that destroy the official sticker appearance.
+
+Maintain the clean external white outline.
+
+16.4 Floor contact shadows
+
+Create a soft contact shadow beneath the character.
+
+Requirements:
+
+* Strongest immediately beneath planted sneaker surfaces.
+* Smaller and softer where the sneaker lifts.
+* Directionally compatible with the room light.
+* Stable in floor coordinates.
+* Responsive to the character’s body position.
+
+Where necessary, use separate shadows for each sneaker and a restrained broader body shadow.
+
+Avoid one generic floating oval that remains identical under every pose.
+
+16.5 Envelope lighting
+
+The envelope requires visible but restrained dimensional separation.
+
+Introduce:
+
+* Slight shadow beneath the flap.
+* Interior darkness visible as the envelope opens.
+* Thin paper-edge highlights.
+* Fold separation.
+* Small shadows cast by the gripping glove.
+* Appropriate illumination along the opening seam.
+
+Ensure that the paper remains recognisably illustrated.
+
+⸻
+
+17 — Golden ticket magical illumination
+
+The ticket should introduce a distinct secondary light source.
+
+This local light must become emotionally meaningful.
+
+The first golden reflection should feel like the moment the ordinary world begins changing.
+
+17.1 Illumination progression
+
+Frame	Required treatment
+f000–f078	Ordinary room lighting
+f090	First extremely subtle indication within the opening
+f102	Distinct narrow golden seam
+f114	Visible local warmth on the nearest glove and lower face
+f126	Golden reflection increases during extraction
+f138	Ticket becomes the dominant local light source
+f150	Controlled hero illumination
+f162	Golden presence maintained
+f174	Warm reflection reinforces the smile
+f186	Settled premium gold treatment
+f198	Small renewed accent signalling magical behaviour
+f209	Transition-ready golden illumination
+
+17.2 Envelope interior
+
+At f102, create a clear warm separation between the ordinary paper and the exposed ticket.
+
+The current tiny gold dash is insufficient.
+
+Develop:
+
+* A controlled illuminated interior edge.
+* A thin bright central gold accent.
+* Restrained amber falloff.
+* A warmer inner flap surface.
+* Small reflected highlights on the nearby glove.
+
+The viewer should immediately notice that something unusual is inside.
+
+Keep the full ticket concealed at this stage.
+
+17.3 Reflected light on BB
+
+At the discovery and reveal, apply warm illumination selectively to:
+
+* The underside of the nearest eye region.
+* The lower face.
+* The nearest edge of the main body.
+* The nearest arm surface.
+* The glove facing the ticket.
+* Appropriate parts of the horn or body silhouette only when physically justified.
+
+Keep the character’s identity intact.
+
+The dark body should still read as deep charcoal.
+
+Use controlled illustrated shapes, masks and tonal accents.
+
+The illumination should follow the relative position of the ticket.
+
+A glowing ticket on screen-right should predominantly influence the ticket-facing side of BB.
+
+17.4 Glove illumination
+
+Preserve the white glove base.
+
+Introduce:
+
+* Warm reflected colour along the ticket-facing surface.
+* A small amber contact accent.
+* Subtle change in the underside shading.
+* A brighter edge where the glove touches the golden surface.
+
+Maintain clear internal linework.
+
+The glove must never become indistinguishable from the ticket.
+
+17.5 Golden sparkle
+
+Construct one high-quality illustrated hero sparkle.
+
+Suggested design:
+
+* A clean four-point star.
+* Slight variation in vertical and horizontal ray lengths.
+* Warm white centre.
+* Gold outer accent.
+* Optional smaller companion glint.
+* Clear separation from ticket lettering.
+
+Place it near an outer corner or edge of the ticket.
+
+Avoid multiple randomly distributed sparkles.
+
+Avoid glitter covering BB.
+
+Avoid sparkles before the discovery is earned.
+
+The hero sparkle should correspond to the eventual single golden chime.
+
+17.6 Revised lighting comparisons
+
+Produce the following comparison using identical geometry, framing and character poses.
+
+Lighting R1-A — Ordinary directional lighting
+
+The fully revised ordinary-world lighting without magical ticket spill.
+
+Lighting R1-B — Integrated golden illumination
+
+Visible golden interaction on the envelope, gloves and nearest face surfaces.
+
+One controlled highlight.
+
+Lighting R1-C — Hero discovery illumination
+
+More pronounced magical lighting with carefully shaped reflected gold, a noticeable ticket highlight and the primary illustrated sparkle.
+
+All three variants must be visually distinguishable at mobile viewing size.
+
+Provide the previous Gate 05A Version C beside the new R1 variants for comparison.
+
+Do not artificially overexpose R1-C merely to make the difference obvious.
+
+⸻
+
+18 — Camera choreography and cinematic framing
+
+The original 17 keyframes rely excessively on a similar medium-wide composition.
+
+This reduces the visual impact of the paper interaction and golden ticket discovery.
+
+Introduce a deliberate progression of framing.
+
+The camera should guide attention toward the important action.
+
+Use continuous illustrated camera movement as the preferred direction.
+
+Where a different camera angle is necessary, author proper perspective-specific artwork.
+
+Avoid aggressive changes in perspective that expose the flat construction of the scene.
+
+18.1 Proposed camera plan
+
+Time	Frame	Camera direction
+0.00s	f000	Medium-wide opening
+0.60s	f018	Gentle entrance tracking
+1.20s	f036	Begin controlled push
+1.80s	f054	Medium inspection composition
+2.20s	f066	Closer hand interaction
+2.60s	f078	Emphasise pulling mechanics
+3.00s	f090	Close-medium envelope opening
+3.40s	f102	Intimate golden glint framing
+3.80s	f114	Reaction emphasis
+4.20s	f126	Follow ticket acquisition
+4.60s	f138	Reveal progression
+5.00s	f150	Hero ticket composition
+5.40s	f162	Facial disbelief emphasis
+5.80s	f174	Smile development
+6.20s	f186	Confident hero pose
+6.60s	f198	Begin controlled pullback
+6.97s	f209	Transition-ready composition
+
+18.2 Suggested camera scale study
+
+Use the initial entrance composition as a reference scale of 100%.
+
+Test the following approximate framing progression.
+
+f000     100%
+f018     100–103%
+f036     105–110%
+f054     112–120%
+f066     120–130%
+f078     128–138%
+f090     135–145%
+f102     140–155%
+f114     140–155%
+f126     135–150%
+f138     130–145%
+f150     130–145%
+f162     135–150%
+f174     130–145%
+f186     120–135%
+f198     110–125%
+f209     105–115%
+
+These are visual exploration ranges.
+
+Consolidate the final camera into a small number of smooth, motivated moves during the later animation stage.
+
+Do not generate constant frame-by-frame zoom changes.
+
+Keep the logo at its approved screen-space size and position.
+
+Use vector rerendering to preserve image quality.
+
+18.3 Camera composition restrictions
+
+No camera shake.
+
+No random punch zooms.
+
+No aggressive dolly effects.
+
+No artificial lens-distortion effects.
+
+No cropped horns during expression beats.
+
+No framing that hides the hand interaction.
+
+No excessive headroom.
+
+No ticket presentation so close that BB’s reaction disappears.
+
+No visible background gaps during the proposed camera movement.
+
+The camera should feel professionally directed and emotionally motivated.
+
+⸻
+
+19 — Complete revised keyframe direction
+
+Reconstruct all 17 production keyframes.
+
+Retain the existing future animation timing of 210 frames at 30 fps.
+
+The revised keyframes establish the visual foundations for that future animation.
+
+⸻
+
+R1 KEYFRAME 01 — f000 / 0.00s
+
+Ordinary-world introduction
+
+BB is already entering the room carrying the envelope.
+
+Establish a stronger opening silhouette.
+
+Requirements:
+
+* Natural walking pose.
+* Clearly separated leading and trailing sneakers.
+* One planted foot.
+* Correct shoulder attachment.
+* Envelope held close enough to the body.
+* Supporting glove visibly carrying the paper.
+* Relaxed free glove.
+* Familiar half-lidded expression.
+* Room environment immediately readable.
+* Warm diagonal sunlight.
+* Clear floor contact.
+* Balanced negative space.
+
+Avoid placing BB awkwardly in the extreme corner.
+
+The viewer should immediately identify the character and envelope.
+
+⸻
+
+R1 KEYFRAME 02 — f018 / 0.60s
+
+Natural entrance continuation
+
+Create a different phase of the walk.
+
+The leading leg receives weight.
+
+The trailing leg follows.
+
+The body responds with a subtle vertical and rotational adjustment.
+
+The envelope remains stable within the carrying glove.
+
+BB begins redirecting his eyes toward the paper.
+
+Maintain continuous spatial relationships.
+
+The walking pose must look plausible when compared directly against f000.
+
+⸻
+
+R1 KEYFRAME 03 — f036 / 1.20s
+
+Curiosity
+
+BB begins slowing down.
+
+His gaze is now directed toward the envelope.
+
+The supporting glove raises the envelope closer to the torso.
+
+The free glove approaches the upper surface.
+
+The head inclines.
+
+One eyelid changes.
+
+The smile becomes slightly more uncertain.
+
+The camera begins moving closer.
+
+The room remains visible without dominating the composition.
+
+⸻
+
+R1 KEYFRAME 04 — f054 / 1.80s
+
+Inspection
+
+BB has stopped walking.
+
+Both sneakers establish a believable stance.
+
+The knees remain slightly relaxed.
+
+The body leans toward the envelope.
+
+The free glove is partially open and preparing to engage the flap.
+
+Use G03 or G04.
+
+Avoid the previous pointing gesture.
+
+The eyes must focus on the flap seam.
+
+Make the pose communicate that BB is inspecting something specific.
+
+⸻
+
+R1 KEYFRAME 05 — f066 / 2.20s
+
+Precision pinch
+
+Reconstruct this frame substantially.
+
+The thumb and index finger must visibly capture the flap edge.
+
+Use G05.
+
+The paper edge must appear between the digits.
+
+The supporting hand must hold the opposite part of the envelope securely.
+
+The wrist aligns with the impending pull.
+
+The shoulder and elbow respond to the grip.
+
+BB’s face shows concentration.
+
+The camera framing must make the pinch readable at normal phone size.
+
+This is a mandatory hero interaction frame.
+
+Reject it if the glove still appears to point at the envelope.
+
+⸻
+
+R1 KEYFRAME 06 — f078 / 2.60s
+
+Resistance
+
+The flap begins lifting.
+
+Use G06.
+
+Create a small visible bend in the paper.
+
+BB applies force through the forearm and shoulder.
+
+The supporting glove counters the movement.
+
+The supporting leg braces.
+
+The body leans slightly away from the pulling direction.
+
+The mouth becomes smaller.
+
+The eyes remain concentrated.
+
+The envelope should show believable resistance.
+
+The character should appear to be performing a physical action.
+
+⸻
+
+R1 KEYFRAME 07 — f090 / 3.00s
+
+Release
+
+The flap has opened.
+
+The pulling wrist continues the established action arc.
+
+The arm retains a smooth contour.
+
+The fingers begin releasing tension.
+
+The body recovers slightly.
+
+The envelope interior becomes visible.
+
+The eyes move toward the opening.
+
+Only a minimal hint of gold may be present.
+
+Do not reveal the full ticket yet.
+
+⸻
+
+R1 KEYFRAME 08 — f102 / 3.40s
+
+The first magical glint
+
+This is one of the most important frames of the film.
+
+Rebuild the previous version.
+
+Requirements:
+
+* Clearly visible golden seam.
+* Warm illuminated paper interior.
+* Local reflected light on the nearby glove.
+* Restrained reflected gold beneath BB’s eyes.
+* Clear change in facial attention.
+* Clean opening-arm anatomy.
+* Natural release of the previous pinch.
+* Intimate camera composition.
+* No irrelevant decorative effects.
+
+BB should appear to have suddenly noticed something extraordinary.
+
+The audience should experience the discovery at the same moment.
+
+The gold must be visible without zooming into the artwork.
+
+⸻
+
+R1 KEYFRAME 09 — f114 / 3.80s
+
+The interrupted reaction
+
+BB experiences a brief moment of surprise.
+
+Use a genuinely distinct expression.
+
+* Eyelids open further.
+* Pupils focus on the gold.
+* Mouth changes to the official surprised construction.
+* Head responds.
+* Torso pauses or recoils subtly.
+* Supporting hand remains secure.
+* Free hand begins repositioning.
+
+The viewer should be able to distinguish the emotional change between f102 and f114 instantly.
+
+⸻
+
+R1 KEYFRAME 10 — f126 / 4.20s
+
+Ticket acquisition
+
+The opening glove has released the envelope flap.
+
+It now establishes a separate grip on the exposed ticket.
+
+Use G08 transitioning into G09.
+
+The thumb overlaps the front of the ticket.
+
+The fingers sit behind the golden edge.
+
+The paper opening correctly occludes the concealed portion.
+
+BB’s eyes follow the exact contact point.
+
+The supporting hand lowers the envelope slightly to accommodate extraction.
+
+No excessive arm extension.
+
+⸻
+
+R1 KEYFRAME 11 — f138 / 4.60s
+
+Emerging discovery
+
+The ticket emerges farther.
+
+A substantial portion of its artwork becomes visible.
+
+The extraction glove travels upward and outward.
+
+The supporting envelope moves lower.
+
+BB’s face changes toward wide-eyed surprise.
+
+The body leans slightly backward.
+
+The golden reflection becomes more pronounced.
+
+Maintain correct ticket proportions.
+
+Check the spelling of every visible letter.
+
+Any partially visible lettering must result from accurate occlusion.
+
+The letterforms themselves must remain unchanged.
+
+⸻
+
+R1 KEYFRAME 12 — f150 / 5.00s
+
+Principal hero reveal
+
+This frame must be strong enough to function independently as a promotional illustration.
+
+Reconstruct the composition around BB’s face and the golden ticket.
+
+Character
+
+* Recognisable official BB.
+* Wide-eyed expression.
+* Distinct surprise.
+* Believable posture.
+* Correct arm attachment.
+* Natural elbow bend.
+* Secure presentation glove.
+* Balanced legs.
+
+Ticket
+
+* Fully extracted.
+* Large enough to read.
+* Perfect LUXE PASS spelling.
+* Correct approved graphic detailing.
+* Clear perspective.
+* Clean golden illustration.
+* Refined highlight.
+* One deliberate sparkle.
+* No letter obstruction.
+
+Envelope
+
+* Lowered into a secondary position.
+* Naturally supported.
+* No excessive supporting-arm length.
+* Correct open flap.
+* Reduced visual dominance.
+
+Lighting
+
+* Visible golden ticket influence.
+* Warm reflected glove surface.
+* Controlled lower-face illumination.
+* Illustrated edge definition.
+* No excessive bloom.
+
+Camera
+
+* Intimate hero framing.
+* BB and ticket share visual priority.
+* Supporting environment remains understated.
+* BiFu logo remains clearly visible.
+
+This is the frame that should make the audience want to see what happens next.
+
+⸻
+
+R1 KEYFRAME 13 — f162 / 5.40s
+
+Disbelief
+
+BB studies the ticket.
+
+The ticket remains readable.
+
+The head adjusts slightly toward the lettering.
+
+The glove maintains a secure grip.
+
+The eyes communicate questioning disbelief.
+
+The mouth remains between surprise and delight.
+
+The shoulders settle.
+
+A small amount of visual stillness is intentional.
+
+Avoid using an identical copy of f150.
+
+⸻
+
+R1 KEYFRAME 14 — f174 / 5.80s
+
+Realisation
+
+The gold smile begins to develop.
+
+Use official reaction construction.
+
+BB’s eyes start relaxing.
+
+The posture becomes more open.
+
+The shoulders release.
+
+The ticket remains presented comfortably.
+
+The warm illumination supports the emerging smile.
+
+The emotional transition should be clearly visible against f162.
+
+⸻
+
+R1 KEYFRAME 15 — f186 / 6.20s
+
+Confident delight
+
+Create the strongest satisfied expression in the opening.
+
+Use the approved broad golden smile language.
+
+BB appears delighted and slightly mischievous.
+
+The posture communicates confidence.
+
+The ticket is presented with purpose.
+
+The envelope remains physically accounted for.
+
+The room begins receiving a restrained increase in golden visual influence.
+
+Maintain the ordinary-world setting.
+
+Do not introduce the full surfing background.
+
+⸻
+
+R1 KEYFRAME 16 — f198 / 6.60s
+
+A second mystery
+
+The ticket begins behaving unexpectedly.
+
+Introduce a small change in the presentation.
+
+The glove starts relaxing around the edge.
+
+The ticket appears lighter.
+
+BB’s eyes follow it.
+
+The wrist adjusts.
+
+The magical highlight changes slightly.
+
+The body prepares to react.
+
+Create a visual question that motivates the upcoming transformation.
+
+Avoid prematurely showing the entire transformation.
+
+⸻
+
+R1 KEYFRAME 17 — f209 / 6.967s
+
+Transformation handoff
+
+Create a clean transition-ready final pose.
+
+Required elements:
+
+* BB remains recognisable and balanced.
+* Ticket is clearly visible.
+* The hand is preparing to release or has just begun releasing.
+* The ticket’s next movement direction is understandable.
+* The eyes follow the ticket.
+* The supporting envelope has a resolved position.
+* Adequate space exists for the future hovering ride.
+* The camera has pulled back sufficiently.
+* The room remains coherent.
+* Golden illumination prepares the next sequence.
+* The BiFu logo remains consistent.
+
+Do not show BB standing on the ticket.
+
+Do not introduce the surfing pose prematurely.
+
+The final composition must provide a natural starting point for Gate 06.
+
+⸻
+
+20 — Physical continuity of the envelope after extraction
+
+The envelope must remain accounted for.
+
+In the previous drawings, the envelope continues occupying a large area beneath the ticket.
+
+Prepare a believable solution for its eventual removal from the main composition.
+
+Preferred direction:
+
+* BB retains it in the supporting glove during the initial discovery.
+* The glove gradually lowers it as attention transfers to the ticket.
+* The envelope approaches a natural resting position or prepares to slip from the relaxed hand.
+* The following transformation sequence resolves its final movement.
+
+Do not make the envelope disappear between frames.
+
+Do not dissolve it without narrative justification.
+
+Do not leave it floating independently in the air.
+
+Keep the supporting arm comfortably positioned throughout.
+
+If a later release is planned, show its intended trajectory in a separate planning diagram.
+
+⸻
+
+21 — Visual connection to the wake-up scene
+
+The room introduced at the beginning must be reusable for the wake-up shot at approximately 36 seconds.
+
+Preserve all environmental components separately.
+
+Record:
+
+* Room layout.
+* Window position.
+* Sunlight direction.
+* Floor design.
+* Bed orientation.
+* Main furniture position.
+* Character scale.
+* Envelope design.
+* Background palette.
+* Ordinary-world shadow treatment.
+
+Prepare one simple continuity reference using the same environment with the dream-specific golden influences removed.
+
+This is an environment reference only.
+
+Do not produce the full wake-up animation.
+
+The intention is to create a satisfying future visual callback.
+
+When BB returns to reality, the audience should recognise the same ordinary world immediately.
+
+⸻
+
+22 — Animation preparedness
+
+Although Gate 05A-R1 delivers still artwork, construct the revised poses with future animation in mind.
+
+Every moving component must remain separately editable.
+
+Character controls
+
+BB_Master
+    Body
+    Body_Shading
+    Left_Horn
+    Right_Horn
+    Eyes
+        Left_Eye
+        Right_Eye
+        Left_Pupil
+        Right_Pupil
+        Left_Eyelid
+        Right_Eyelid
+    Mouth
+        Neutral
+        Concentration
+        Surprise
+        Disbelief
+        Smile
+        Gold_Grin
+    Supporting_Arm
+        Shoulder
+        Upper_Arm
+        Elbow
+        Forearm
+        Wrist
+        Glove
+    Active_Arm
+        Shoulder
+        Upper_Arm
+        Elbow
+        Forearm
+        Wrist
+        Glove
+    Legs
+        Left_Leg
+        Right_Leg
+        Left_Sneaker
+        Right_Sneaker
+    External_Sticker_Outline
+    Local_Reflected_Light
+
+Adapt the structure to the existing Gate 04B drawing pipeline.
+
+Preserve editable geometry and reusable controls.
+
+Avoid excessive decomposition that creates visible mechanical seams.
+
+Scene controls
+
+Scene_05A_R1
+    Room
+    Furniture
+    Directional_Light
+    Character
+    Envelope
+    Golden_Ticket
+    Hand_Occlusion_Masks
+    Contact_Shadows
+    Ticket_Illumination
+    Sparkle
+    Camera
+    BiFu_Logo
+
+Provide maintainable code and editable source components for subsequent animation passes.
+
+⸻
+
+23 — Additional required breakdown drawings
+
+The 17 primary keyframes are insufficient by themselves to demonstrate the most difficult contact transitions.
+
+Create supplementary interaction breakdowns.
+
+These are still drawings for future motion planning.
+
+Frame	Purpose
+f060	Free glove opens toward flap
+f070	Pinch establishes pressure
+f084	Flap begins releasing
+f096	Opening glove releases paper
+f108	First reaction develops
+f120	Glove transfers toward ticket
+f132	Ticket begins leaving envelope
+f144	Ticket nears complete extraction
+f156	Surprise settles into disbelief
+f168	Expression begins resolving
+f180	Smile reaches full development
+f204	Fingers begin magical release
+
+The revised production package should therefore contain:
+
+* 17 principal story keyframes.
+* 12 supplementary interaction and expression breakdowns.
+
+Total of 29 authored visual poses.
+
+The additional drawings must clarify genuine changes in physical contact and emotional acting.
+
+Do not manufacture them by blending neighbouring keyframes.
+
+⸻
+
+24 — Technical rendering requirements
+
+Maintain the established production specifications.
+
+Master canvas: 1920 × 1080
+Aspect ratio: 16:9
+Future animation rate: 30 fps
+Future opening duration: 7.000 seconds
+Future opening frames: 210
+Principal poses: 17
+Supplementary breakdowns: 12
+Clean artwork format: PNG
+Editable artwork: SVG or equivalent layered source
+Colour: Consistent sRGB workflow
+
+Use vector-based rendering where appropriate.
+
+Render at higher internal resolution when necessary to achieve clean native-resolution contours.
+
+Preserve the approved white sticker outline.
+
+Maintain consistent line weights across character poses.
+
+When the camera changes distance, keep the character’s outline behaviour visually consistent with the approved graphic language.
+
+Avoid:
+
+* Raster enlargement artefacts.
+* Blurred fingers.
+* Stair-stepped outlines.
+* Edge halos.
+* Pixel contamination.
+* Broken transparency.
+* Visible component seams.
+* Unintended clipping.
+* Excessively sharp artificial shadows.
+* Colour shifts between exports.
+
+⸻
+
+25 — Required production tools and pipeline
+
+Continue using the verified production workflow where suitable.
+
+Previous verified tools include:
+
+* Python for scene construction and pose management.
+* SVG for editable vector artwork.
+* Inkscape for rendering.
+* Pillow for contact sheets and diagnostic comparisons.
+* FFmpeg and FFprobe for subsequent video assembly and validation.
+
+Inspect the installed environment and use the tools actually available.
+
+Use the existing approved character assets and editable vector construction.
+
+Do not use flattened whole-character rotation as a substitute for drawing new poses.
+
+Do not use automatic image morphing.
+
+Do not rely on generative interpolation to produce glove anatomy.
+
+Do not use motion blur to conceal interaction defects.
+
+Do not introduce a complete new 3D production pipeline.
+
+Do not replace the official character with a generic recreation.
+
+The priority is controlled, reproducible, editable illustrated animation.
+
+⸻
+
+26 — Mandatory internal quality-control checks
+
+Complete these checks before returning the revised artwork.
+
+QC 01 — Character fidelity
+
+Compare the official sticker references, approved Gate 04B character and revised opening drawings.
+
+Inspect:
+
+* Head silhouette.
+* Horn construction.
+* Body geometry.
+* Arm attachment.
+* Limb thickness.
+* Glove size.
+* Leg construction.
+* Sneaker geometry.
+* Eye construction.
+* Gold mouth consistency.
+* White outline quality.
+
+Identify and correct unexplained deviations.
+
+QC 02 — Anatomical skeleton overlay
+
+Produce diagnostic overlays showing:
+
+* Shoulder origin.
+* Elbow position.
+* Wrist attachment.
+* Knee position.
+* Ankle position.
+* Foot contacts.
+* Approximate centre of gravity.
+
+These overlays are for review only.
+
+Ensure that BB’s underlying structure communicates a plausible pose.
+
+Look particularly for supporting arms emerging from the bottom of the body.
+
+QC 03 — Glove contact verification
+
+At enlarged resolution, inspect each important hand interaction.
+
+Confirm:
+
+* The correct glove gesture is used.
+* The thumb opposes the appropriate finger.
+* The paper is actually captured.
+* The ticket is actually held.
+* No unsupported floating object.
+* No disappearing finger.
+* No finger passing through paper.
+* No inappropriate pointing gesture.
+* No detached glove cuff.
+* No excessive wrist twist.
+
+QC 04 — Envelope fit test
+
+Create a transparent construction overlay demonstrating that the ticket fits within the closed envelope.
+
+Show:
+
+* Envelope interior boundary.
+* Ticket boundary.
+* Actual clearance.
+* Flap closure.
+* Extraction direction.
+
+Verify the dimensional relationship across the keyframes.
+
+QC 05 — Expression differentiation
+
+Display the facial drawings at a consistent scale with the props hidden.
+
+The following emotions should be recognisably different:
+
+* Confidence.
+* Curiosity.
+* Suspicion.
+* Concentration.
+* Surprise.
+* Disbelief.
+* Delight.
+* Satisfaction.
+
+If the emotional differences disappear when props are hidden, improve the relevant drawings.
+
+QC 06 — Gaze verification
+
+Show a diagnostic version with gaze lines directed toward the intended targets.
+
+Confirm that BB appears to be looking at the correct object throughout the discovery.
+
+QC 07 — Silhouette verification
+
+Convert the principal poses into solid silhouettes against a neutral background.
+
+Confirm the following actions remain identifiable:
+
+* Walking.
+* Carrying.
+* Inspecting.
+* Pinching.
+* Pulling.
+* Extracting.
+* Presenting.
+* Preparing to release.
+
+QC 08 — Lighting isolation
+
+Render the hero reveal using:
+
+1. Base artwork only.
+2. Ordinary-world lighting.
+3. Golden reflected illumination.
+4. Combined final lighting.
+5. Final lighting with sparkle.
+
+Confirm every lighting layer has a specific visible purpose.
+
+QC 09 — Mobile-size inspection
+
+Inspect the revised artwork at:
+
+* 1920 × 1080.
+* 960 × 540.
+* 480 × 270.
+* 390 × 219.
+
+At phone size, confirm:
+
+* BB remains recognisable.
+* Eye direction remains understandable.
+* The glove gesture remains legible.
+* The envelope remains identifiable.
+* The first glint is visible.
+* LUXE PASS is readable.
+* The logo remains clear.
+* The emotional reaction is apparent.
+
+QC 10 — Narrative comprehension
+
+Arrange all principal poses in chronological order without descriptive captions.
+
+Evaluate whether the viewer can understand the opening independently.
+
+The visual sequence should communicate the complete discovery.
+
+Improve any pose that requires written explanation to make sense.
+
+QC 11 — Camera continuity
+
+Review the sequence as a continuous camera trajectory.
+
+Identify:
+
+* Unintentional scale jumps.
+* Inconsistent eye lines.
+* Sudden changes in environment perspective.
+* Incorrect screen direction.
+* Object placement discontinuities.
+* Cropped horns.
+* Cropped glove interaction.
+* Unmotivated repositioning.
+
+Correct these during the keyframe stage.
+
+QC 12 — Before-and-after comparison
+
+Place every original Gate 05A principal frame beside its revised Gate 05A-R1 counterpart.
+
+Maintain matching preview dimensions.
+
+Do not hide previous defects through different presentation scales.
+
+The improvements must be visibly demonstrable.
+
+⸻
+
+27 — Mandatory rejection criteria
+
+Reject and revise internally if any of the following remains.
+
+Anatomy
+
+* Supporting arm emerging from the underside of BB.
+* Excessively long arms.
+* Unnaturally thin legs.
+* Mechanically straight standing posture.
+* Gloves disproportionately small.
+* Sharp mechanical elbows.
+* Floating joints.
+* Inconsistent horn proportions.
+* Unrecognisable official character silhouette.
+
+Interaction
+
+* Pointing glove used to grip paper.
+* Pointing glove used to extract the ticket.
+* Fingers failing to capture the flap.
+* Ticket resting against an unsupported open hand.
+* Paper penetrating fingers.
+* Envelope changing physical dimensions.
+* Ticket appearing outside the envelope without extraction.
+* Envelope disappearing between poses.
+* Incorrect wrist orientation.
+
+Expression
+
+* Repeated neutral expression throughout discovery.
+* Surprise introduced before the gold appears.
+* Eyes focused away from the action.
+* Unnatural pupil direction.
+* Unreadable mouth construction.
+* Weak emotional development.
+* Generic cartoon replacement expressions.
+
+Environment
+
+* Empty room without recognisable personality.
+* Unmotivated window placement.
+* Random decorative clutter.
+* Photorealistic elements.
+* Inconsistent room perspective.
+* Missing floor contact.
+* Competing background elements.
+* No environmental continuity for the wake-up sequence.
+
+Lighting
+
+* Magical lighting indistinguishable from ordinary lighting.
+* Tiny, barely visible gold dash.
+* No reflected light from the ticket.
+* White gloves turning entirely yellow.
+* BB’s body turning grey or brown.
+* Excessive glow.
+* Washed-out ticket lettering.
+* Fake cinematic lens effects.
+* Inconsistent direction of illumination.
+
+Camera and composition
+
+* Identical wide framing across all 17 drawings.
+* Large purposeless empty regions.
+* Poor mobile readability.
+* Ticket too small to read.
+* Face obscured during the reveal.
+* Important interaction cropped.
+* Logo moved or resized unintentionally.
+* Unclear transition into the subsequent scene.
+
+⸻
+
+28 — Required Gate 05A-R1 deliverables
+
+Deliver all completed review materials directly in the chat.
+
+Deliverable 01 — Revised opening storyboard
+
+BiFu-Fix13-Gate05A-R1-Storyboard.pdf
+
+Include all 17 principal keyframes.
+
+Each entry must show:
+
+* Full-resolution artwork.
+* Frame number.
+* Intended timestamp.
+* Character emotion.
+* Action.
+* Camera direction.
+* Specific improvement from Gate 05A.
+
+Deliverable 02 — Revised chronological contact sheet
+
+BiFu-Fix13-Gate05A-R1-Contact-Sheet.jpg
+
+Include all 17 principal drawings in chronological order.
+
+Use large, readable previews.
+
+Deliverable 03 — Original versus revised comparison
+
+BiFu-Fix13-Gate05A-vs-R1-Comparison.pdf
+
+For every principal frame, show:
+
+* Previous Gate 05A.
+* Revised Gate 05A-R1.
+* A concise description of the correction.
+
+Prioritise visual evidence.
+
+Deliverable 04 — All 29 clean drawings
+
+BiFu-Fix13-Gate05A-R1-29-Drawings.zip
+
+Include:
+
+* 17 principal full-resolution PNG drawings.
+* 12 supplementary full-resolution PNG breakdowns.
+
+No review overlays on clean artwork.
+
+Deliverable 05 — Eight separate hero previews
+
+Deliver these individually for immediate inspection.
+
+R1-01-Entrance.png
+R1-02-Curiosity.png
+R1-03-Precision-Pinch.png
+R1-04-Envelope-Release.png
+R1-05-Golden-Glint.png
+R1-06-Luxe-Pass-Hero.png
+R1-07-Gold-Smile.png
+R1-08-Transition-Ready.png
+
+Deliverable 06 — Official anatomical comparison
+
+BiFu-Fix13-Gate05A-R1-Character-Fidelity.pdf
+
+Include:
+
+* Actual official sticker references.
+* Approved Gate 04B reference.
+* Previous Gate 05A artwork.
+* Revised Gate 05A-R1 artwork.
+* Proportion comparison.
+* Construction overlays.
+
+Deliverable 07 — Dedicated glove studies
+
+BiFu-Fix13-Gate05A-R1-Glove-Library.png
+
+Show all 12 purpose-built glove drawings.
+
+Label each gesture clearly.
+
+Deliverable 08 — Hand-to-object interaction proof
+
+BiFu-Fix13-Gate05A-R1-Contact-Mechanics.pdf
+
+Include enlarged crops showing the envelope and ticket interactions, correct occlusion and grip changes.
+
+Deliverable 09 — Expression study
+
+BiFu-Fix13-Gate05A-R1-Expression-Study.png
+
+Show all 10 revised facial expressions at identical presentation scale.
+
+Include the relevant official reaction references.
+
+Deliverable 10 — Environment redevelopment
+
+BiFu-Fix13-Gate05A-R1-Environment.jpg
+
+Compare:
+
+* Previous Environment A.
+* Revised warm cream room.
+* Revised room with directional sunlight.
+* Ordinary-world continuity reference for the wake-up scene.
+
+Deliverable 11 — Lighting comparison
+
+BiFu-Fix13-Gate05A-R1-Lighting-Comparison.jpg
+
+Include:
+
+* Previous Gate 05A Version C.
+* R1-A.
+* R1-B.
+* R1-C.
+
+Use identical character and camera geometry for the three revised treatments.
+
+Include enlarged crops of the face, gloves, envelope interior and golden ticket.
+
+Deliverable 12 — Camera direction sheet
+
+BiFu-Fix13-Gate05A-R1-Camera-Progression.pdf
+
+Show the intended progression from entrance to intimate discovery and final transformation preparation.
+
+Deliverable 13 — Gate 06 continuity planning
+
+BiFu-Fix13-Gate05A-R1-Transition-Continuity.jpg
+
+Show:
+
+* Revised f209.
+* Planned hover orientation.
+* Existing approved surfing posture.
+
+This is a visual continuity reference.
+
+Do not render the mounting animation.
+
+Deliverable 14 — Editable production source
+
+BiFu-Fix13-Gate05A-R1-Editable-Source.zip
+
+Include:
+
+* Updated drawing scripts.
+* Editable artwork.
+* Character construction.
+* Purpose-built glove library.
+* Facial expressions.
+* Envelope components.
+* Ticket artwork.
+* Lighting masks.
+* Environmental layers.
+* Camera data.
+* Pose definitions.
+* Reference asset manifest.
+* Render commands.
+* Dependencies.
+* Reproduction instructions.
+
+Deliverable 15 — Production and QC report
+
+BiFu-Fix13-Gate05A-R1-Production-QC.md
+
+Document:
+
+* Repository files actually inspected.
+* Official assets actually used.
+* Exact source frames studied.
+* Tools actually executed.
+* Components reconstructed.
+* Corrections performed.
+* Measured proportions.
+* Remaining limitations.
+* Mobile readability findings.
+* Recommended lighting treatment.
+* Recommended camera progression.
+* Any unresolved technical issues.
+
+Do not invent measurements.
+
+Do not present planned work as completed work.
+
+Do not make claims about animation smoothness, frame continuity or motion quality based solely on the still drawings.
+
+⸻
+
+29 — Production priority
+
+If production time or available resources become constrained, preserve the following order of importance.
+
+Priority	Correction
+P0	Official BB identity and anatomy
+P0	Correct glove gestures and physical contact
+P0	Convincing envelope opening and ticket extraction
+P0	Expression and emotional storytelling
+P0	Hero golden ticket reveal
+P1	Lighting and local gold reflection
+P1	Camera framing and composition
+P1	Room design and environmental continuity
+P1	Transition preparation
+P2	Additional decorative polish
+P2	Presentation formatting
+
+Do not spend disproportionate production effort on decorative review documents while the actual character artwork remains unresolved.
+
+Complete the artwork first.
+
+The evidence package should demonstrate the quality of that work.
+
+⸻
+
+30 — Final acceptance standard
+
+The revised opening must feel like a professionally directed animated character sequence.
+
+BB should feel alive before any animation is applied.
+
+His posture should communicate weight.
+
+His gloves should communicate touch.
+
+His eyes should communicate attention.
+
+His mouth should communicate emotion.
+
+The envelope should feel like a physical paper object.
+
+The golden ticket should feel valuable and extraordinary.
+
+The room should feel like somewhere BB actually lives.
+
+The lighting should establish atmosphere and reinforce the narrative.
+
+The camera should direct the viewer toward the important action.
+
+The final discovery should create an emotional reason to continue watching.
+
+Every major improvement must be demonstrated through the actual revised artwork.
+
+The revised opening should match or exceed the visual quality established in the approved Gate 04B surfing test.
+
+The visual relationship between the opening and surfing sequence must be immediately recognisable.
+
+⸻
+
+31 — Final execution instruction
+
+Proceed directly with Gate 05A-R1.
+
+Recover the existing editable source.
+
+Inspect the official BB animated sticker library.
+
+Reconstruct the character anatomy.
+
+Rebuild the glove and hand interaction library.
+
+Correct the envelope construction.
+
+Rebuild the golden ticket reveal.
+
+Develop the warm illustrated room.
+
+Improve the directional lighting.
+
+Establish the golden reflected illumination.
+
+Rework the camera progression.
+
+Author the 17 principal keyframes.
+
+Author the 12 supplementary interaction breakdowns.
+
+Validate the revised artwork.
+
+Compare every principal pose with the previous version.
+
+Deliver the actual revised images, evidence package and editable production source.
+
+Do not return a written plan in place of artwork.
+
+Do not return superficial variations of the rejected frames.
+
+Do not automatically approve the revision.
+
+Do not generate the entire film.
+
+Do not reopen the approved surfing master.
+
+Do not begin Gate 05B animation.
+
+Complete Gate 05A-R1 and stop for JT’s visual review and approval.
+
+⸻
+
+My personal recommendation, JT
+
+When El delivers this revision, there are five frames I want us to inspect particularly closely.
+
+Frame	What will determine approval
+f000	Does the opening immediately look premium and engaging?
+f066	Is BB genuinely pinching the envelope?
+f102	Does the golden discovery feel magical?
+f150	Is the ticket reveal strong enough to be a promotional poster?
+f186	Does BB’s expression make us feel his excitement?
+
+If these five frames are excellent and the remaining poses maintain continuity, we’ll have a much stronger foundation for animation.
+
+I’m especially interested in f102 and f150. Those two moments should establish the emotional and visual identity of the entire film. 👀
