@@ -1,0 +1,21 @@
+BiFu FIX13 — FULL-FILM DURATION CORRECTION (governing addendum)
+Gate 03B motion spec is UNCHANGED: revise first 2s surfing test only, stop for JT approval.
+What this corrects: the critic prompt's later film plan ends at 12s (0-2 enter, 2-4 open, 4-5.5 reveal, 5.5-7 transform, 7-8 mount, 8-12 surf).
+12s is BELOW the contest minimum. Contest rule: 30s-3min including credits. JT's approved Wonka storyboard is ~45s and includes breakout, funny-wealth and wake-up scenes the 12s plan omits. Do NOT lock 12s as the full film.
+
+CORRECTED FULL-FILM MAP — 45s, illustrated sticker direction throughout
+0-4s   Scene 1 Ticket: BB enters with plain package/envelope, slow peel/open with white gloves, golden LUXE PASS glints inside, light spills on face.
+4-7s   Reveal: eyes/expression reaction (official sticker acting), hold on LUXE PASS lettering readable, one golden chime only.
+7-10s  Transform + mount: ticket becomes hovering ride, BB mounts, compresses into Gate 02B surfing stance, grip anchor planted.
+10-18s Surf performance: Gate 03 reference performance (point -> sweep -> palm-down cruise hold -> return point) extended with cruise variations, whole-body acting, layered speed graphics. This is where Gate 03B proof applies.
+18-26s Breakout: grey chained BB vs gold BB, Luxe Pass breaks gold BB free, chains snap into confetti. Rich and free, dream logic clear.
+26-36s Funny wealth: absurd escalation gag (helicopter/yacht/limo energy in sticker style), caption beat "Money won't change me" -> BB changed completely. One gag, escalated cleanly, no clutter.
+36-43s Wake up: snap to plain room, ticket is just paper, stagger/wobble, small gold smile. Dream was good. Record-scratch into soft close.
+43-45s End card: BB Boy / The Luxe Life + BiFu logo. Hold readable, no final chime spam.
+
+GUARDRAILS (unchanged)
+BB Boy on-model every scene, official sticker construction; BiFu logo top-left throughout; never imply BiFu makes anyone rich (dream/fantasy framing); licensed/original music only; subtitles where captions carry the joke.
+Submission: publish publicly, reply under official X post with link + one-liner, registration form, hashtags #BiFu #BiFuAICreativeVideoContest #BBBoyLuxeLife. Deadline Dec 26, 2026 16:59 WAT; target publish Dec 24-25 for reach window.
+
+SEQUENCE
+Gate 03B (2s test) -> JT approval -> extend surf to full segment -> scenes 1/3/5/6 in sticker style, one gate at a time, JT approves each. No full-film render until surf motion passes.
