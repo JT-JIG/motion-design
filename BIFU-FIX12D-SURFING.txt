@@ -1,0 +1,17 @@
+BiFu FIX 12D — Golden Ticket Surfing Rebuild (JT critique Dec 19, governing)
+Reference: relaxed confident surfing. Low crouch, one hand grips ticket, other balances then playful point. Preserve BB identity, LUXE PASS, golden-hour, BiFu logo. No yellow bg/cartoon graphics.
+Ref beats: 0-0.5 low crouch hand up; 1-2 free arm side/back; 3-5.4 raised hand lean; 5.4-5.8 transition; 5.8-7.4 sustained surf; 7.5-7.9 arm arc point up; 8-10.8 confident hold.
+Posture: feet diagonal front/rear, front foot 25-35deg, rear 10-20deg, knees asymmetric bent, CoG down 20-30%, feet planted, ankle bank. Body lean fwd 15-25deg, rotate to travel, side lean to grip, asymmetrical silhouette, no stretch.
+Grip mandatory: left hand (viewer right) palm on ticket, fingers curl edge, thumb wrap, glove compression, contact shadow, ticket-local IK target, same spot through bank/accel, no arm stretch.
+Free arm: A cruise extended back elbow bent wrist relaxed; B arc up shoulder>elbow>wrist, index point, playful tilt; C relax sweep back overshoot settle. No waving/robotic/symmetric.
+Ticket physics: nose pitch 5-10, takeoff 10-16, bank 6-12 max15-20, yaw10-25, body delay2-4f, wrist2-3f, vertical2-4% height, glide2.5-3.5s. Dip under weight, recover, lift nose, accel, bank curve, glide. No sine bob.
+Body response accel/bank/rise/level with knee compression, counterbalance, follow-through. Not rigid parent.
+Sequence 12s30fps: 0-5.5 discovery; 5.5-6.5 prep release hover lean; 6.5-7.4 mount dip transfer no clip; 7.4-8.1 crouch grip free arm back gold buildup; 8.1-8.9 takeoff track particle trail; 8.9-10 hero glide ref5.8-7.4; 10-10.6 point gesture; 10.6-11.5 hero hold alive; 11.5-12 final bank widen horizon.
+Camera 35-50mm, 3/4 front-side 25-40deg off axis, slightly elevated, tracking inertia, DoF, motion blur, BB right of centre, full silhouette, parallax layers, no shake/zoom/orbit excess.
+Face curiosity>concentration>excitement>confidence>playful, smile/eye/blink thickness preserved.
+Lighting satin black, gold rim, lavender reflections, no grey washout ~10s, metallic gold ticket embossed, contact shadows, haze, stable exposure. Fix feet white blobs, mirrored ticket text, static face from 12C.
+FX fine gold particles from trailing edge velocity, light streaks, glints, no neon/fireworks. Sound metallic activation, compression, swell, airy rush, bank whoosh, chime point, resolution, no buzz/beeps.
+Tech genuine 3D, foot/hand local targets, IK pole targets, CoG, spline flight, quaternion, damped secondary, PBR, perspective track, AA/motion blur, deterministic editable, no 2D cutout.
+GATES: 01 four pose stills + ref side-by-side APPROVE POSE FIRST; 02 motion 7.4-12 normal+half+side+hand/feet closeups+comparison; 03 final 1920x1080/30/12s H264 clean audio source+settings.
+Reject upright, both arms free, grip disconnect, penetration, shoe slide/clip, stretch, rigid, mechanical bob, grey body, frontal camera, disappearing bg, no momentum, proportion loss, 2D cutout.
+Use actual contest pack assets in repo: bifu-key-assets.zip + contest pack parts rejoined.
