@@ -1,0 +1,1389 @@
+I’d move forward with Gate 05B — Final Opening Polish + Gate 06 Transition Preparation. We should also allow the remaining scenes to progress through their existing preparation stages while the opening is being corrected.
+
+Copy and send this to Codex/El.
+
+⸻
+
+BIFU — FIX13 / GATE 05B
+
+Final opening animation polish, character mechanics, lighting and transition preparation
+
+You are continuing the existing BiFu animated promotional film.
+
+Pull the latest project state from the BiFu repository before executing. Read the existing production instructions, approval records, reference materials, editable source files, animation specifications, previous QC reports and remaining film roadmap.
+
+Review the latest seven-second Gate 05 opening at normal speed, half speed and frame by frame before making changes.
+
+The latest opening is approximately 75–80% of the way to the intended production quality. The existing creative direction is working. This revision must concentrate on animation craftsmanship, anatomical continuity, character acting, environmental lighting and the narrative transition into the following sequence.
+
+Preserve everything that has already been successfully established.
+
+Do not restart the project. Do not replace the approved visual identity. Do not introduce an alternative animation style.
+
+⸻
+
+01. Production scope and approval protection
+
+The following approval states must be respected.
+
+Production element	Status
+Official BB Boy character identity	Locked
+Official animated sticker direction	Locked
+Gate 04B surfing animation	Approved and protected
+Gate 05 opening composition	Preserve
+Gate 05 opening animation	Requires polish
+Gate 05B corrected opening	Current production task
+Gate 06 ticket transformation and mounting	Prepare for subsequent approval
+Remaining film sections	Continue authorised preparation
+Full film assembly	Pending individual approvals
+
+This seven-second opening is one section of a larger film.
+
+Maintain awareness of the complete narrative.
+
+Time	Sequence
+00–07s	Bedroom, mysterious envelope and LUXE PASS discovery
+07–10s	Ticket transformation and BB mounting
+10–18s	Approved ticket surfing sequence and its continuation
+18–26s	Breakout sequence
+26–36s	Funny wealth and fantasy sequence
+36–43s	Return to reality and bedroom wake-up
+43–45s	Final brand payoff
+
+Verify these timings against the latest controlling project documents before implementation. Preserve any subsequently approved adjustments.
+
+The bedroom established here must remain available as the continuity reference for the eventual wake-up scene.
+
+⸻
+
+02. Primary creative objective
+
+The opening must communicate a complete miniature story through physical acting.
+
+BB enters carrying an ordinary-looking envelope.
+
+He becomes curious.
+
+He struggles slightly with the flap.
+
+He discovers something unusual inside.
+
+He extracts a beautiful golden LUXE PASS.
+
+He recognises that the ticket is special.
+
+His expression changes from curiosity to satisfaction.
+
+The ticket begins behaving independently.
+
+BB releases it.
+
+The ticket begins lifting, establishing the next sequence.
+
+Every action must have a clear physical cause and a readable reaction.
+
+The audience should understand the situation with the audio completely muted.
+
+The desired animation quality should resemble a professionally directed official BB Boy animated sticker expanded into a cinematic commercial sequence.
+
+The animation should feel playful, confident, economical, expressive and deliberately authored.
+
+⸻
+
+03. Mandatory source material inspection
+
+Before changing any animation, locate and inspect the actual project assets.
+
+Include the following where available.
+
+* Latest Gate 05 opening editable source.
+* Latest seven-second opening render.
+* Latest fourteen-second half-speed render.
+* Gate 05A-R2 approved seven-pose source.
+* Previous arm diagnostics.
+* Gate 05 opening QC report.
+* Gate 04B approved surfing source.
+* Official BB Boy animated WebP sticker collection.
+* Original yellow action and movement references.
+* Official BiFu logo.
+* Approved LUXE PASS artwork.
+* Existing bedroom illustration.
+* Existing Gate 06 mounting pose board.
+* Remaining scene boards and production roadmap.
+
+Decode the animated sticker files into their individual source frames while retaining their original frame durations.
+
+Pay particular attention to the following official assets.
+
+Sticker	Intended use
+#104	Confident expression, pointing, riding attitude and body balance
+#93	Arm articulation, glove anatomy and expressive reaching
+#98	Compression, weight transfer, landing and recovery
+#99	Eye acting, blink timing, facial reaction and gold grin
+
+Search the remaining official sticker collection for additional useful acting references involving walking, surprise, excitement, holding objects, pulling, opening, anticipation and floating.
+
+Use the best relevant source material available.
+
+Do not force an unrelated sticker pose into a movement simply because it is available.
+
+Where no matching official pose exists, author the necessary transitional drawings using the established official proportions and construction.
+
+Do not claim that a newly authored drawing is an original official sticker frame.
+
+⸻
+
+04. Highest-priority correction — Arm continuity
+
+This is the most important correction in Gate 05B.
+
+The current opening contains a visible anatomical continuity problem during the opening of the envelope.
+
+Around 3.20–3.60 seconds, the forearm appears to disappear behind the envelope flap. The glove consequently reads as detached. A black section subsequently appears inside or across the envelope opening, creating the impression of an additional limb or broken arm.
+
+This must be corrected at the underlying animation and compositing level.
+
+Do not conceal the defect with lighting, motion blur, faster playback, additional particles or a tighter camera crop.
+
+4.1 Establish permanent limb ownership
+
+BB must have exactly two arms throughout the entire sequence.
+
+For implementation purposes, name them according to their screen function.
+
+Arm A — Supporting arm
+
+The supporting arm holds and stabilises the envelope.
+
+Its responsibilities are to:
+
+* Maintain a believable shoulder connection.
+* Support the lower or side edge of the envelope.
+* Respond to changes in envelope weight.
+* Stabilise the envelope during flap opening.
+* Counterbalance the extraction force.
+* Lower naturally after the ticket emerges.
+* Maintain ownership of the envelope throughout the release.
+
+Arm B — Manipulating arm
+
+The manipulating arm performs the following continuous action.
+
+* Rest against the envelope.
+* Reposition towards the flap.
+* Pinch the flap.
+* Lift the flap.
+* Clear the envelope opening.
+* Reorient the wrist.
+* Establish contact with the ticket.
+* Grip the ticket.
+* Extract the ticket.
+* Present the ticket.
+* Respond to the ticket’s independent movement.
+* Release the ticket.
+
+There must never be an unexplained hand exchange between these roles.
+
+Never duplicate a glove to complete a transition.
+
+Never leave an obsolete arm drawing visible underneath its replacement.
+
+4.2 Reconstruct the arm mechanically
+
+For both arms, maintain explicit control over:
+
+* Shoulder attachment.
+* Upper-arm direction.
+* Elbow position.
+* Forearm direction.
+* Wrist orientation.
+* Glove attachment.
+* Finger contact.
+* Object contact.
+* Occlusion boundaries.
+
+Every visible glove must have a mechanically understandable connection to its corresponding shoulder, even during partial occlusion.
+
+Use a simple underlying skeleton or equivalent control structure to verify continuity.
+
+The final visible artwork must retain the official elastic cartoon construction.
+
+Avoid excessive noodle-like curvature.
+
+Avoid circular loops appearing between BB’s head and the envelope.
+
+Avoid collapsing the elbow into a sharp corner.
+
+Avoid stretching the arm to compensate for an incorrectly positioned glove.
+
+If a hand cannot reach its target naturally, adjust the shoulder, body lean, envelope position or elbow arc first.
+
+4.3 Correct the envelope layer ordering
+
+Create separate controllable layers for:
+
+1. Envelope rear surface.
+2. Envelope interior.
+3. Ticket inside the envelope.
+4. Rear flap.
+5. Character elements behind the envelope.
+6. Envelope front surface.
+7. Front-facing arm sections.
+8. Visible glove sections.
+9. Finger sections gripping the ticket.
+10. Contact shadows.
+11. Internal gold illumination.
+
+Maintain physically coherent occlusion throughout the movement.
+
+When the glove overlaps the flap, ensure the wrist connects correctly to the exposed forearm.
+
+When part of the arm passes behind the flap, the hidden portion must remain structurally continuous in the underlying animation.
+
+The arm must never become a black triangular shape lodged inside the envelope.
+
+The envelope must never appear to swallow BB’s forearm.
+
+4.4 Mandatory diagnostic review
+
+Inspect every individual frame between frames 060 and 150.
+
+Pay particular attention to frames 090–120.
+
+Produce a separate diagnostic export showing:
+
+* Both shoulder points.
+* Both elbow points.
+* Both wrist points.
+* Glove centres.
+* Contact points.
+* Colour-coded arm paths.
+* Envelope occlusion boundaries.
+
+Also produce an isolated character-and-envelope export with environmental layers disabled.
+
+These diagnostics are review materials only. They must never appear in the production animation.
+
+⸻
+
+05. Detailed seven-second animation direction
+
+Maintain exactly:
+
+* 1920 × 1080 resolution.
+* 30 frames per second.
+* 210 output frames.
+* 7.000-second duration.
+* Existing aspect ratio.
+* Existing approved opening composition.
+
+Treat the following frame ranges as production direction. Preserve the seven established pose landmarks wherever compatible with the corrections.
+
+A. Frames 000–045 — Walking and establishing the bedroom
+
+0.00–1.50 seconds
+
+BB is already naturally engaged in carrying the envelope.
+
+The audience should immediately recognise the character, environment and object of interest.
+
+Improve the existing walking animation.
+
+Foot mechanics
+
+Each step should contain a readable progression through:
+
+1. Initial foot contact.
+2. Weight acceptance.
+3. Supporting-leg compression.
+4. Passing position.
+5. Upward recovery.
+6. Toe-off.
+7. Forward swing.
+8. Next contact.
+
+The planted foot must remain anchored to its world-space floor position until it begins lifting.
+
+Remove any visible skating, sliding or floating.
+
+The soles of the sneakers must correspond to the perspective of the floor.
+
+Do not allow the sneakers to change design or volume between steps.
+
+Body mechanics
+
+The body must participate in every step.
+
+Introduce restrained vertical displacement, approximately 1–2% of BB’s visible height as an initial target.
+
+Introduce subtle lateral weight transfer towards the supporting leg.
+
+Allow the torso to compress slightly during foot contact.
+
+Allow the body to recover during the passing position.
+
+The head should follow the torso with a small amount of controlled overlap.
+
+The horns must retain their official construction.
+
+Avoid independent horn bouncing or soft rubber deformation.
+
+Envelope movement
+
+The envelope must respond to the walk.
+
+Give it a small vertical delay relative to the torso.
+
+Allow a restrained rotational response of approximately one or two degrees where appropriate.
+
+Maintain a believable grip throughout.
+
+The envelope should feel lightweight but physically present.
+
+Avoid an independent bouncing loop.
+
+Facial acting
+
+Keep BB’s relaxed, slightly confident expression.
+
+His gaze should acknowledge the envelope.
+
+Avoid excessive blinking.
+
+Avoid introducing exaggerated surprise before anything unusual has happened.
+
+⸻
+
+B. Frames 045–066 — Stopping and becoming curious
+
+1.50–2.20 seconds
+
+The final step should settle into a stable stance.
+
+The front foot plants.
+
+The supporting leg accepts the remaining weight.
+
+The body continues slightly forward before settling.
+
+The envelope follows with a small delay.
+
+The head lowers towards the flap.
+
+BB’s eyes move first.
+
+The head follows approximately two to three frames later.
+
+His small gold smile transitions into a concentrated expression.
+
+The manipulating glove begins moving towards the flap in a continuous curved trajectory.
+
+Preserve the existing frame 066 pinch landmark.
+
+By this moment, the viewer should clearly understand that BB intends to open the envelope.
+
+⸻
+
+C. Frames 066–090 — Pinching and lifting the flap
+
+2.20–3.00 seconds
+
+Introduce a small amount of believable resistance.
+
+The fingertips make contact.
+
+The glove compresses slightly around the flap.
+
+The wrist rotates.
+
+The elbow moves outward just enough to accommodate the opening movement.
+
+The supporting hand steadies the envelope.
+
+The envelope reacts subtly to the applied force.
+
+The flap must rotate around its actual fold line.
+
+Its edges must retain their construction and thickness.
+
+Avoid dissolving the flap into a different shape.
+
+Avoid opening the entire envelope through uniform scaling.
+
+BB should lean slightly towards the object.
+
+Maintain readable negative space between his hands, face and envelope.
+
+The flap opening should accelerate gently once the initial resistance has been overcome.
+
+⸻
+
+D. Frames 090–108 — Discovery and first golden light
+
+3.00–3.60 seconds
+
+This is the most technically sensitive section.
+
+Rebuild the intermediate drawings if necessary.
+
+The manipulating glove completes the flap-opening action.
+
+The wrist clears the flap through a natural arc.
+
+The elbow remains structurally connected.
+
+The glove begins releasing the flap as the opening becomes visible.
+
+The editorial purpose of this moment is the discovery of something unusual.
+
+Preserve the frame 102 glint and close-up landmark.
+
+Gold light behaviour
+
+Begin with a narrow warm reflection from inside the envelope.
+
+The light should originate from the exposed gold ticket.
+
+Increase the illumination progressively as the opening widens.
+
+Allow a small amount of reflected gold to appear on:
+
+* The interior paper.
+* The underside of the flap.
+* The nearest glove.
+* The underside of BB’s face.
+* The closest edge of the envelope.
+
+The illumination must respect distance and occlusion.
+
+Do not illuminate the entire room.
+
+Do not create a large circular glow.
+
+Do not introduce an overwhelming bloom effect.
+
+Facial response
+
+BB notices the reflection.
+
+His pupils redirect towards the opening.
+
+His eyelids lift.
+
+His expression changes from concentration to curiosity.
+
+Allow a tiny moment of recognition before he reaches for the ticket.
+
+The reaction should remain grounded in the official sticker language.
+
+⸻
+
+E. Frames 108–126 — Reaching and establishing the ticket grip
+
+3.60–4.20 seconds
+
+The manipulating hand must move from the flap to the ticket through a clearly readable physical action.
+
+The glove releases its original contact.
+
+The wrist turns naturally.
+
+The fingers separate enough to establish a new grip.
+
+The thumb and opposing finger approach the exposed edge of the ticket.
+
+The glove makes contact.
+
+The fingers close.
+
+The wrist settles.
+
+Preserve the frame 126 grip landmark.
+
+The ticket must remain inside the envelope until the grip has been visually established.
+
+Do not allow the character to begin extracting the ticket before the glove touches it.
+
+Do not allow the ticket to teleport from the envelope into the hand.
+
+Avoid rapid, unmotivated finger changes.
+
+Keep the supporting arm stable.
+
+⸻
+
+F. Frames 126–150 — Ticket extraction
+
+4.20–5.00 seconds
+
+The extraction must communicate anticipation, physical resistance and release.
+
+First phase
+
+BB applies a small upward and outward pulling force.
+
+The envelope shifts slightly in the opposite direction.
+
+The supporting hand counters the pull.
+
+The ticket begins emerging.
+
+The torso leans back very slightly.
+
+Second phase
+
+The ticket becomes increasingly visible.
+
+Preserve the existing frame 138 partial extraction landmark.
+
+Maintain accurate occlusion between the ticket and the envelope opening.
+
+The exposed ticket surface should gain illumination as it enters the room’s light.
+
+Final phase
+
+Once the lower edge clears the opening, the resistance disappears.
+
+Allow a small controlled overshoot in the extracting hand.
+
+The envelope settles downwards.
+
+The wrist corrects its presentation angle.
+
+The ticket reaches the existing frame 150 reveal pose.
+
+The entire LUXE PASS inscription must be legible.
+
+Do not change the ticket’s proportions, typography, ornamental borders, cut-outs or approved design.
+
+The ticket should feel like a premium illustrated gold object with convincing material response.
+
+⸻
+
+G. Frames 150–186 — Recognition and satisfaction
+
+5.00–6.20 seconds
+
+This is the emotional payoff of the opening.
+
+Protect the existing successful facial reaction.
+
+BB holds the ticket where the audience can read it comfortably.
+
+His eyes inspect the ticket.
+
+His expression transitions through:
+
+1. Initial surprise.
+2. Recognition.
+3. Satisfaction.
+4. Confident amusement.
+
+Use the official #99 reaction timing as the principal reference.
+
+Allow the facial features to change in a deliberate sequence.
+
+The pupils should settle before the complete smile appears.
+
+The eyelids should gradually return towards BB’s characteristic confident expression.
+
+The gold grin should develop naturally.
+
+Preserve the frame 186 confident grin landmark.
+
+Avoid applying a generic smiling-face animation.
+
+Avoid excessive mouth stretching.
+
+Avoid continuously scaling the eyes.
+
+Avoid introducing artificial cheek deformation.
+
+Secondary acting
+
+The supporting hand lowers the envelope slightly.
+
+The shoulders relax.
+
+The torso returns towards a comfortable position.
+
+The ticket settles after extraction.
+
+Allow the audience enough time to appreciate the discovery.
+
+The composition should have a clear visual hierarchy.
+
+1. BB’s expression.
+2. The LUXE PASS.
+3. The envelope.
+4. The environment.
+
+⸻
+
+H. Frames 186–209 — The ticket comes alive
+
+6.20–7.00 seconds
+
+This section needs a stronger narrative connection to Gate 06.
+
+The ticket must communicate the beginning of an extraordinary event.
+
+Use restrained animation.
+
+Frames 186–192
+
+BB enjoys the discovery.
+
+The ticket remains securely held.
+
+Introduce a thin travelling gold reflection across the ticket’s surface.
+
+The reflection should follow the material perspective.
+
+Avoid covering the LUXE PASS lettering.
+
+Frames 193–198
+
+The ticket begins exerting a subtle upward force.
+
+Introduce a small change in its angle.
+
+The wrist follows the force.
+
+The elbow adjusts naturally.
+
+BB’s pupils begin tracking the movement.
+
+The supporting hand remains responsible for the envelope.
+
+Frames 199–204
+
+Increase the upward tendency slightly.
+
+The fingertips begin loosening.
+
+The thumb releases gradually.
+
+The wrist follows the ticket briefly.
+
+BB’s expression shifts from complete satisfaction towards intrigued confidence.
+
+Keep the movement restrained enough to preserve the approved continuity.
+
+Frames 205–209
+
+The ticket completes the beginning of its independent release.
+
+Separate the fingers naturally.
+
+Maintain a readable relationship between the glove and the ticket.
+
+Preserve the intended final separation landmark and match it to the actual approved Gate 06 entry pose.
+
+The ticket should possess a small, clearly established upward velocity at the end of the shot.
+
+BB must remain visually engaged with it.
+
+The audience should anticipate that the ticket is about to become a vehicle.
+
+Do not accelerate into the complete transformation during this gate.
+
+Do not make BB jump onto the ticket yet.
+
+Do not introduce the surfing background prematurely.
+
+The final frame must support seamless continuation.
+
+⸻
+
+06. Character identity and official sticker fidelity
+
+The official BB Boy animated sticker collection remains the primary character reference.
+
+Preserve the following characteristics throughout the opening.
+
+* Exact recognisable B-shaped silhouette.
+* Correct horn placement.
+* Correct horn curvature.
+* Official dark charcoal-black character colouring.
+* Consistent white sticker outline.
+* Official eye construction.
+* Correct pupil proportions.
+* Appropriate eyelid angles.
+* Gold mouth construction.
+* Official white glove language.
+* Recognisable sneaker proportions.
+* Thin, expressive black limbs.
+* Compact character proportions.
+* Distinctive confident personality.
+
+BB must never become:
+
+* A generic black cartoon cat.
+* A rounded blob.
+* A realistic three-dimensional mascot.
+* A plush toy.
+* A conventional rubber-hose character.
+* A redesigned interpretation of the official mascot.
+
+Maintain proportional consistency through all camera movements.
+
+Do not independently enlarge the gloves or head to compensate for poor staging.
+
+Use newly authored, anatomically coherent transition poses wherever required.
+
+⸻
+
+07. Animation craftsmanship
+
+The current movement occasionally reveals the underlying articulated components.
+
+Reduce that impression through better physical acting and authored transitions.
+
+Apply the principles of:
+
+* Anticipation.
+* Staging.
+* Controlled squash and stretch.
+* Follow-through.
+* Overlapping action.
+* Slow-in and slow-out.
+* Arcs.
+* Secondary action.
+* Timing.
+* Solid drawing.
+* Character appeal.
+
+Use each principle only where it supports the specific action.
+
+Do not apply identical easing curves to every animated property.
+
+Do not move the head, torso, arms, envelope and feet simultaneously using the same interpolation curve.
+
+Suggested overlap relationships
+
+Movement	Initial timing relationship
+Eyes leading head	2–3 frames
+Head following torso	1–3 frames
+Envelope settling after stop	2–4 frames
+Wrist following elbow	1–2 frames
+Fingers closing after contact	1–2 frames
+Body recovering after extraction	3–5 frames
+Smile following recognition	3–6 frames
+
+Treat these values as starting points. Adjust through visual playback and reference comparison.
+
+The official sticker timing should take precedence wherever a directly applicable reference exists.
+
+Maintain the 30fps output while respecting deliberate drawing holds.
+
+Do not use optical-flow interpolation to manufacture intermediate character drawings.
+
+Do not create double outlines through frame blending.
+
+Do not simulate complete body acting by translating and rotating a single flattened character image.
+
+⸻
+
+08. Lighting and environment polish
+
+Retain the approved warm bedroom environment.
+
+The room should communicate a peaceful morning and establish a believable reality before the fantasy begins.
+
+8.1 Window lighting
+
+The existing window on screen-left is the primary environmental light source.
+
+Strengthen its directional influence subtly.
+
+Maintain a consistent direction across:
+
+* Floor illumination.
+* Wall illumination.
+* Bed highlights.
+* BB’s silhouette.
+* Envelope shadows.
+* Sneaker contact shadows.
+* Ticket reflections.
+
+Use soft, illustrated lighting with controlled tonal separation.
+
+Avoid realistic volumetric rendering.
+
+The background must remain subordinate to BB.
+
+8.2 Floor contact
+
+Create foot-specific contact shadows.
+
+Each shadow should respond to:
+
+* Foot height.
+* Foot rotation.
+* Foot pressure.
+* Ground contact.
+* Character movement.
+* Camera projection.
+
+A planted shoe should have tighter, darker contact shading.
+
+A raised shoe should have softer, lighter shading.
+
+Avoid a single static blurred oval that follows the entire character without responding to individual feet.
+
+8.3 BB’s internal shading
+
+Preserve the official near-black appearance.
+
+Use extremely restrained tonal variation to distinguish overlapping forms.
+
+Provide subtle separation between the arm and the torso where necessary.
+
+Keep the white contour crisp.
+
+Do not introduce glossy plastic reflections, realistic fur, metallic body shading or excessive gradients.
+
+8.4 Gold ticket material
+
+The LUXE PASS requires four distinct material components.
+
+* Warm gold base colour.
+* Slightly darker edge and border definition.
+* Restrained directional highlight.
+* Controlled magical illumination.
+
+Keep all four components independently adjustable.
+
+Preserve the readability of the ticket typography.
+
+The ticket should never become a flat yellow rectangle or an overexposed white object.
+
+The strongest gold accent should appear during discovery and the beginning of the independent lift.
+
+Prevent flickering exposure between frames.
+
+⸻
+
+09. Camera choreography
+
+Retain the existing continuous camera concept.
+
+Refine its timing and motivation.
+
+0.00–1.50 seconds
+
+Use a stable establishing composition.
+
+Allow BB’s walking animation to provide most of the movement.
+
+Maintain environmental context, including the window, bed and warm floor.
+
+1.50–2.50 seconds
+
+Begin a gradual, motivated camera approach as BB becomes interested in the envelope.
+
+Avoid abrupt acceleration.
+
+2.50–3.60 seconds
+
+Continue towards the discovery close-up.
+
+Keep BB’s eyes, manipulating glove and envelope opening within a comfortable composition.
+
+Avoid clipping the horns.
+
+Avoid crowding the top edge.
+
+3.60–4.40 seconds
+
+Hold the close composition slightly longer than the current version where possible.
+
+The viewer must clearly see the regrip.
+
+Do not pull away so early that the most important hand action becomes difficult to read.
+
+4.40–5.50 seconds
+
+Begin the controlled pullback as the ticket emerges.
+
+Create enough negative space for its presentation.
+
+Keep the ticket comfortably inside the composition.
+
+5.50–6.20 seconds
+
+Allow the composition to settle.
+
+Give BB’s reaction room to breathe.
+
+6.20–7.00 seconds
+
+Introduce the necessary additional headroom and screen-right space for the ticket’s lift.
+
+Prepare the framing for Gate 06.
+
+Maintain continuous camera position, scale and velocity into the following scene.
+
+Camera restrictions
+
+* No sudden focal jumps.
+* No artificial handheld shake.
+* No camera pumping.
+* No repeated zoom oscillation.
+* No automatic reframing jitter.
+* No unnecessary rotation.
+* No sudden perspective changes.
+* No accidental movement of the screen-space BiFu logo.
+
+⸻
+
+10. Brand and graphic protection
+
+Preserve the existing official BiFu logo in the upper-left corner.
+
+Use the original source asset.
+
+Maintain its approved screen-space location, size and colour.
+
+The logo must remain independent of environmental camera movement unless the existing approved specification explicitly requires otherwise.
+
+Do not recreate the wordmark using an approximate font.
+
+Do not stretch it.
+
+Do not add a glow.
+
+Do not animate it unnecessarily.
+
+Preserve the existing LUXE PASS lettering exactly.
+
+Do not add subtitles, promotional copy, scene labels, production identifiers or debug text to the clean render.
+
+⸻
+
+11. Gate 06 transition preparation
+
+Prepare the next scene using the corrected final state of Gate 05B.
+
+Gate 06 must inherit the actual final-frame information.
+
+Record the following from frame 209.
+
+* BB’s world position.
+* Character scale.
+* Torso orientation.
+* Head orientation.
+* Pupil direction.
+* Facial expression.
+* Shoulder positions.
+* Elbow positions.
+* Wrist positions.
+* Finger positions.
+* Sneaker positions.
+* Envelope position.
+* Envelope rotation.
+* Envelope ownership.
+* Ticket position.
+* Ticket dimensions.
+* Ticket rotation.
+* Ticket upward velocity.
+* Lighting values.
+* Camera position.
+* Camera scale.
+* Camera velocity.
+
+Additionally inspect frames 204–209 to calculate the movement direction entering Gate 06.
+
+Do not begin Gate 06 from an independently reconstructed pose that only approximately resembles Gate 05B.
+
+The transition must inherit the existing motion.
+
+Prepare the following Gate 06 poses
+
+Pose 01 — Continuing release
+
+The ticket continues its upward motion.
+
+BB’s open glove remains beneath it.
+
+His eyes follow it.
+
+Pose 02 — Recognition
+
+BB realises that the ticket is floating independently.
+
+His shoulders and facial expression respond.
+
+Pose 03 — Ticket expansion
+
+The ticket begins expanding into its rideable form.
+
+Maintain the approved gold material and printed artwork.
+
+Use a controlled perspective change and dimensional expansion.
+
+Pose 04 — Anticipation
+
+BB shifts his weight.
+
+His knees bend.
+
+The body compresses using the official #98 character language.
+
+The arms prepare to counterbalance the jump.
+
+Resolve the envelope’s location through a clearly authored action consistent with the approved Gate 06 plan.
+
+The envelope must never disappear without explanation.
+
+Pose 05 — Launch
+
+BB pushes away from the floor.
+
+The feet leave through a readable extension.
+
+The arms support the trajectory.
+
+The ticket moves into the correct receiving position.
+
+Pose 06 — Contact
+
+Establish the first sneaker contact with the ticket.
+
+The ticket responds to the impact.
+
+BB compresses through the knees.
+
+The upper body follows the landing.
+
+Pose 07 — Surf preparation
+
+The second foot establishes contact.
+
+The body transitions into the approved surfing stance.
+
+The supporting glove moves towards its existing ticket-edge grip.
+
+The free arm prepares for the approved pointing action.
+
+Match the approved Gate 04B surfing entry pose.
+
+Prepare these as editable transition poses and continuity proof. Stop before rendering the full Gate 06 animation for approval.
+
+⸻
+
+12. Remaining film preparation
+
+Maintain progress on the previously authorised preparation work for subsequent sections.
+
+Review the existing assets and boards for:
+
+* Gate 06 ticket mounting.
+* Gate 08 breakout.
+* Gate 09 wealth and comedy.
+* Gate 10 wake-up.
+* Gate 11 final brand payoff.
+
+Follow the actual gate numbering in the repository if it differs.
+
+Preserve the approved Gate 04B surfing movement.
+
+Do not replace its action with generic hovering, bouncing, a rigid character sliding across the screen or an improvised alternative movement.
+
+Use the entire official sticker collection to identify opportunities for authentic character acting in subsequent sections.
+
+Maintain a scene-by-scene asset register documenting:
+
+* Official sticker number.
+* Relevant frame range.
+* Source timing.
+* Intended action.
+* Required adaptations.
+* Newly authored elements.
+* Approval status.
+
+Do not advance any unapproved sequence into final animation.
+
+⸻
+
+13. Bedroom continuity for the wake-up scene
+
+The opening bedroom must be preserved as a reusable master environment.
+
+Save the editable environment separately.
+
+Include:
+
+* Wall colours.
+* Floor colours.
+* Window geometry.
+* Curtains.
+* Window sunlight.
+* Bed position.
+* Bedding.
+* Wall decorations.
+* Floor shadows.
+* Camera projection.
+* Environmental lighting.
+* Original framing.
+
+The later wake-up sequence must visibly return to this same bedroom.
+
+Preserve the spatial relationship between the window and bed.
+
+Do not generate a visually different bedroom for the ending.
+
+The audience must immediately recognise that BB has returned to the world established in the first seven seconds.
+
+Prepare a continuity reference sheet for this purpose.
+
+⸻
+
+14. Sound design preparation
+
+Maintain the current silent review workflow unless the controlling project instructions specify otherwise.
+
+Prepare editable sound cue markers for future sound design.
+
+Suggested cues include:
+
+* Soft sneaker contacts.
+* Subtle envelope paper movement.
+* Small flap release.
+* Gentle paper friction during extraction.
+* A single delicate gold discovery chime.
+* Restrained magical lift sound.
+
+Do not add generic cartoon sound effects to every motion.
+
+Avoid repeated chimes.
+
+Avoid exaggerated whooshes.
+
+Do not alter the approved music or sound design plan.
+
+The opening must remain fully understandable without audio.
+
+⸻
+
+15. Mandatory quality-control procedure
+
+Perform the following checks before delivery.
+
+Anatomical integrity
+
+* Exactly two arms.
+* Exactly two gloves.
+* Exactly two legs.
+* Exactly two sneakers.
+* No detached fingers.
+* No disappearing wrists.
+* No unexplained black shapes.
+* No duplicate limbs.
+* No disconnected shoulder attachments.
+* No incorrect hand exchange.
+* No glove teleportation.
+
+Object interaction
+
+* Continuous envelope ownership.
+* Continuous ticket ownership until release.
+* Visible flap contact.
+* Correct ticket grip.
+* Correct ticket extraction.
+* No ticket penetration through solid paper.
+* No premature floating.
+* No unexplained changes in ticket dimensions.
+* No deformation of the printed artwork.
+
+Character consistency
+
+* Stable horn geometry.
+* Stable facial proportions.
+* Consistent character silhouette.
+* Consistent white contour.
+* Consistent footwear.
+* Official expression language.
+* No accidental changes in drawing style.
+
+Temporal consistency
+
+* No unintended freezes.
+* No accidental reverse motion.
+* No unexplained frame jumps.
+* No outline flicker.
+* No shadow flicker.
+* No lighting flicker.
+* No interpolation ghosts.
+* No frame blending.
+* No sudden scale changes.
+* No background instability.
+* No foot sliding.
+* No unintended camera acceleration.
+
+Storytelling
+
+Verify that a viewer can identify the following actions without explanation.
+
+1. BB is carrying an envelope.
+2. BB decides to open it.
+3. BB notices something inside.
+4. BB extracts a golden ticket.
+5. BB is pleased with the discovery.
+6. The ticket begins moving independently.
+7. BB releases it.
+8. Something extraordinary is about to happen.
+
+If any of these actions are unclear, return to the relevant animation section and revise it before delivering.
+
+Passing automated checks alone is insufficient. Perform visual review at normal speed, half speed and quarter speed.
+
+⸻
+
+16. Required delivery package
+
+Deliver the following files as actual downloadable attachments.
+
+A. Clean opening preview
+
+BiFu-Fix13-Gate05B-Opening-7s-1080p30.mp4
+
+* 1920 × 1080.
+* 30fps.
+* Exactly seven seconds.
+* Clean production artwork.
+* No diagnostic overlays.
+* High-quality H.264 export.
+* iPhone-compatible playback.
+
+B. Half-speed preview
+
+BiFu-Fix13-Gate05B-Opening-Half-Speed-14s.mp4
+
+Use the same rendered source frames with correctly extended playback duration.
+
+No optical flow.
+
+No AI-generated intermediate frames.
+
+C. Critical arm movement preview
+
+BiFu-Fix13-Gate05B-Arm-Quarter-Speed.mp4
+
+Show the corrected envelope-opening and ticket-gripping sequence at quarter speed.
+
+Include a close crop where necessary for inspection.
+
+D. Before-and-after comparison
+
+BiFu-Fix13-Gate05-vs-Gate05B-Comparison.mp4
+
+Present the previous opening and revised opening side by side.
+
+Synchronise both versions.
+
+Clearly identify the versions.
+
+E. Arm diagnostics
+
+BiFu-Fix13-Gate05B-Arm-Diagnostics.mp4
+
+Show the underlying arm controls, shoulder connections, wrist trajectories, contact points and envelope masks.
+
+F. Seven-pose comparison sheet
+
+BiFu-Fix13-Gate05B-Key-Pose-Comparison.png
+
+Include the previous and revised versions of:
+
+* Frame 066.
+* Frame 102.
+* Frame 126.
+* Frame 138.
+* Frame 150.
+* Frame 186.
+* Frame 209.
+
+G. Transition preparation board
+
+BiFu-Fix13-Gate06-Transition-Preparation.png
+
+Include the final Gate 05B pose and the seven proposed Gate 06 continuation poses.
+
+H. Bedroom continuity board
+
+BiFu-Fix13-Bedroom-Continuity.png
+
+Include the complete reusable environment and opening camera reference.
+
+I. Editable source
+
+BiFu-Fix13-Gate05B-Editable-Source.zip
+
+Include all required animation source, artwork, linked assets, configuration files, render instructions and project dependencies or dependency manifests.
+
+J. QC report
+
+BiFu-Fix13-Gate05B-QC.md
+
+Document:
+
+* Actual changes made.
+* Exact source assets used.
+* Official sticker references.
+* Newly authored drawings.
+* Arm continuity corrections.
+* Frame ranges revised.
+* Lighting changes.
+* Camera adjustments.
+* Remaining limitations.
+* Render settings.
+* Gate 06 continuity information.
+* Status of the remaining sections.
+* Repository revision or commit used, where available.
+
+Do not report a check as passed unless it has actually been performed.
+
+⸻
+
+17. Final execution instructions
+
+Execute the following in order.
+
+1. Inspect the latest repository state.
+2. Preserve the existing Gate 05 render as a comparison baseline.
+3. Protect the approved Gate 04B animation.
+4. Correct the arm construction and envelope compositing.
+5. Verify the corrected arm movement independently.
+6. Improve walking and weight transfer.
+7. Refine facial acting and ticket extraction.
+8. Improve environmental lighting and contact shadows.
+9. Refine camera choreography.
+10. Improve the supernatural ticket release.
+11. Prepare Gate 06 continuation poses.
+12. Preserve bedroom continuity.
+13. Complete the previously authorised preparation of subsequent sections.
+14. Render all required review materials.
+15. Inspect every critical transition.
+16. Correct any remaining visible defects.
+17. Deliver the complete review package.
+18. Stop for approval.
+
+Do not automatically approve your own work.
+
+Do not render the complete 45-second film.
+
+Do not overwrite approved animation assets.
+
+Do not proceed into full Gate 06 animation without my approval.
+
+The goal of this revision is to make the first seven seconds feel sufficiently polished, physically convincing and emotionally engaging that they can be permanently locked into the final film.
+
+The audience should feel that BB has just discovered the beginning of an extraordinary adventure.
+
+Every movement must earn that feeling.
+
+⸻
+
+My recommendation, JT: Once this passes, we lock the first seven seconds permanently and move into the mounting sequence. That transition from an ordinary bedroom to BB surfing through his fantasy is going to be one of the most important moments in the entire film.
