@@ -1,0 +1,31 @@
+FIX13 Gate04B final polish 85-90% preserve design/ticket/composition/sticker/choreography, precision mechanics only, existing Gate04 source, no restart/redesign/film/Gate05.
+Film map 0-4 envelope4-7 reveal7-10 mount10-18 surf18-26 breakout26-36 wealth36-43 wake43-45 payoff. Surf test only movement standard.
+Inspect Gate04 source/checkpoint/previews/index/transitions/QC/tools + Gate03B + yellow ref + official stickers native timing 104 confidence93 articulation98 compression99 face.
+Authority yellow=choreography timing rhythm, stickers=identity construction deformation, Gate04=composition ticket placement bg logo speed framing.
+LOCK f0-59 approved hashes/stream copy no redraw/timing/position/ticket/face/smoothing/deform/speed/grade/camera/interpolation. Polish f60+.
+Problem independent components angular elbow arm/shoulder disconnect stationary torso weight wrist pivot glove read mechanical point return/recovery. Living balancing weight knees grip free arm torso wrist fingers confidence, visible without bg.
+Personality cool mischievous relaxed confident control restraint stillness.
+Timing 4s120f1080p30 ref f138-257 1:1: point0-24 sweep25-30 cruise31-59 sustain60-74 weight75-85 prep86-89 return90-95 settle96-103 hold104-119.
+f60-74 no boundary jump, settle chest/knee/shoulder leg/torso origin head inherit arm last limits torso2-4px head2-5px rot0.5-1.5 shoulder2-4 wrist3-6 knee2-4 coherent not periodic/hold forced.
+f75-85 weight shift silhouette, raised knee compression support absorb sneakers anchored ankle, torso to knee #98 rounded no human anatomy, head angle silhouette horns, arm trail curve glove relaxed fingers aero no wave.
+f86-89 prep shoulder weight elbow curvature torso release shoulder lighten wrist trail head, felt not dip/bounce.
+f90-95 priority organic curve propagation leg release torso recover shoulder lift upper elbow fold forearm wrist fingers head settle overlap. f90 shoulder glove lag,91 curve forearm lag wrist,92 breakdown elbow out/up index separate curl thumb,93 vertical readable gap horn,94 near point soft elbow,95 arrival point separated relaxed.
+Arm vector shoulder upper elbow forearm wrist cuff glove fingers Bezier smooth convex outside tight inside no triangle/V/hinge/rect/circle/thickness/collapse, thickness taper length centreline monitor foreshorten only no rubber.
+Glove cruise palm-down/edge trail cuff grouped thumb perspective separation tapered no fist/palm-up/float #93 adapt. Intermediate drawings extended rotated 3/4 curled emerging point established relaxed, no flat sprite rotate palm/thumb/knuckles logic. Point #104 index rounded thumb curled compact cuff linework outline digit count mobile.
+f96-103 settle wrist2-4px rot1-2 shoulder1-3 head<=1 no spring/wave/bounce. f104-119 hold intentional repeats graphics move no idle/wink/grin/jump, #99 smile preserve.
+Head/torso lean compressed knee, return recover shoulder head gaze horns, no neck/separate/stretch/face-only/horns stationary.
+Face eyes proportions half-lid spacing, gaze surf only, eyelids #99 no auto blink, mouth gold stable no drift/stretch, horns follow no flicker/length/thickness/tangency.
+Contacts front/rear sneaker grip ticket-local zero unintended >1px inspect, no slide/float/detach/penetrate/disconnect.
+Ticket preserve art lettering notches border highlights perspective thickness scale placement shadow solid no bend/flutter/rotation compensate typography stable.
+Lighting charcoal tonal limbs face, no metallic/gloss/rim/neon/photo/plastic/bloom/highlights, gloves white grey modelling finger definition, ticket gold contact soft stable no sweep.
+Outline combined silhouette consistent smooth overlap fingers horns soles grip knee, no flash/detached/inflation/crawl/pinhole inspect200/400%.
+Bg yellow logo speed gold white sparkles direction density boundary smooth never obscure face/gloves/sneakers/lettering/logo, no new deco/coins/crypto/text/flare/particles/smoke/fire/water/transition/shake.
+Principles anticipation arcs shoulder elbow wrist fingertip head horns overlap follow squash volume slow spacing solid appeal.
+Timing holds twos breakdowns, no optical/AI inbetween/blend/smoothing/warp/crossfade/bob/spring/breathing/elastic/blur hide.
+Tech existing Python SVG Inkscape FFmpeg Pillow editable params body head horns arms glove grip knees ankles shoes eyes eyelids mouth ticket outline bg, authored perspective.
+Diagnostics character-only, arm-hidden f60-103, silhouette, ticket stabilise anchors, mobile1080/540/270/390x219, consecutive f84-106 focus89-98 forward/back/slow.
+Comparison mapping BB0=ref138,25=163,30=168,60=198,89=227,90=228,95=233,96=234,103=241,119=257 no retime, measure gesture cruise hold trajectories head compression anchors gap outline preservation normalised, timing vs anatomy separate.
+Reject identity/horn/eye/mouth/neck/volume/disconnect/hinge/elbow/wrist/glove/fingers, early/late/new/bounce/loop/independent/snap/jitter/ghost/slow, slide/float/contact/penetrate/ticket/lettering/CoG, outline/jagged/popping/transparency/colour/duplicate/bg/logo/frames/duration/compression/first60 changes.
+Deliver clean4s half8s each twice, ref comparison, Gate04 vs04B sync, three-way ref/Gate04/04B, character-only, transition f84-106 PDF enlarged, all120 PDF, editable source ZIP preserve old, QC md/json tools/assets/frames/hashes/anchors/timing/arm/torso/limits/deviations honest.
+Accept official artists commissioned exact surf: 104 confidence93 articulation98 compression99 face yellow timing Gate04 design alive clean premium.
+Priority elbow, shoulder return, wrist/glove, weight, head/torso, knee, settlement, outline, contact, playback. Render inspect correct verify, no plan/stills/storyboard/film/Gate05, stop approval. Before-after three-way mandatory prove improvement.
