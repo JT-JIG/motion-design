@@ -1,0 +1,14 @@
+.fix12 — REBUILD Scene 1+2 combined, ONE continuous shot, 12s, 16:9 1920x1080 30fps. Keep: penthouse golden-hour background, gold particles, LUXE PASS ticket design from repo ref, BiFu logo top-left. Fix ONLY naturalness below. Prove TOOL PLAN with run output (Remotion springs, Rapier physics, ZzFX/FFmpeg audio sync). Listing tools is not using them.
+
+FACE (critical): Official BB Boy = cheerful CLOSED half-moon eyes curving UP like upside-down U (∩ ∩), tiny gold smile, white forehead dot. Current droopy grey half-discs read sad/sleepy — DELETE that eye rig. Eyes: white ∩ arcs, thickness 6-8% of body width, blink by scaling arc height 100%→15%→100% over 6 frames at 1.2s and 7.0s. Smile widens 1.0x→1.6x when ticket glints (4.0s). Head tilt: -4° curious at open, +6° delight at glint, ease with spring damping 14, stiffness 120. No grey eye discs ever.
+
+HANDS (critical): White cartoon gloves, 4 fingers + thumb, fingers CURVE around objects. Current stiff mitten blobs floating beside envelope = fail. Envelope held IN FRONT of body, both gloves gripping top corners, fingers wrapped over front face, thumbs behind. Right glove peels flap: fingers pinch, flap bends with paper flex, 0.5-2.0s. Left glove steadies. Ticket pulled out by right glove gripping its left edge, fingers on front, thumb behind, 2.0-4.0s. Gloves never intersect body/envelope/ticket; contact shadows on.
+
+BODY MOTION (critical): No stiff sliding. Anticipation squash 92% height before step-on (6.2s), stretch 108% during rise (7.5s), settle spring overshoot ±3% decaying over 1.2s. Weight shift: hips sway ±2% body width, arms counter-sway opposite phase, follow-through lag 3 frames on gloves/horns. Idle breathing: body scale 100%↔101.5% every 2.4s from frame 0 — never static. Step-on: left foot plants, knee bends 25°, body dips 4%, then right foot, ticket tilts -6° then +4° spring. Surf sway Scene 2: ticket roll ±5° sine 1.6s period, BB arms balance opposite, knees absorb.
+
+TIMING (no dead air): 0.0-0.5s BB enters frame holding envelope, breathing. 0.5-2.0s peel flap. 2.0-4.0s ticket slides out, gold glint + particles burst at 3.8s. 4.0-5.5s BB reacts: eyes ∩ widen, smile 1.6x, small hop 3% height. 5.5-6.5s envelope drops with Rapier gravity, rotates, lands front-left, slight bounce. 6.5-8.0s step onto ticket, squash. 8.0-12.0s rise through penthouse into clouds, camera push-in continuous, confetti, end mid-rise hero frame for Scene 3.
+
+SOUND (sync ±2 frames, hero cues only): paper crinkle 0.5s + 1.4s, soft slide 2.0-3.8s, ONE golden chime 3.8s, envelope thud 6.3s, ticket whoosh 8.0s rising, gentle wind 8-12s. Music bed low, duck -6dB under chime. No swoosh spam, no final chime. Deliver waveform screenshot proving cue times.
+
+FAIL if: droopy/grey eyes, mitten hands, floating envelope, static >0.5s, body sliding without squash/weight, sound off sync >2 frames, logo missing, cut/teleport.
+Deliver: mp4 + stills at 1s/4s/7s/10s + TOOL PLAN run output + waveform.
