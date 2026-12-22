@@ -1,0 +1,60 @@
+BIFU LUXE LIFE — FINAL EDIT PROMPT (DETAILED)
+
+SOURCE OF TRUTH
+- Repo: JT-JIG/motion-design, folder bifu-voice-pack/
+- Source film: BiFu-Luxe-Life-source.mp4.part-aa/ab/ac — rejoin: cat BiFu-Luxe-Life-source.mp4.part-* > BiFu-Luxe-Life-source.mp4. Edit THIS film only. Do not substitute another cut.
+- Voice references: Anime-Narrator-Reference.wav, BB-Boy-Official-Voice.wav
+- Voice generator: https://github.com/debpalash/VoiceStudio — model k2-fsa/OmniVoice, clone with --ref_audio + matching --ref_text. BB identity must match official reference; style-match substitute is NOT acceptable.
+- Dream song: song-money.mp4 (Money — Barrett Strong)
+- Script: SCRIPT-FINAL.txt in same folder. Dropped lines must NOT appear in voice or subtitles.
+
+LOCKED — DO NOT CHANGE
+- Picture/events/order, BiFu logo top-left, @JT_jig bottom-right, no other watermark.
+- Chinese simplified subtitles main, English smaller underneath, bottom-centre, timed to each spoken line.
+- No voice overlay ever. Sequential dialogue only, gap between speakers, duck music under dialogue, restore after.
+- Remove ALL old voices and old music beds first, then add new. Never layer new over old.
+
+VOICES
+- NARRATOR: cloned from Anime-Narrator-Reference.wav. Deep, mature, authoritative, dead-serious anime narrator. Slow, measured. Same voice every line.
+- BB: cloned from BB-Boy-Official-Voice.wav. Official BB identity, playful, youthful, smug. Slightly slowed pace. Same voice every line, no pitch jumps.
+- Test one line per character first, get approval, then generate rest.
+
+FINAL LINES (17, in order, BB opens — NO Christmas-morning narrator line)
+1. BB: Hmm? What's this?
+2. NARRATOR: One pass. Access to a life he had only ever imagined.
+3. BB: Now we're talking!
+4. BB: Let's see what you've got.
+5. BB: Really? [after single coin drops, disappointed]
+6. NARRATOR: And in that moment, BB Boy became the proud owner of... [during levitation, finishes before counter]
+7. NARRATOR: Twenty-two million dollars. [after counter settles]
+8. NARRATOR: It took him three seconds to adjust.
+9. NARRATOR: The world, quite literally, at his feet. [yacht/helicopter]
+10. BB: Ahhh... the good life. [helicopter cabin]
+11. NARRATOR: Except, of course...
+12. NARRATOR: Consciousness. [rotor to ceiling fan match cut]
+13. BB: Ouch! [wall hit]
+14. NARRATOR: The limousine was gone. The yacht was gone. The twenty-two million... also gone.
+15. BB: It was... a dream?
+16. NARRATOR: Some dreams are worth going back to sleep for.
+17. NARRATOR: BB Boy. The Luxe Life. [end card, full line, not truncated]
+
+DROPPED — DO NOT USE: Wow / OH I'M RICH / Money hasn't changed me / I've always lived like this / calculated decision / Five more minutes I left my yacht running.
+
+MUSIC — TWO SONGS
+1. DREAM SONG (Money): plays throughout the entire dream sequence as one continuous bed. NO audible loop point, NO repeating intro. Duck under dialogue. NO Carol of the Bells anywhere.
+   - Levitation scene only: tempo 1.2x, pitch preserved, smooth ramp in at rise start, revert to 1.0x immediately when levitation ends. Narrator line 6 must stay clear above it.
+   - Counter scene: faster, no stall. Spin and settle on exactly $22,000,000 in half the current time, cut on settle, brief silence, then narrator line 7.
+2. CLOSING SONG (That's Life): full instrumental only, NO lyrics/vocals. Starts at wake/closing scene, carries through paper hug, one-eye gag, end card. If vocal removal is poor, rebuild instrumental arrangement; do not leave faint lyrics under dialogue.
+
+SOUND CUES
+- Faint ceiling-fan sound under helicopter rotor before match cut.
+- Coin sounds match visible coins. Counter split-flap clunks match digits.
+- No unmatched swooshes.
+
+QC BEFORE DELIVERY (report each)
+- Listen to full film: both voices natural, consistent, distinct, emotions match scenes, zero overlap.
+- Music: no loop audible, levitation 1.2x clean, counter fast, That's Life instrumental with zero lyrics.
+- Subtitles match final 17 lines only, Chinese main/English smaller, no dropped lines.
+- Counter reads exactly $22,000,000. End-card line complete.
+- Loudness about -15 LUFS, true peak below -1 dBTP.
+- Deliver new filename, do not overwrite source. State duration and what was checked. JT approval required before publish. Contest closes Dec 26 16:59 WAT, publish target Dec 24.
