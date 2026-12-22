@@ -1,0 +1,11 @@
+VOICE CLONE REFERENCE TRANSCRIPTS (use as --ref_text exactly; clone fails without matching transcript)
+
+Anime-Narrator-Reference.wav
+ref_text: Sonu Toki, Gendai no kuro ya kumanga.
+instruct: male, middle-aged, very low pitch
+speed: 1.15 (then final pace per prompt: deep, dead-serious, measured)
+
+BB-Boy-Official-Voice.wav
+ref_text: Beefu, flexible savings, fixed annualized 8% with no upper limit. Start with 100 USDT, flexible deposits and withdrawals, daily interest accrual. Sign up.
+speed: 0.9, then atempo 0.85 for slightly slowed BB pace
+NOTE: reference words are timbre only — never use the 8% ad claim in the film.

@@ -6,6 +6,8 @@ SOURCE OF TRUTH
 - Voice references: Anime-Narrator-Reference.wav, BB-Boy-Official-Voice.wav
 - Voice generator: https://github.com/debpalash/VoiceStudio — model k2-fsa/OmniVoice, clone with --ref_audio + matching --ref_text. BB identity must match official reference; style-match substitute is NOT acceptable.
 - Dream song: song-money.mp4 (Money — Barrett Strong)
+- Closing song: song-thats-life.mp3 (That's Life — Frank Sinatra). Use THIS file; full instrumental only, no lyrics.
+- Reference transcripts: REFERENCE-TRANSCRIPTS.txt — pass each ref_text exactly with its ref_audio (clone fails without it).
 - Script: SCRIPT-FINAL.txt in same folder. Dropped lines must NOT appear in voice or subtitles.
 
 LOCKED — DO NOT CHANGE
